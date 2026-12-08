@@ -13,7 +13,7 @@
 	connectorWidth = 2
 	#在树节点内显示物品名称和数量；关闭可恢复紧凑图标布局。
 	showNodeNames = true
-	#在原材料叶子上也显示名称；默认以紧凑物品槽显示，减小大树横向宽度。
+	#标准视图中在原材料叶子上同样显示完整卡片；缩放到 65% 以下自动统一切换为图标 LOD。
 	showLeafNames = false
 	#树节点文字区域宽度。
 	#Range: 60 ~ 180
@@ -24,10 +24,12 @@
 	#右下缩略导航期望高度。
 	#Range: 70 ~ 200
 	minimapHeight = 100
+	#上次手动选择的页签：true 为物料总览，false 为合成树。
+	lastViewMaterials = true
 
 #颜色支持 #RRGGBB（不透明）或 #AARRGGBB（含透明度）。
 #AA 为透明度：00 完全透明，FF 完全不透明。
-#client.toml 的 craftingUi.treeTheme 为 CUSTOM 时使用这些颜色；预设模式不改写这些值。
+#client.toml 的 craftingUi.theme 为 CUSTOM 时使用这些颜色；预设模式不改写这些值。
 [colors]
 	#树画布背景
 	background = "#FF111E17"

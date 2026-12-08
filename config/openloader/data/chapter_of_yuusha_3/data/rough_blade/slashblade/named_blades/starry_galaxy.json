@@ -10,17 +10,17 @@
     },
     {
       "id": "minecraft:power",
-      "lvl": 10
+      "lvl": 15
     },
     {
       "id": "chapter_of_yuusha_3_core:magic_energy",
-      "lvl": 10
+      "lvl": 15
     }
   ],
   "name": "rough_blade:starry_galaxy",
   "properties": {
-    "attack_base": 52.0,
-    "max_damage": 520,
+    "attack_base": 80.0,
+    "max_damage": 160,
     "slash_art": "rough_blade:star_track_attack",
 
     "special_effects": [

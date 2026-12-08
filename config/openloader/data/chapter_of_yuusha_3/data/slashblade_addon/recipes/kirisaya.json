@@ -5,30 +5,22 @@
   "key": {
     "B": {
       "type": "slashblade:blade",
-      "item": "slashblade:slashblade",
+      "item": "slashblade:slashblade_silverbamboo",
       "request": {
-        "name": "slashblade:sange",
-        "proud_soul": 60000,
-        "refine": 6
+        "proud_soul": 2000
       }
     },
     "D": {
-      "item": "goety:ominous_orb"
-    },
-    "I": {
-      "item": "endrem:guardian_eye"
+      "item": "malum:void_salts"
     },
     "S": {
-      "item": "slashblade:proudsoul_crystal"
-    },
-    "V": {
-      "item": "bosses_of_mass_destruction:void_thorn"
+      "item": "slashblade:proudsoul"
     }
   },
   "pattern": [
-    "DVI",
+    "DSD",
     "SBS",
-    "IVD"
+    "DSD"
   ],
   "result": {
     "item": "slashblade:slashblade"

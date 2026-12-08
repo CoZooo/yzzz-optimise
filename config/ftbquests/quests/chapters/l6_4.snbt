@@ -558,7 +558,11 @@
 		}
 		{
 			dependencies: ["268F470FD7EE59E0"]
-			description: ["即精致存储的高级无线终端。需配合[次元访问点]使用。"]
+			description: [
+				"即精致存储的高级无线终端。需配合[次元访问点]使用。"
+				""
+				"&6在物品栏或者饰品栏内均可生效。"
+			]
 			id: "2F4DCEF69780205D"
 			rewards: [{
 				exclude_from_claim_all: true

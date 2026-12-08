@@ -7,31 +7,31 @@
   "wissen": 1000,
   "ingredients": [
     {
-      "item": "enigmaticaddons:primeval_cube"
+      "item": "arkane_domains:voodo_doll"
     },
     {
-      "item": "yuusha:blood_star"
+      "item": "celestial_core:virtual_gold_ingot"
     },
     {
-      "item": "yuusha:sixteen_clock"
+      "item": "cataclysm:monstrous_horn"
     },
     {
-      "item": "yuusha:blood_star"
+      "item": "celestial_core:virtual_gold_ingot"
     },
     {
-      "item": "yuusha:sixteen_clock"
+      "item": "cataclysm:monstrous_horn"
     },
     {
-      "item": "yuusha:blood_star"
+      "item": "celestial_core:virtual_gold_ingot"
     },
     {
-      "item": "yuusha:sixteen_clock"
+      "item": "cataclysm:monstrous_horn"
     },
     {
-      "item": "yuusha:blood_star"
+      "item": "celestial_core:virtual_gold_ingot"
     },
     {
-      "item": "yuusha:sixteen_clock"
+      "item": "cataclysm:monstrous_horn"
     }
   ]
 }

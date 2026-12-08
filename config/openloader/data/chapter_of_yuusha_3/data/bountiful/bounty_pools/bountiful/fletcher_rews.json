@@ -71,6 +71,18 @@
             "nbt": "{StoredEnchantments:[{lvl:1s,id:\"minecraft:flame\"}]}"
         },
 
+        "fletcher_rew_ench_book_sharp_arrow": {
+            "type": "item",
+            "rarity": "UNCOMMON",
+            "content": "minecraft:enchanted_book",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 1500,
+            "nbt": "{StoredEnchantments:[{lvl:3s,id:\"celestial_enchantments:sharp_arrow\"}]}"
+        },
+
         "fletcher_rew_tipped_arrow_heals": {
             "type": "item",
 			"rarity": "RARE",

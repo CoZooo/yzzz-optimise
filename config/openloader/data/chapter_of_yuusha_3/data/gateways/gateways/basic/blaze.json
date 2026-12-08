@@ -229,6 +229,9 @@
             "rolls": 1
         }
     ],
+    "boss_event": {
+        "mode": "boss_bar"
+    },
     "failures": [
     ]
 }

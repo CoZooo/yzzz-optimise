@@ -9,15 +9,18 @@
       "lvl": 5
     },
     {
-      "id": "elementalcombat:darkness_aspect",
-      "lvl": 1
+      "id": "celestial_enchantments:photosynthesis",
+      "lvl": 5
     }
   ],
   "name": "slashblade:yuzukitukumo",
   "properties": {
     "attack_base": 24.0,
 	"max_damage": 48,
-    "slash_art": "slashblade:drive_vertical",
+    "slash_art": "slashblade_addon:lighting_swords",
+    "special_effects": [
+      "slashblade_addon:burst_drive"
+    ],
     "sword_type": [
       "bewitched"
     ]

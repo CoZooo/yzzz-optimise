@@ -1530,8 +1530,16 @@
 			y: 5.5d
 		}
 		{
-			dependencies: ["4171303FD88BB95C"]
-			description: ["该进度需收集除了所有琳琅满弓模组的弓。"]
+			dependencies: [
+				"4171303FD88BB95C"
+				"55937D7C18DE9662"
+				"4A6C6CB2951B47B8"
+			]
+			description: [
+				"该进度需收集所有琳琅满弓模组的印弓。"
+				""
+				"&6此外前置条件还需收集所有的封弓和妖弓。"
+			]
 			id: "4DC7DC3A44E968A1"
 			rewards: [{
 				id: "012420CC173DC088"
@@ -1902,6 +1910,11 @@
 		}
 		{
 			dependencies: ["79AAC7E0B94BBF31"]
+			description: [
+				"可无视饱食度直接进食。进食后会计算玩家的食物种类和食物多样性。"
+				""
+				"&6需搭配暴食的赞赏等饰品，才可在满饱食度时增加食物营养。"
+			]
 			id: "07A920EC7EF18396"
 			rewards: [{
 				exclude_from_claim_all: true

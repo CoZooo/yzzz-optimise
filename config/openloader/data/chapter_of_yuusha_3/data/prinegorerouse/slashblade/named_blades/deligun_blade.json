@@ -11,16 +11,13 @@
     {
       "id": "minecraft:looting",
       "lvl": 5
-    },
-    {
-      "id": "elementalcombat:ice_aspect"
     }
   ],
   "name": "prinegorerouse:deligun_blade",
   "properties": {
     "attack_base": 55.0,
     "max_damage": 110,
-    "slash_art": "slashblade_addon:water_drive",
+    "slash_art": "shizuku:shizukusa",
     "special_effects": [
       "prinegorerouse:oracle"
     ],

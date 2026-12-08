@@ -2,11 +2,11 @@
   "enchantments": [
     {
       "id": "minecraft:smite",
-      "lvl": 10
+      "lvl": 20
     },
     {
       "id": "minecraft:looting",
-      "lvl": 5
+      "lvl": 10
     },
     {
       "id": "chapter_of_yuusha_3_core:magic_energy",
@@ -15,8 +15,8 @@
   ],
   "name": "ak:cloud",
   "properties": {
-    "attack_base": 42.0,
-    "max_damage": 84,
+    "attack_base": 52.0,
+    "max_damage": 104,
     "slash_art": "ak:windy_eyes",
     "sword_type": [
       "bewitched"

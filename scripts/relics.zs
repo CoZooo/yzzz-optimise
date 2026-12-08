@@ -20,7 +20,8 @@ Jei.hideIngredient(<item:relics:holy_locket>);
 <item:relics:solid_snowball>.addTooltip("\u00A76用冰冻雪球右击攻击时可享受箭术技能等级的加伤");
 
 //tag
-<tag:items:curios:man>.add(<item:relics:arrow_quiver>);
+<tag:items:curios:back>.remove(<item:relics:arrow_quiver>);
+<tag:items:curios:glove>.add(<item:relics:arrow_quiver>);
 <tag:items:curios:belt>.remove(<item:relics:drowned_belt>);
 <tag:items:curios:relics_belt>.add(<item:relics:drowned_belt>);
 <tag:items:curios:belt>.remove(<item:relics:hunter_belt>);

@@ -2,11 +2,11 @@
   "enchantments": [
     {
       "id": "enigmaticlegacy:slayer",
-      "lvl": 10
+      "lvl": 20
     },
     {
       "id": "minecraft:sharpness",
-      "lvl": 10
+      "lvl": 20
     },
     {
       "id": "chapter_of_yuusha_3_core:magic_energy",
@@ -15,10 +15,6 @@
     {
       "id": "minecraft:looting",
       "lvl": 5
-    },
-    {
-      "id": "elementalcombat:thunder_aspect",
-      "lvl": 1
     }
   ],
   "item": "slashblade:slashblade",
@@ -28,8 +24,7 @@
     "max_damage": 114,
     "slash_art": "slashblade_addon:water_drive",
     "special_effects": [
-      "cialloblade:ciallo",
-	  "slashblade_addon:burst_drive"
+      "cialloblade:ciallo"
     ],
     "sword_type": [
       "bewitched"

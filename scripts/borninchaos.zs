@@ -148,7 +148,6 @@ recipes.addJsonRecipe("born_in_chaos_v1.magical_holiday_candy",{
 
 //堆叠
 <item:born_in_chaos_v1:orbofthe_summoner>.setMaxStackSize(64);
-
 <item:born_in_chaos_v1:death_totem>.setMaxStackSize(8);
 
 //刺壳

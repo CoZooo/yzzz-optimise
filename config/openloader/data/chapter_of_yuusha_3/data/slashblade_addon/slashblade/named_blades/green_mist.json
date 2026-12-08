@@ -1,6 +1,10 @@
 {
   "enchantments": [
     {
+      "id": "minecraft:sharpness",
+      "lvl": 10
+    },
+    {
       "id": "chapter_of_yuusha_3_core:magic_energy",
       "lvl": 5
     },
@@ -9,14 +13,18 @@
       "lvl": 5
     },
     {
-      "id": "elementalcombat:flora_aspect"
+      "id": "minecraft:looting",
+      "lvl": 5
     }
   ],
   "name": "slashblade_addon:green_mist",
   "properties": {
-    "attack_base": 18.0,
-    "max_damage": 36,
-    "slash_art": "slashblade_addon:rapid_blistering_swords",
+    "attack_base": 25.0,
+    "max_damage": 50,
+    "special_effects": [
+      "slashblade_addon:burst_drive"
+    ],
+    "slash_art": "slashblade:wave_edge",
     "sword_type": [
       "bewitched"
     ]

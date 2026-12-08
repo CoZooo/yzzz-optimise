@@ -4,13 +4,13 @@
 <item:meetyourfight:wilted_ideals>.addTooltip("\u00A7c新增击杀无名守卫者有几率掉落");
 <item:meetyourfight:slicers_dice>.addTooltip("\u00A76该饰品自身属性属于全伤害加成");
 <item:meetyourfight:mossy_tooth>.addTooltip("\u00A7c击杀沼泽巨颌怪可获得");
-<item:meetyourfight:mossy_tooth>.addTooltip("\u00A7e详见天顶巨兽章节任务");
+<item:meetyourfight:mossy_tooth>.addTooltip("\u00A76详见天顶巨兽章节任务");
 <item:meetyourfight:phantoplasm>.addTooltip("\u00A7c击杀敲钟人可获得");
-<item:meetyourfight:phantoplasm>.addTooltip("\u00A7e详见天顶巨兽章节任务");
+<item:meetyourfight:phantoplasm>.addTooltip("\u00A76详见天顶巨兽章节任务");
 <item:meetyourfight:fortunes_favor>.addTooltip("\u00A7c击杀福尔图娜女爵可获得");
-<item:meetyourfight:fortunes_favor>.addTooltip("\u00A7e详见天顶巨兽章节任务");
+<item:meetyourfight:fortunes_favor>.addTooltip("\u00A76详见天顶巨兽章节任务");
 <item:meetyourfight:violet_bloom>.addTooltip("\u00A7c击杀薄暮之锋-罗莎琳可获得");
-<item:meetyourfight:violet_bloom>.addTooltip("\u00A7e详见天顶巨兽章节任务");
+<item:meetyourfight:violet_bloom>.addTooltip("\u00A76详见天顶巨兽章节任务");
 <item:meetyourfight:fossil_bait>.addTooltip("\u00A7e建议通过合成复制");
 <item:meetyourfight:fossil_bait>.addTooltip("\u00A7c在玩家死亡后可能会消失");
 <item:meetyourfight:haunted_bell>.addTooltip("\u00A7e建议通过合成复制");

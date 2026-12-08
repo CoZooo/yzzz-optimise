@@ -2,20 +2,20 @@
   "enchantments": [
     {
       "id": "minecraft:sharpness",
-      "lvl": 5
+      "lvl": 10
     },
     {
       "id": "chapter_of_yuusha_3_core:magic_energy",
       "lvl": 5
-    },
-    {
-      "id": "elementalcombat:ice_aspect"
     }
   ],
   "name": "slashblade_addon:frosty_cherry",
   "properties": {
     "attack_base": 28.0,
     "max_damage": 56,
+    "special_effects": [
+      "slashblade_addon:burst_drive"
+    ],
     "slash_art": "slashblade:drive_horizontal",
     "sword_type": [
       "bewitched"

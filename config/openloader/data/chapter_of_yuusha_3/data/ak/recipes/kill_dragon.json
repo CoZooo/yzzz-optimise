@@ -7,13 +7,9 @@
       "type": "slashblade:blade",
       "item": "slashblade:slashblade",
       "request": {
-        "name": "slashblade:yamato",
-        "sword_type": [
-          "broken",
-          "sealed"
-        ],
-        "proud_soul": 100000,
-        "refine": 10
+        "name": "slashblade:orotiagito",
+        "proud_soul": 80000,
+        "refine": 8
       }
     },
     "B": {
@@ -23,10 +19,10 @@
       "item": "minecraft:crying_obsidian"
     },
     "A": {
-      "item": "meetyourfight:fortunes_favor"
+      "item": "yuusha:dragon_soul"
     },
     "E": {
-      "item": "slashblade:proudsoul_trapezohedron"
+      "item": "slashblade:proudsoul_crystal"
     },
     "F": {
       "item": "majruszsdifficulty:enderium_ingot"

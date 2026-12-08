@@ -10,18 +10,14 @@
     },
     {
       "id": "apotheosis:scavenger",
-      "lvl": 3
-    },
-    {
-      "id": "elementalcombat:darkness_aspect",
-      "lvl": 1
+      "lvl": 5
     }
   ],
   "name": "slashblade:yasha_true",
   "properties": {
-    "attack_base": 36.0,
-    "max_damage": 72,
-    "slash_art": "slashblade_addon:rapid_blistering_swords",
+    "attack_base": 42.0,
+    "max_damage": 84,
+    "slash_art": "slashblade_addon:gale_swords",
     "sword_type": [
       "bewitched"
     ]

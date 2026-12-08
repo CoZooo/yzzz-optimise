@@ -593,10 +593,10 @@
 'goety:snareling_servant' : 'minecraft:resistance,lvl:4|attributeslib:vitality,lvl:10',
 'goety_cataclysm:ender_golem' : 'minecraft:resistance,lvl:4|attributeslib:vitality,lvl:10',
 
-'goety_iron:priest_servant' : 'enigmaticaddons:pure_resistance,lvl:4|attributeslib:vitality,lvl:10|minecraft:strength,lvl:15|immortalers_delight:prehistoric_powers,lvl:5|malum:gluttony,lvl:22',
-'goety_iron:cryomancer_servant' : 'enigmaticaddons:pure_resistance,lvl:4|attributeslib:vitality,lvl:10|minecraft:strength,lvl:15|immortalers_delight:prehistoric_powers,lvl:5|malum:gluttony,lvl:20',
+'goety_iron:priest_servant' : 'enigmaticaddons:pure_resistance,lvl:4|attributeslib:vitality,lvl:10|minecraft:strength,lvl:15|immortalers_delight:prehistoric_powers,lvl:5|malum:gluttony,lvl:40',
+'goety_iron:cryomancer_servant' : 'enigmaticaddons:pure_resistance,lvl:4|attributeslib:vitality,lvl:10|minecraft:strength,lvl:15|immortalers_delight:prehistoric_powers,lvl:5|malum:gluttony,lvl:40',
 'goety_iron:pyromancer_servant' : 'enigmaticaddons:pure_resistance,lvl:4|attributeslib:vitality,lvl:10|minecraft:strength,lvl:15|immortalers_delight:prehistoric_powers,lvl:5|malum:gluttony,lvl:40',
-'goety_iron:archevoker_servant' : 'enigmaticaddons:pure_resistance,lvl:4|attributeslib:vitality,lvl:10|minecraft:strength,lvl:15|immortalers_delight:prehistoric_powers,lvl:5|malum:gluttony,lvl:20',
+'goety_iron:archevoker_servant' : 'enigmaticaddons:pure_resistance,lvl:4|attributeslib:vitality,lvl:10|minecraft:strength,lvl:15|immortalers_delight:prehistoric_powers,lvl:5|malum:gluttony,lvl:40',
 'goety_iron:alchemist_servant' : 'enigmaticaddons:pure_resistance,lvl:4|attributeslib:vitality,lvl:10|minecraft:strength,lvl:15|immortalers_delight:prehistoric_powers,lvl:5|malum:gluttony,lvl:40',
 
 'goety:necromancer_servant' : 'minecraft:resistance,lvl:4|attributeslib:vitality,lvl:20|minecraft:strength,lvl:15|immortalers_delight:prehistoric_powers,lvl:5|malum:gluttony,lvl:70',
@@ -607,7 +607,7 @@
 'goety_cataclysm:watcher_servant' : 'minecraft:resistance,lvl:4|attributeslib:vitality,lvl:20|minecraft:strength,lvl:15|immortalers_delight:prehistoric_powers,lvl:3',
 'goety_cataclysm:the_prowler' : 'minecraft:resistance,lvl:4|attributeslib:vitality,lvl:20|minecraft:strength,lvl:15|immortalers_delight:prehistoric_powers,lvl:3',
 
-'goety_iron:dead_king_servant' : 'goety:shadow_walk,lvl:5|minecraft:resistance,lvl:4|attributeslib:vitality,lvl:30|minecraft:strength,lvl:15|immortalers_delight:prehistoric_powers,lvl:5|malum:gluttony,lvl:25|irons_spellbooks:charged,lvl:15|malum:cancerous_growth,lvl:21,duration:5',
+'goety_iron:dead_king_servant' : 'goety:shadow_walk,lvl:5|minecraft:resistance,lvl:4|attributeslib:vitality,lvl:30|minecraft:strength,lvl:15|immortalers_delight:prehistoric_powers,lvl:5|malum:gluttony,lvl:20|irons_spellbooks:charged,lvl:15|malum:cancerous_growth,lvl:21,duration:5',
 
 'revelationfix:heretic_servant' : 'minecraft:resistance,lvl:4|attributeslib:vitality,lvl:30|minecraft:strength,lvl:15|immortalers_delight:prehistoric_powers,lvl:5',
 'revelationfix:maverick_servant' : 'minecraft:resistance,lvl:4|attributeslib:vitality,lvl:30|minecraft:strength,lvl:15|immortalers_delight:prehistoric_powers,lvl:5',

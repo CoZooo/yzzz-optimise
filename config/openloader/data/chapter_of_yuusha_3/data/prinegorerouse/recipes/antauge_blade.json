@@ -23,25 +23,22 @@
       "item": "slashblade:proudsoul_trapezohedron"
     },
     "M": {
-      "item": "yuusha:ignitium_star"
+      "item": "cataclysm:ignitium_ingot"
     },
     "P": {
       "item": "prinegorerouse:chaos"
     },
     "R": {
-      "item": "goety:withered_manuscript"
-    },
-    "S": {
-      "item": "yuusha:ice_star"
+      "item": "prinegorerouse:aritemis"
     },
     "W": {
-      "item": "depthcrawler:ouroborosnecklace"
+      "item": "prinegorerouse:tartarus"
     }
   },
   "pattern": [
     "FPM",
     "RBW",
-    "SCF"
+    "MCF"
   ],
   "result": {
     "item": "slashblade:slashblade"

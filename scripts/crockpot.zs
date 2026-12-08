@@ -39,7 +39,7 @@
 <item:crockpot:gnaws_coin>.anyDamage().addTooltip("\u00A7c进食烹饪锅、便携烹饪锅制作的所有料理可获得");
 <item:crockpot:gnaws_coin>.anyDamage().addTooltip("\u00A76相关内容详见好好吃章节暴食的赞赏任务");
 <item:crockpot:gnaws_coin>.anyDamage().addTooltip("\u00A7e还可打开成就的“烹饪第一步”内“暴食会高兴”可查看还缺几个料理还没食用");
-<item:crockpot:gnaws_coin>.anyDamage().addTooltip("\u00A73该物品可用精魂坩埚进行复制");
+<item:crockpot:gnaws_coin>.anyDamage().addTooltip("\u00A73该物品可用精魂坩埚进行复制，在物品栏或者饰品栏内均可生效");
 <item:crockpot:gnaws_coin>.anyDamage().addTooltip("\u00A72用喂食升级完成「暴食会高兴」成就，会无法获得「暴食的赞赏」");
 <item:crockpot:gnaws_coin>.anyDamage().addTooltip("\u00A75考古利维坦尸骨内可疑沙子有极小几率获得，陈旧骨头可转变该可疑沙子");
 

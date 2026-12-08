@@ -13,16 +13,19 @@
       }
     },
 	"D": {
-      "item": "yuusha:blood_bone_heart"
+      "item": "celestial_artifacts:guardian_eye"
     },
     "N": {
       "item": "celestial_core:guardian_ocean_ingot"
+    },
+    "F": {
+      "item": "meetyourfight:mossy_tooth"
     }
   },
   "pattern": [
-    "NDN",
+    "NFN",
     "DBD",
-    "NDN"
+    "NFN"
   ],
   "result": {
     "item": "slashblade:slashblade"

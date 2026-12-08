@@ -41,6 +41,7 @@ import mods.jeitweaker.Jei;
 <item:confluence:putrid_scent>.anyDamage().addTooltip("\u00A7c无法通过宝箱获得，新增击杀虚空之花有几率获得");
 <item:confluence:putrid_scent>.anyDamage().addTooltip("\u00A76该饰品的神化暴击率为全伤害加成");
 <item:confluence:obsidian_rose>.anyDamage().addTooltip("\u00A7c新增击杀魅魔有几率获得");
+<item:confluence:obsidian_rose>.anyDamage().addTooltip("\u00A7e新增击杀咒怨死灵巫妖必定获得");
 <item:confluence:magic_quiver>.anyDamage().addTooltip("\u00A7c只有击杀末影人突变体有几率获得");
 <item:confluence:magic_quiver>.anyDamage().addTooltip("\u00A7e投射物伤害仅加成大部分箭矢类、三叉戟右击技能和极少模组弹射物，不包括大部分枪械和法术");
 <item:confluence:molten_quiver>.anyDamage().addTooltip("\u00A7c该饰品会导致冰刺聚晶等无法发射");

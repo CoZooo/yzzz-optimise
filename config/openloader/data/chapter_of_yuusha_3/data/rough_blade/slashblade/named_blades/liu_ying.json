@@ -10,11 +10,15 @@
     },
     {
       "id": "chapter_of_yuusha_3_core:magic_energy",
-      "lvl": 10
+      "lvl": 20
     },
     {
-      "id": "elementalcombat:light_aspect",
-      "lvl": 1
+      "id": "minecraft:power",
+      "lvl": 20
+    },
+    {
+      "id": "chapter_of_yuusha_3_core:sundering",
+      "lvl": 3
     }
   ],
   "name": "rough_blade:liu_ying",

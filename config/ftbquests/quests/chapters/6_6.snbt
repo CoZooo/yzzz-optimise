@@ -93,6 +93,7 @@
 				type: "xp"
 				xp: 100
 			}]
+			subtitle: "完成任一前置任务即可解锁"
 			tasks: [{
 				id: "4DC94666821EF2E3"
 				item: "malum:totemic_staff"
@@ -370,6 +371,7 @@
 				type: "xp"
 				xp: 100
 			}]
+			subtitle: "完成任一前置任务即可解锁"
 			tasks: [{
 				id: "6966EE19B7AA33FB"
 				item: "goety:empty_focus"
@@ -1046,7 +1048,7 @@
 			description: [
 				"可获得最高叠加至10级的暴食饕餮时刻效果。"
 				""
-				"&6在多样性达150点时，也可以获得暴食饕餮10级效果。"
+				"&6在多样性达200点时，也可以获得暴食饕餮10级效果。"
 			]
 			id: "176AFB9A6F824524"
 			rewards: [{
@@ -1959,7 +1961,6 @@
 				""
 				"&c与终末之环冲突，同时佩戴会无法造成伤害。"
 			]
-			hide_until_deps_complete: true
 			icon: "chapter_of_yuusha_3_core:arcane_specialty"
 			id: "24C2E0D826669615"
 			rewards: [
@@ -2014,7 +2015,6 @@
 				""
 				"&6可能具有一定的难度。"
 			]
-			hide_until_deps_complete: true
 			icon: "goose_curios:nine_demons_nine_calamities"
 			id: "398A203B262A1045"
 			rewards: [

@@ -7,31 +7,31 @@
   "wissen": 1000,
   "ingredients": [
     {
-      "item": "yuusha:sea_core"
+      "item": "cataclysm:abyssal_egg"
     },
     {
-      "item": "cataclysm:mech_eye"
+      "item": "goety:ominous_shard"
     },
     {
-      "item": "luminous_halloween:halloween_ingot"
+      "item": "call_of_drowner:seagold_nugget"
     },
     {
-      "item": "cataclysm:mech_eye"
+      "item": "goety:ominous_shard"
     },
     {
-      "item": "luminous_halloween:halloween_ingot"
+      "item": "call_of_drowner:seagold_nugget"
     },
     {
-      "item": "cataclysm:mech_eye"
+      "item": "goety:ominous_shard"
     },
     {
-      "item": "luminous_halloween:halloween_ingot"
+      "item": "call_of_drowner:seagold_nugget"
     },
     {
-      "item": "cataclysm:mech_eye"
+      "item": "goety:ominous_shard"
     },
     {
-      "item": "luminous_halloween:halloween_ingot"
+      "item": "call_of_drowner:seagold_nugget"
     }
   ]
 }

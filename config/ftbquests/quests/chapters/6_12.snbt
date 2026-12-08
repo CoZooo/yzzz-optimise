@@ -38,11 +38,9 @@
 				""
 				"&e拔刀剑材质：默认为简化材质。按“Alt”键可以暂时显示拔刀剑的材质。默认按“=”键可切换是否常规显示拔刀剑的材质。"
 				""
-				"&c请勿给女仆拔刀剑进行攻击，可能会导致游戏崩溃。"
-				""
 				"&6此路线开局发展极为艰难，但度过前期后较为简单。"
 				""
-				"&5玩家也可在魔爆章节内舍弃仙缘而选择堕魔线（在解锁此任务后可在魔爆章节看到额外的隐藏任务）。"
+				"&c玩家也可在魔爆章节内舍弃仙缘而选择堕魔线（在解锁此任务后可在魔爆章节看到额外的隐藏任务）。"
 			]
 			id: "3F9144237DCDF44B"
 			rewards: [{
@@ -79,7 +77,7 @@
 				type: "xp"
 				xp: 100
 			}]
-			subtitle: "&b魔伤剑路线"
+			subtitle: "&b魔伤剑路线-其一"
 			tasks: [{
 				id: "6E8B9E9900273D81"
 				item: {
@@ -248,17 +246,19 @@
 				}
 				type: "item"
 			}]
-			x: 5.5d
+			x: 8.5d
 			y: -1.0d
 		}
 		{
 			dependencies: ["3F9144237DCDF44B"]
 			description: [
-				"九剑·九意只能使用拔刀剑进行攻击。"
+				"「九剑·九意」只能使用拔刀剑进行攻击。"
 				""
 				"&e拔刀剑的近战攻击可以直接攻击烈阳巨灵、滑行魔石等天境生物，但会有减伤。"
 				""
 				"&6九剑归一诀等饰品的飞剑可能会导致卡顿，可以通过用鼠标对着饰品右击来开关飞剑。"
+				""
+				"&c「九剑·九意」需快捷栏内摆放拔刀剑获得加成，可兼容共振存储盘。"
 			]
 			icon: {
 				Count: 1
@@ -674,7 +674,7 @@
 				""
 				"&e利用利刀「白鞘」可获得各种需要小刀击杀的掉落物，比如疣猪兽精皮等。"
 				""
-				"&5物伤剑技大部分均为高频伤害，不好应付具有动态减伤的生物，可以选择跳过。相对于魔伤剑更为困难。"
+				"&5物伤剑技大部分均为高频伤害，不好应付具有动态减伤的生物，可以选择跳过。"
 				"{@pagebreak}"
 			]
 			icon: "minecraft:iron_ingot"
@@ -684,7 +684,7 @@
 				type: "xp"
 				xp: 100
 			}]
-			subtitle: "&c物伤剑路线"
+			subtitle: "&c物伤剑路线-其一"
 			tasks: [{
 				id: "3949EF88196655D8"
 				item: {
@@ -727,8 +727,12 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["7E0ABBF0AE5F297C"]
-			description: ["「大地之刃」：击杀虚空之花有几率获得。"]
+			dependencies: ["33732BC6796F508C"]
+			description: [
+				"大地之刃：拔刀剑击杀虚空之花有几率获得。"
+				""
+				"&6具有魔灵强化10级附魔。"
+			]
 			icon: "bosses_of_mass_destruction:void_thorn"
 			id: "0C2C09598C14CC3E"
 			rewards: [{
@@ -736,105 +740,58 @@
 				type: "xp"
 				xp: 100
 			}]
-			subtitle: "SA：波刀龙胆"
-			tasks: [
-				{
-					id: "4145917185ADF75E"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							Parent: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "slashblade_addon:model/terra/terra.obj"
-								RepairCounter: 0
-								SpecialAttackType: "slashblade:wave_edge"
-								StandbyRenderType: 5b
-								SummonedSwordColor: -13253103
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "slashblade_addon:model/terra/terra.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 36.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 72
-								proudSoul: 0
-								translationKey: "item.slashblade_addon.terra_blade"
-							}
-						}
-						id: "slashblade:slashblade"
-						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 10s
-								}
-								{
-									id: "chapter_of_yuusha_3_core:magic_energy"
-									lvl: 5s
-								}
-								{
-									id: "elementalcombat:earth_aspect"
-									lvl: 1s
-								}
+			subtitle: "SA：次元斩"
+			tasks: [{
+				id: "4145917185ADF75E"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							AttackAmplifier: 0.0f
+							ComboRoot: "slashblade:standby"
+							Damage: 0
+							ModelName: "slashblade_addon:model/terra/terra.obj"
+							RepairCounter: 0
+							SpecialAttackType: "slashblade:wave_edge"
+							StandbyRenderType: 5b
+							SummonedSwordColor: -13253103
+							SummonedSwordColorInverse: 0b
+							TargetEntity: 0
+							TextureName: "slashblade_addon:model/terra/terra.png"
+							_onClick: 0b
+							adjustXYZ: [
+								0.0d
+								0.0d
+								0.0d
 							]
-							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "slashblade_addon:model/terra/terra.obj"
-								RepairCounter: 0
-								SpecialAttackType: "slashblade:wave_edge"
-								StandbyRenderType: 5b
-								SummonedSwordColor: -13253103
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "slashblade_addon:model/terra/terra.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 36.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 72
-								proudSoul: 0
-								translationKey: "item.slashblade_addon.terra_blade"
-							}
+							baseAttackModifier: 36.0f
+							currentCombo: "slashblade:none"
+							fallDecreaseRate: 0.0f
+							isBroken: 0b
+							isDefaultBewitched: 1b
+							isSealed: 0b
+							killCount: 0
+							lastActionTime: 0L
+							maxDamage: 72
+							proudSoul: 0
+							translationKey: "item.slashblade_addon.terra_blade"
 						}
 					}
-					match_nbt: true
-					type: "item"
-					weak_nbt_match: true
+					id: "slashblade:slashblade"
+					tag: {
+						bladeState: {
+							TextureName: "slashblade_addon:model/terra/terra.png"
+							translationKey: "item.slashblade_addon.terra_blade"
+						}
+					}
 				}
-				{
-					id: "1E8A5BA82FC00744"
-					item: "bosses_of_mass_destruction:void_thorn"
-					type: "item"
-				}
-			]
+				match_nbt: true
+				type: "item"
+				weak_nbt_match: true
+			}]
 			title: "「大地之刃」"
-			x: 7.0d
-			y: 14.0d
+			x: 8.5d
+			y: 15.5d
 		}
 		{
 			dependencies: ["67C6921D453977A8"]
@@ -870,15 +827,11 @@
 			description: [
 				"平突SA包括：无铭「无名」、「击柝」露台、「锐岩」露台、木刀「铁刀木」、洞爷湖。"
 				""
-				"&e除了直接制作外，也可用任意两把封刀、妖刀、印刀在工作台中无序合成获得无铭「无名」。"
+				"&6除了直接制作外，也可用任意两把封刀、妖刀、印刀在工作台中无序合成获得无铭「无名」。"
 				""
 				"&c无铭「无名」等高级拔刀剑在耐久归零后不会消失，而是会处于断刀状态。"
 				""
-				"&6连击B连：右击三下后，停顿后重复右击，即可释放，具有较高的伤害。"
-				""
 				"&3洞爷湖：与特定村民（武器匠）交易获得。"
-				""
-				"&2需注意，只能使用封刀形式的无铭「无名」进行合成，不能带有任何附魔。"
 				"{@pagebreak}"
 			]
 			icon: "graveyard:dark_iron_ingot"
@@ -1137,24 +1090,14 @@
 				"此路线无法使用除拔刀剑以外的武器。"
 				""
 				"&6精魂、疣猪兽精皮、灵魂等材料，都有特定的获取方式，详见此章节无铭刀「竹光」、利刀「白鞘」、名刀「银纸竹光」任务。"
-				""
-				"&e殽核「刺客」并非必须要用，仅供部分玩家使用。"
 			]
 			icon: "malum:infernal_spirit"
 			id: "3E9C9B72F47CCC77"
-			rewards: [
-				{
-					id: "1C4FECBDDE5F07D3"
-					type: "xp"
-					xp: 100
-				}
-				{
-					id: "7AB168A267EE6223"
-					item: "yuusha:focus_4_ass"
-					team_reward: true
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "1C4FECBDDE5F07D3"
+				type: "xp"
+				xp: 100
+			}]
 			tasks: [
 				{
 					id: "76E735E9BA6F37AB"
@@ -1171,13 +1114,8 @@
 					item: "nethersdelight:hoglin_hide"
 					type: "item"
 				}
-				{
-					id: "1DF3ECDE174223FF"
-					title: "戳我"
-					type: "checkmark"
-				}
 			]
-			title: "特定材料获取 \\& 殽核「刺客」"
+			title: "特定材料获取"
 			x: 4.0d
 			y: -1.0d
 		}
@@ -1186,19 +1124,19 @@
 			description: [
 				"基本设定：拔刀剑的基础伤害有所降低，但取而代之的是拔刀剑会有额外属性加成。"
 				""
-				"&6魔灵之力、魔能强度：两者均可以提高拔刀剑的魔伤SA伤害（包括幻影剑和刀光类）。魔伤SA虽然能增加魔法等级，但是并不享受魔法等级加成。"
+				"&6魔灵之力、魔能强度：两者均可以提高拔刀剑的魔伤SA伤害（包括幻影剑和刀光）。魔伤SA虽然能增加魔法等级，但是并不享受魔法等级加成。"
 				""
-				"&e魔伤SA伤害说明：魔伤SA可以享受魔灵之力、魔能强度及各种增加原版魔法伤害的加成，不享受近战暴击、近战必杀等加成。其中刀光类还额外享受近战攻击加成。"
+				"&e魔伤SA伤害说明：幻影剑和刀光可享受近战攻击力、魔灵之力、魔能强度及各种增加原版魔法伤害的加成，不享受近战暴击、近战必杀等物理加成。"
 				""
-				"&3物伤SA伤害说明：可以享受近战暴击、近战必杀等所有近战加成。"
+				"&3物伤SA伤害说明：虽然可享受近战暴击、近战必杀等所有近战加成，但除瞬空斩外均伤害较低。"
 				""
-				"&2元素战斗类型：拔刀剑近战攻击和物伤SA默认为无属性斩击类型伤害，而魔伤SA默认为无属性魔法类型伤害。武器如果有属性，则该属性会覆盖SA的属性。例如火属性附加的拔刀剑，魔伤SA为火属性魔法类型伤害。"
+				"&2元素战斗类型：拔刀剑默认为神属性勇者攻击类型。属性附加附魔可覆盖拔刀剑的元素战斗类型。"
 				""
 				"&c天道限制：&c法力值为零时，则攻击速度也会变为零；攻击速度为零时，魔能强度也会变为零。"
 				"{@pagebreak}"
 				"&c魔伤SA伤害粗略由低至高排序："
 				""
-				"1.烈风幻影剑、急袭幻影剑、云轮、因陀罗之怒：少量&6多段&r固定魔法伤害。"
+				"1.胧月夜櫻缭乱、烈风幻影剑、急袭幻影剑、云轮、因陀罗之怒：少量&6多段&r固定魔法伤害。"
 				""
 				"2.幻影刃、幻影刃-纵：一定量&6单段&r魔法伤害。"
 				""
@@ -1233,6 +1171,8 @@
 				"3.奶香一刀、円刃、旋刃、影舞：一定量&6多段&r物理伤害。"
 				""
 				"4.吸血镰：较大量&6多段&r物理伤害。"
+				""
+				"5.瞬空斩：较高量的&6单段&r物理伤害。"
 			]
 			icon: "slashblade:bladestand_1w"
 			id: "23678F021ED936BF"
@@ -1254,11 +1194,11 @@
 		{
 			dependencies: ["23678F021ED936BF"]
 			description: [
-				"拔刀剑在耐久归零时，会碎裂并爆出一定数量的破碎的耀魂，部分可能会有附魔，并非所有附魔都包括，部分附魔在黑名单内。"
+				"拔刀剑在耐久归零时，会碎裂并爆出一定数量的破碎耀魂。部分破碎耀魂可能会有附魔，但仅包括部分附魔。"
 				""
-				"&c利刀「白鞘」、封刀、印刀、妖刀在耐久归零后不会消失，只会处于断刀状态，而无铭刀「木偶」、无铭刀「竹光」会直接消失。"
+				"&c利刀「白鞘」、名刀「银纸竹光」、封刀、印刀、妖刀在耐久归零后不会消失，只会处于断刀状态，而无铭刀「竹光」会直接消失。"
 				""
-				"&e每100耀魂数会掉落1个破碎的耀魂，此整合包最多一次掉落64个。"
+				"&e每100耀魂数掉落1个破碎耀魂，一次最多掉落64个。"
 				""
 				"&6有附魔的破碎的耀魂用于刀挂台附魔时仅有25%的成功概率。"
 			]
@@ -1288,13 +1228,15 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["36543904329CB9AE"]
+			dependencies: ["7F8988206F5785D9"]
 			description: [
-				"包括无神「无刃」、千恋万花。"
+				"幻刃风暴SE包括：大部分较低魔伤SA的拔刀剑具有。"
 				""
 				"&c需玩家的原版经验等级有30级才能使用幻刃风暴SE。"
 				""
 				"&6幻刃风暴SE：右击或左击均可快速施放一道幻影刃。"
+				""
+				"&e解锁：需开启邪术学研究才能看到此武器合成表，相关内容详见咒法章节奥秘全典任务。"
 			]
 			icon: "goety:ominous_orb"
 			id: "0089B807A92B980B"
@@ -1304,110 +1246,103 @@
 				xp: 100
 			}]
 			subtitle: "SE：幻刃风暴"
-			tasks: [
-				{
-					id: "1517295B380D7559"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							Parent: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "slashblade_addon:model/kirisaya/kirisaya.obj"
-								RepairCounter: 0
-								SpecialAttackType: "slashblade:drive_horizontal"
-								SpecialEffects: ["slashblade_addon:burst_drive"]
-								StandbyRenderType: 4b
-								SummonedSwordColor: -12512187
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "slashblade_addon:model/kirisaya/kirisaya.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 47.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 94
-								proudSoul: 0
-								translationKey: "item.slashblade_addon.kirisaya"
-							}
-						}
-						id: "slashblade:slashblade"
-						tag: {
-							Enchantments: [
-								{
-									id: "enigmaticlegacy:slayer"
-									lvl: 10s
-								}
-								{
-									id: "minecraft:sharpness"
-									lvl: 10s
-								}
-								{
-									id: "chapter_of_yuusha_3_core:magic_energy"
-									lvl: 5s
-								}
-								{
-									id: "elementalcombat:thunder_aspect"
-									lvl: 1s
-								}
+			tasks: [{
+				id: "1517295B380D7559"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							AttackAmplifier: 0.0f
+							ComboRoot: "slashblade:standby"
+							Damage: 0
+							ModelName: "slashblade_addon:model/kirisaya/kirisaya.obj"
+							RepairCounter: 0
+							SpecialAttackType: "slashblade:drive_horizontal"
+							SpecialEffects: ["slashblade_addon:burst_drive"]
+							StandbyRenderType: 4b
+							SummonedSwordColor: -12512187
+							SummonedSwordColorInverse: 0b
+							TargetEntity: 0
+							TextureName: "slashblade_addon:model/kirisaya/kirisaya.png"
+							_onClick: 0b
+							adjustXYZ: [
+								0.0d
+								0.0d
+								0.0d
 							]
-							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "slashblade_addon:model/kirisaya/kirisaya.obj"
-								RepairCounter: 0
-								SpecialAttackType: "slashblade:drive_horizontal"
-								SpecialEffects: ["slashblade_addon:burst_drive"]
-								StandbyRenderType: 4b
-								SummonedSwordColor: -12512187
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "slashblade_addon:model/kirisaya/kirisaya.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 47.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 94
-								proudSoul: 0
-								translationKey: "item.slashblade_addon.kirisaya"
-							}
+							baseAttackModifier: 47.0f
+							currentCombo: "slashblade:none"
+							fallDecreaseRate: 0.0f
+							isBroken: 0b
+							isDefaultBewitched: 1b
+							isSealed: 0b
+							killCount: 0
+							lastActionTime: 0L
+							maxDamage: 94
+							proudSoul: 0
+							translationKey: "item.slashblade_addon.kirisaya"
 						}
 					}
-					match_nbt: true
-					type: "item"
-					weak_nbt_match: true
+					id: "slashblade:slashblade"
+					tag: {
+						Enchantments: [
+							{
+								id: "enigmaticlegacy:slayer"
+								lvl: 10s
+							}
+							{
+								id: "minecraft:sharpness"
+								lvl: 10s
+							}
+							{
+								id: "chapter_of_yuusha_3_core:magic_energy"
+								lvl: 5s
+							}
+							{
+								id: "elementalcombat:thunder_aspect"
+								lvl: 1s
+							}
+						]
+						bladeState: {
+							AttackAmplifier: 0.0f
+							ComboRoot: "slashblade:standby"
+							Damage: 0
+							ModelName: "slashblade_addon:model/kirisaya/kirisaya.obj"
+							RepairCounter: 0
+							SpecialAttackType: "slashblade:drive_horizontal"
+							SpecialEffects: ["slashblade_addon:burst_drive"]
+							StandbyRenderType: 4b
+							SummonedSwordColor: -12512187
+							SummonedSwordColorInverse: 0b
+							TargetEntity: 0
+							TextureName: "slashblade_addon:model/kirisaya/kirisaya.png"
+							_onClick: 0b
+							adjustXYZ: [
+								0.0d
+								0.0d
+								0.0d
+							]
+							baseAttackModifier: 47.0f
+							currentCombo: "slashblade:none"
+							fallDecreaseRate: 0.0f
+							isBroken: 0b
+							isDefaultBewitched: 1b
+							isSealed: 0b
+							killCount: 0
+							lastActionTime: 0L
+							maxDamage: 94
+							proudSoul: 0
+							translationKey: "item.slashblade_addon.kirisaya"
+						}
+					}
 				}
-				{
-					id: "7D4A27136D2AFF64"
-					item: "goety:ominous_orb"
-					type: "item"
-				}
-			]
+				match_nbt: true
+				type: "item"
+				weak_nbt_match: true
+			}]
 			title: "无神「无刃」"
-			x: 8.5d
-			y: 11.0d
+			x: 10.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["0CBDBDC184294986"]
@@ -1514,9 +1449,9 @@
 				""
 				"&6特殊行动：此整合包默认按G键进行特殊行动，同时按下Shift+W+G键，可以瞬移到锁定生物处。需消耗剑意。"
 				""
-				"&eSA 2.0：在释放SA前，如果保持长按，会继续蓄力（有铁砧声效），消耗更多的剑意值，释放更为强力的SA，根据蓄力时间可变为SA 1.5 和 SA 2.0。"
+				"&eSA 2.0：在释放SA前，如果保持长按，会继续蓄力（有铁砧声效），消耗更多的剑意值，释放更为强力的SA（伤害更高），根据蓄力时间可变为SA 1.5 和 SA 2.0。"
 				""
-				"&5模组特性：第三人称或者其他玩家看拔刀剑攻击动作会特别掉帧。"
+				"&3魔灵强化附魔：只能给无魔灵强化附魔的拔刀剑上魔灵强化附魔书，而魔灵强化附魔书等级可用铁砧合成升级。"
 			]
 			icon: "slashblade:bladestand_v"
 			id: "4736B6B47EA082C8"
@@ -1573,48 +1508,43 @@
 		}
 		{
 			dependencies: ["44B24250ADB545EE"]
+			description: [
+				"天罡血炼需玩家自身有吸血能力，才能把溢出的吸血转化为伤害吸收。"
+				""
+				"阴阳玉可且只可免疫怪物精英属性的反射伤害。"
+			]
 			id: "3937F7C429C68422"
 			rewards: [{
 				id: "5B3D6E870F682A0D"
 				type: "xp"
 				xp: 100
 			}]
-			tasks: [{
-				id: "0089366DF7813118"
-				item: "chapter_of_yuusha_3_core:cy3_excessive_treatment"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "0089366DF7813118"
+					item: "chapter_of_yuusha_3_core:cy3_excessive_treatment"
+					type: "item"
+				}
+				{
+					id: "64F427A5640C5EF1"
+					item: "chapter_of_yuusha_3_core:recoil_absorber"
+					type: "item"
+				}
+			]
 			title: "天罡血炼"
 			x: 10.0d
 			y: -1.0d
 		}
 		{
-			dependencies: ["44B24250ADB545EE"]
-			id: "0B0A6580C7ED971A"
-			rewards: [{
-				id: "5C843E274E463F5E"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "7A1B0AC3DCB10992"
-				item: "chapter_of_yuusha_3_core:recoil_absorber"
-				type: "item"
-			}]
-			title: "阴阳玉"
-			x: 8.5d
-			y: -1.0d
-		}
-		{
 			dependencies: ["67C6921D453977A8"]
 			description: [
-				"拔刀剑分类：可根据输出路线分为&c物伤剑&r和&b魔伤剑&r。所有物伤剑自带&c力量&r附魔，而所有魔伤剑自带&b魔灵&r附魔。"
+				"拔刀剑分类：可根据输出路线分为&c物伤剑&r和&b魔伤剑&r。大部分物伤剑自带&c力量&r附魔，大部分魔伤剑自带&b魔灵强化&r附魔。"
 				""
 				"&6剑意：释放SA需要消耗剑意（显示在饱食度上方），剑意上限可通过穿戴专属盔甲增加。"
 				""
 				"&e剑意回复：可自然回复，用拔刀剑近战攻击也可回复，评分越高回复越多，剑道越高回复越多。"
 				""
-				"&2特殊附魔：部分拔刀剑上会有平时无法获得的或者互相冲突的附魔，取下后会无法再打上附魔。背刺附魔只有无铭「无名」级别以上的魔伤或物伤剑才能直接附魔。"
+				"&2特殊附魔：部分拔刀剑上会有平时无法获得的或者互相冲突的附魔，取下后会无法再打上附魔。背刺、死神祝福附魔只有高级拔刀剑才能直接附魔。"
 				""
 				"&5剑气：当耀魂数在1000以上且有较高评分时，拔刀剑右击会附带魔伤剑气。"
 			]
@@ -1635,11 +1565,13 @@
 			y: 0.5d
 		}
 		{
-			dependencies: ["7E0ABBF0AE5F297C"]
+			dependencies: ["0D49C142D009F289"]
 			description: [
 				"该SE包括：柯罗诺斯「始源之枪」。只能使用一次的圣枪，会将目标实体移除而非击杀。"
 				""
-				"&e虚诞：无论是左键攻击还是右键攻击或者施放SA技能，使用后就会消失。"
+				"&6虚诞：无论是左键攻击还是右键攻击或者施放SA技能，使用后就会消失。"
+				""
+				"&c此武器并无太大用处。"
 			]
 			icon: "yuusha:dragon_heart"
 			id: "4B4B3B0409CA44D4"
@@ -1649,105 +1581,61 @@
 				xp: 100
 			}]
 			subtitle: "SE：虚诞"
-			tasks: [
-				{
-					id: "10CA4EE81DF3C7A4"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							Parent: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "prinegorerouse:model/named/custom/chronossy/chronossy.obj"
-								RepairCounter: 0
-								SpecialAttackType: "slashblade:sakura_end"
-								SpecialEffects: ["prinegorerouse:empty"]
-								StandbyRenderType: 4b
-								SummonedSwordColor: -514059
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "prinegorerouse:model/named/custom/chronossy/chronossy.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 100.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 200
-								proudSoul: 0
-								translationKey: "item.prinegorerouse.chronossy_blade"
-							}
-						}
-						id: "slashblade:slashblade"
-						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:power"
-									lvl: 20s
-								}
-								{
-									id: "chapter_of_yuusha_3_core:magic_energy"
-									lvl: 20s
-								}
+			tasks: [{
+				id: "10CA4EE81DF3C7A4"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							AttackAmplifier: 0.0f
+							ComboRoot: "slashblade:standby"
+							Damage: 0
+							ModelName: "prinegorerouse:model/named/custom/chronossy/chronossy.obj"
+							RepairCounter: 0
+							SpecialAttackType: "slashblade:sakura_end"
+							SpecialEffects: ["prinegorerouse:empty"]
+							StandbyRenderType: 4b
+							SummonedSwordColor: -514059
+							SummonedSwordColorInverse: 0b
+							TargetEntity: 0
+							TextureName: "prinegorerouse:model/named/custom/chronossy/chronossy.png"
+							_onClick: 0b
+							adjustXYZ: [
+								0.0d
+								0.0d
+								0.0d
 							]
-							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "prinegorerouse:model/named/custom/chronossy/chronossy.obj"
-								RepairCounter: 0
-								SpecialAttackType: "slashblade:sakura_end"
-								SpecialEffects: ["prinegorerouse:empty"]
-								StandbyRenderType: 4b
-								SummonedSwordColor: -514059
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "prinegorerouse:model/named/custom/chronossy/chronossy.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 100.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 200
-								proudSoul: 0
-								translationKey: "item.prinegorerouse.chronossy_blade"
-							}
+							baseAttackModifier: 100.0f
+							currentCombo: "slashblade:none"
+							fallDecreaseRate: 0.0f
+							isBroken: 0b
+							isDefaultBewitched: 1b
+							isSealed: 0b
+							killCount: 0
+							lastActionTime: 0L
+							maxDamage: 200
+							proudSoul: 0
+							translationKey: "item.prinegorerouse.chronossy_blade"
 						}
 					}
-					match_nbt: true
-					type: "item"
-					weak_nbt_match: true
+					id: "slashblade:slashblade"
+					tag: {
+						bladeState: {
+							TextureName: "prinegorerouse:model/named/custom/chronossy/chronossy.png"
+							translationKey: "item.prinegorerouse.chronossy_blade"
+						}
+					}
 				}
-				{
-					id: "13C365958AD56FC8"
-					item: "yuusha:dragon_heart"
-					type: "item"
-				}
-			]
+				match_nbt: true
+				type: "item"
+				weak_nbt_match: true
+			}]
 			title: "&4柯罗诺斯「始源之枪」"
 			x: 7.0d
-			y: 23.0d
+			y: 26.0d
 		}
 		{
-			dependencies: ["7E0ABBF0AE5F297C"]
+			dependencies: ["0D49C142D009F289"]
 			description: [
 				"该SA包括：「长夜」残月。"
 				""
@@ -1763,112 +1651,60 @@
 				xp: 100
 			}]
 			subtitle: "SA：生命同步打击"
-			tasks: [
-				{
-					id: "0C605509569090D4"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							Parent: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "rough_blade:models/the_waning_moon.obj"
-								RepairCounter: 0
-								SpecialAttackType: "chapter_of_yuusha_3_core:synced_health_bypass"
-								SpecialEffects: ["rough_blade:the_waning_moon"]
-								StandbyRenderType: 1b
-								SummonedSwordColor: -15132304
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "rough_blade:textures/model/the_waning_moon.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 1000.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 2000
-								proudSoul: 0
-								translationKey: "item.rough_blade.the_waning_moon"
-							}
-						}
-						id: "slashblade:slashblade"
-						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "enigmaticlegacy:slayer"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 20s
-								}
-								{
-									id: "chapter_of_yuusha_3_core:magic_energy"
-									lvl: 20s
-								}
+			tasks: [{
+				id: "0C605509569090D4"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							AttackAmplifier: 0.0f
+							ComboRoot: "slashblade:standby"
+							Damage: 0
+							ModelName: "rough_blade:models/the_waning_moon.obj"
+							RepairCounter: 0
+							SpecialAttackType: "chapter_of_yuusha_3_core:synced_health_bypass"
+							SpecialEffects: ["rough_blade:the_waning_moon"]
+							StandbyRenderType: 1b
+							SummonedSwordColor: -15132304
+							SummonedSwordColorInverse: 0b
+							TargetEntity: 0
+							TextureName: "rough_blade:textures/model/the_waning_moon.png"
+							_onClick: 0b
+							adjustXYZ: [
+								0.0d
+								0.0d
+								0.0d
 							]
-							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "rough_blade:models/the_waning_moon.obj"
-								RepairCounter: 0
-								SpecialAttackType: "chapter_of_yuusha_3_core:synced_health_bypass"
-								SpecialEffects: ["rough_blade:the_waning_moon"]
-								StandbyRenderType: 1b
-								SummonedSwordColor: -15132304
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "rough_blade:textures/model/the_waning_moon.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 1000.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 2000
-								proudSoul: 0
-								translationKey: "item.rough_blade.the_waning_moon"
-							}
+							baseAttackModifier: 1000.0f
+							currentCombo: "slashblade:none"
+							fallDecreaseRate: 0.0f
+							isBroken: 0b
+							isDefaultBewitched: 1b
+							isSealed: 0b
+							killCount: 0
+							lastActionTime: 0L
+							maxDamage: 2000
+							proudSoul: 0
+							translationKey: "item.rough_blade.the_waning_moon"
 						}
 					}
-					match_nbt: true
-					type: "item"
-					weak_nbt_match: true
+					id: "slashblade:slashblade"
+					tag: {
+						bladeState: {
+							TextureName: "rough_blade:textures/model/the_waning_moon.png"
+							translationKey: "item.rough_blade.the_waning_moon"
+						}
+					}
 				}
-				{
-					id: "376CDDE973CA6AE3"
-					item: "avaritia:infinity_catalyst"
-					type: "item"
-				}
-			]
+				match_nbt: true
+				type: "item"
+				weak_nbt_match: true
+			}]
 			x: 7.0d
-			y: 29.0d
+			y: 30.5d
 		}
 		{
-			dependencies: ["7E0ABBF0AE5F297C"]
+			dependencies: ["0D49C142D009F289"]
 			description: [
 				"击杀末影龙可获得魔剑「阎魔刀」，可通过合成修复。"
 				""
@@ -1882,108 +1718,57 @@
 				xp: 100
 			}]
 			subtitle: "SA：次元斩"
-			tasks: [
-				{
-					id: "430BE222B5FF719A"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							Parent: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "slashblade:model/named/yamato.obj"
-								RepairCounter: 0
-								SpecialAttackType: "slashblade:judgement_cut"
-								StandbyRenderType: 1b
-								SummonedSwordColor: -12512187
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "slashblade:model/named/yamato.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 67.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 40
-								proudSoul: 0
-								translationKey: "item.slashblade.yamato"
-							}
-						}
-						id: "slashblade:slashblade"
-						tag: {
-							Enchantments: [
-								{
-									id: "enigmaticlegacy:slayer"
-									lvl: 20s
-								}
-								{
-									id: "chapter_of_yuusha_3_core:magic_energy"
-									lvl: 10s
-								}
-								{
-									id: "minecraft:soul_speed"
-									lvl: 5s
-								}
-								{
-									id: "elementalcombat:darkness_aspect"
-									lvl: 1s
-								}
+			tasks: [{
+				id: "430BE222B5FF719A"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							AttackAmplifier: 0.0f
+							ComboRoot: "slashblade:standby"
+							Damage: 0
+							ModelName: "slashblade:model/named/yamato.obj"
+							RepairCounter: 0
+							SpecialAttackType: "slashblade:judgement_cut"
+							StandbyRenderType: 1b
+							SummonedSwordColor: -12512187
+							SummonedSwordColorInverse: 0b
+							TargetEntity: 0
+							TextureName: "slashblade:model/named/yamato.png"
+							_onClick: 0b
+							adjustXYZ: [
+								0.0d
+								0.0d
+								0.0d
 							]
-							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "slashblade:model/named/yamato.obj"
-								RepairCounter: 0
-								SpecialAttackType: "slashblade:judgement_cut"
-								StandbyRenderType: 1b
-								SummonedSwordColor: -12512187
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "slashblade:model/named/yamato.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 67.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 40
-								proudSoul: 0
-								translationKey: "item.slashblade.yamato"
-							}
+							baseAttackModifier: 67.0f
+							currentCombo: "slashblade:none"
+							fallDecreaseRate: 0.0f
+							isBroken: 0b
+							isDefaultBewitched: 1b
+							isSealed: 0b
+							killCount: 0
+							lastActionTime: 0L
+							maxDamage: 40
+							proudSoul: 0
+							translationKey: "item.slashblade.yamato"
 						}
 					}
-					match_nbt: true
-					type: "item"
-					weak_nbt_match: true
+					id: "slashblade:slashblade"
+					tag: {
+						bladeState: {
+							TextureName: "slashblade:model/named/yamato.png"
+							translationKey: "item.slashblade.yamato"
+						}
+					}
 				}
-				{
-					id: "7FC7A47737C3D786"
-					item: "irons_spellbooks:dragonskin"
-					type: "item"
-				}
-			]
+				match_nbt: true
+				type: "item"
+				weak_nbt_match: true
+			}]
 			title: "魔剑「阎魔刀」"
 			x: 7.0d
-			y: 15.5d
+			y: 12.5d
 		}
 		{
 			dependencies: ["67C6921D453977A8"]
@@ -1994,7 +1779,7 @@
 				""
 				"&e击杀1000只怪物可晋升为A级灵根，评分上限为S。"
 				""
-				"&6击杀「库库尔坎」可晋升为S级灵根，评分上限为SS。"
+				"&6击杀「混沌魔影」可晋升为S级灵根，评分上限为SS。"
 				""
 				"&c使用「枯竭龙骨」晋升为S+级灵根，评分上限为SSS。"
 				""
@@ -2050,7 +1835,7 @@
 			description: [
 				"王权SA包括：利刀「铁」露台、利刀「苍梅」、利刀「无名」红玉。"
 				""
-				"&e王权：目标实体陷入缓慢和虚弱，提高自身抗性。"
+				"&6王权：目标实体陷入缓慢和虚弱，提高自身抗性。"
 				"{@pagebreak}"
 				"不朽SA包括：名刀「武士刀」、名刀「太刀」、名刀「金刚」露台、名刀「玄钰」露台。"
 				""
@@ -2410,7 +2195,7 @@
 			description: [
 				"旋风剑舞SA包括：风暴之刃·「岚」、无限剑制·「王之财宝」。"
 				""
-				"&e旋风剑舞：伤害极低，但可在一定程度上控制目标。"
+				"&6旋风剑舞：伤害极低，但可在一定程度上控制目标。"
 				"{@pagebreak}"
 			]
 			icon: "minecraft:totem_of_undying"
@@ -2529,7 +2314,7 @@
 			description: [
 				"琉璃梵城SA包括：「荧光」、「风来之刃」、宝刀「山吹」露台。"
 				""
-				"&e琉璃梵城：在自身周围产生一个超小型领域，可以抵挡刀基础伤害×3倍的伤害。"
+				"&6琉璃梵城：在自身周围产生一个超小型领域，可以抵挡刀基础伤害×3倍的伤害。"
 			]
 			icon: "forbidden_arcanus:deorum_ingot"
 			id: "381C7F9A399295D0"
@@ -2693,7 +2478,7 @@
 			description: [
 				"冰之皇SA包括：「雪鸦」、狐月刀「白狐」。"
 				""
-				"&e冰之皇：以自身为中心，冻结除自身外所有生物，持续10秒，玩家对冻结生物造成的伤害×130%。"
+				"&6冰之皇：以自身为中心，冻结除自身外所有生物，持续10秒，玩家对冻结生物造成的伤害×130%。"
 			]
 			icon: "minecraft:snowball"
 			id: "65B1D08377E45240"
@@ -2809,7 +2594,7 @@
 			description: [
 				"君焰SA包括:「暗鸦」、狐月刀「黑狐」。"
 				""
-				"&e君焰：释放后在使用者周围迸发火焰。"
+				"&6君焰：释放后在使用者周围迸发火焰。"
 			]
 			icon: "minecraft:blaze_powder"
 			id: "16D77EAF149240B8"
@@ -2922,7 +2707,11 @@
 		}
 		{
 			dependencies: ["5D21AA5310E26507"]
-			description: ["终焉樱SA包括：「亚特坎」、妖刀「红樱」。"]
+			description: [
+				"终焉樱SA包括：「亚特坎」、妖刀「红樱」。"
+				""
+				"&6终焉樱：发出数道物理连斩。"
+			]
 			icon: "celestial_core:sakura_steel"
 			id: "1A21B90371E960F7"
 			rewards: [{
@@ -3033,11 +2822,13 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["369C7A9A9F99851C"]
+			dependencies: ["7A59770A0EFBAB36"]
 			description: [
 				"时间零SA包括：型月刀「空之境界」伊恩「永恒时光之轮·永劫根源魔枪」。"
 				""
-				"&e时间零：短时间大幅提高自身移速和攻击速度，周围生物无法移动。"
+				"&6时间零：短时间大幅提高自身移速和攻击速度，周围生物无法移动。"
+				""
+				"&c谨慎使用！可能会导致其它玩家永久失明。"
 			]
 			icon: "deep_aether:aerglow_blossom"
 			id: "485AC6C588EBF78B"
@@ -3152,10 +2943,10 @@
 				}
 			]
 			x: 5.5d
-			y: 9.5d
+			y: 11.0d
 		}
 		{
-			dependencies: ["369C7A9A9F99851C"]
+			dependencies: ["7A59770A0EFBAB36"]
 			description: ["奶香一刀SA包括：「薙草之稻光」、神威刀「虎杖丸」。"]
 			icon: "cataclysm:essence_of_the_storm"
 			id: "0985D4B023515E73"
@@ -3205,53 +2996,8 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:looting"
-									lvl: 10s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 5s
-								}
-								{
-									id: "celestial_enchantments:fierce_slash"
-									lvl: 3s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "shizuku:model/shizuku/ticao.obj"
-								RepairCounter: 0
-								SpecialAttackType: "shizuku:leisa"
-								SpecialEffects: ["shizuku:leise"]
-								StandbyRenderType: 1b
-								SummonedSwordColor: -6736897
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "shizuku:model/shizuku/ticao.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 46.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 92
-								proudSoul: 0
 								translationKey: "item.shizuku.engulfing_lightning"
 							}
 						}
@@ -3298,48 +3044,8 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 5s
-								}
-								{
-									id: "celestial_enchantments:fierce_slash"
-									lvl: 3s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "slashblade_addon:model/kamuy/kamuy.obj"
-								RepairCounter: 0
-								SpecialAttackType: "shizuku:leisa"
-								StandbyRenderType: 2b
-								SummonedSwordColor: -5262117
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "slashblade_addon:model/kamuy/kamuy.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 34.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 68
-								proudSoul: 0
 								translationKey: "item.slashblade_addon.kamuy_none"
 							}
 						}
@@ -3350,10 +3056,10 @@
 				}
 			]
 			x: 5.5d
-			y: 11.0d
+			y: 12.5d
 		}
 		{
-			dependencies: ["369C7A9A9F99851C"]
+			dependencies: ["7A59770A0EFBAB36"]
 			description: ["円刃SA包括：「折刀」、「童子切安纲」。"]
 			icon: "goety:cursed_ingot"
 			id: "63E72AD89CDE7F0B"
@@ -3402,48 +3108,9 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 5s
-								}
-								{
-									id: "celestial_enchantments:revenge"
-									lvl: 3s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "ak:model/named/pocket_knife/sange.obj"
-								RepairCounter: 0
-								SpecialAttackType: "slashblade:circle_slash"
-								StandbyRenderType: 4b
-								SummonedSwordColor: -1
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "ak:model/named/pocket_knife/blood.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 33.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
 								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 66
-								proudSoul: 0
 								translationKey: "item.ak.pocket_knife"
 							}
 						}
@@ -3490,48 +3157,8 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 5s
-								}
-								{
-									id: "celestial_enchantments:revenge"
-									lvl: 3s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "ak:model/named/child/sange.obj"
-								RepairCounter: 0
-								SpecialAttackType: "slashblade:circle_slash"
-								StandbyRenderType: 3b
-								SummonedSwordColor: -16732515
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "ak:model/named/child/blood.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 38.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 76
-								proudSoul: 0
 								translationKey: "item.ak.child"
 							}
 						}
@@ -3542,10 +3169,10 @@
 				}
 			]
 			x: 5.5d
-			y: 12.5d
+			y: 14.0d
 		}
 		{
-			dependencies: ["369C7A9A9F99851C"]
+			dependencies: ["7A59770A0EFBAB36"]
 			description: ["旋刃SA包括：侍月刀「炎水薄斩」、厄瑞波斯「永黯沉寂」。"]
 			icon: "immortalers_delight:leisamboo_block"
 			id: "1214435404341E30"
@@ -3594,48 +3221,8 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 5s
-								}
-								{
-									id: "celestial_enchantments:cluster_awareness"
-									lvl: 3s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "slashblade_addon:model/blademaster/blademaster.obj"
-								RepairCounter: 0
-								SpecialAttackType: "slashblade_addon:spiral_edge"
-								StandbyRenderType: 2b
-								SummonedSwordColor: -13421569
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "slashblade_addon:model/blademaster/aquablaze.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 37.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 74
-								proudSoul: 0
 								translationKey: "item.slashblade_addon.aquablaze"
 							}
 						}
@@ -3686,52 +3273,8 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 10s
-								}
-								{
-									id: "celestial_enchantments:fatal_blow"
-									lvl: 3s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "prinegorerouse:model/named/custom/erebus/erebus.obj"
-								RepairCounter: 0
-								SpecialAttackType: "slashblade_addon:spiral_edge"
-								SpecialEffects: [
-									"prinegorerouse:oracle"
-									"prinegorerouse:reverse_power"
-								]
-								StandbyRenderType: 4b
-								SummonedSwordColor: -6087011
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "prinegorerouse:model/named/custom/erebus/erebus.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 65.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 130
-								proudSoul: 0
 								translationKey: "item.prinegorerouse.erebus_blade"
 							}
 						}
@@ -3742,10 +3285,10 @@
 				}
 			]
 			x: 5.5d
-			y: 14.0d
+			y: 15.5d
 		}
 		{
-			dependencies: ["369C7A9A9F99851C"]
+			dependencies: ["7A59770A0EFBAB36"]
 			description: ["影舞SA包括：「狄克维多」、海格力斯「闪耀之星」、神威刀「阿贝」。"]
 			icon: "immortalers_delight:evolutcorn_block"
 			id: "67F12FFFD25BE85D"
@@ -3794,48 +3337,8 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 5s
-								}
-								{
-									id: "celestial_enchantments:cluster_awareness"
-									lvl: 3s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "ak:model/named/dick_wido/sange.obj"
-								RepairCounter: 0
-								SpecialAttackType: "slashblade_addon:fire_spiral"
-								StandbyRenderType: 3b
-								SummonedSwordColor: -1169920
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "ak:model/named/dick_wido/blood.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 44.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 88
-								proudSoul: 0
 								translationKey: "item.ak.dick_wido"
 							}
 						}
@@ -3883,49 +3386,8 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 10s
-								}
-								{
-									id: "celestial_enchantments:magic_blade"
-									lvl: 3s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "prinegorerouse:model/named/custom/hercules/hercules_blade.obj"
-								RepairCounter: 0
-								SpecialAttackType: "slashblade_addon:fire_spiral"
-								SpecialEffects: ["prinegorerouse:oracle"]
-								StandbyRenderType: 4b
-								SummonedSwordColor: -1169920
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "prinegorerouse:model/named/custom/hercules/hercules_blade.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 64.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 128
-								proudSoul: 0
 								translationKey: "item.prinegorerouse.hercules_blade"
 							}
 						}
@@ -3972,48 +3434,8 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 10s
-								}
-								{
-									id: "celestial_enchantments:hidden_blade"
-									lvl: 3s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "slashblade_addon:model/kamuy/kamuy.obj"
-								RepairCounter: 0
-								SpecialAttackType: "slashblade_addon:fire_spiral"
-								StandbyRenderType: 2b
-								SummonedSwordColor: -1169920
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "slashblade_addon:model/kamuy/fire.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 39.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 78
-								proudSoul: 0
 								translationKey: "item.slashblade_addon.kamuy_fire"
 							}
 						}
@@ -4024,18 +3446,18 @@
 				}
 			]
 			x: 5.5d
-			y: 15.5d
+			y: 17.0d
 		}
 		{
-			dependencies: ["369C7A9A9F99851C"]
+			dependencies: ["7A59770A0EFBAB36"]
 			description: [
 				"吸血镰SA包括：贪婪、懒惰、傲慢、色欲、妒忌、饕餮、暴怒。"
 				""
-				"&e吸血镰：向不同方向挥出五道斩击，每命中一道恢复自身7%的血量。"
+				"&6吸血镰：向不同方向挥出五道斩击，每命中一道恢复自身7%的血量。"
 				""
-				"&6吸血镰SA还会给予拔刀剑穿透属性。需上永恒陨星，只有在满耐久时才会有穿透属性。"
+				"&e吸血镰SA还会给予拔刀剑穿透属性。需上永恒陨星，只有在满耐久时才会有穿透属性。"
 			]
-			icon: "eeeabsmobs:heart_of_pagan"
+			icon: "ak:gem"
 			id: "7FBA287FFC33845A"
 			rewards: [{
 				id: "2CEE9FA1B970BFE9"
@@ -4082,48 +3504,8 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 10s
-								}
-								{
-									id: "celestial_enchantments:vampire_slash"
-									lvl: 5s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "ak:model/named/sin/greedy/sange.obj"
-								RepairCounter: 0
-								SpecialAttackType: "ak:bloodsucking_sickle"
-								StandbyRenderType: 3b
-								SummonedSwordColor: -1238719
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "ak:model/named/sin/greedy/blood.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 100.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 200
-								proudSoul: 0
 								translationKey: "item.ak.greedy"
 							}
 						}
@@ -4170,48 +3552,8 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 10s
-								}
-								{
-									id: "celestial_enchantments:vampire_slash"
-									lvl: 5s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "ak:model/named/sin/lazy/sange.obj"
-								RepairCounter: 0
-								SpecialAttackType: "ak:bloodsucking_sickle"
-								StandbyRenderType: 3b
-								SummonedSwordColor: -1238719
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "ak:model/named/sin/lazy/blood.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 100.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 200
-								proudSoul: 0
 								translationKey: "item.ak.lazy"
 							}
 						}
@@ -4258,48 +3600,8 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 10s
-								}
-								{
-									id: "celestial_enchantments:vampire_slash"
-									lvl: 5s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "ak:model/named/sin/arrogant/sange.obj"
-								RepairCounter: 0
-								SpecialAttackType: "ak:bloodsucking_sickle"
-								StandbyRenderType: 3b
-								SummonedSwordColor: -1238719
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "ak:model/named/sin/arrogant/blood.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 100.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 200
-								proudSoul: 0
 								translationKey: "item.ak.arrogant"
 							}
 						}
@@ -4346,48 +3648,8 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 10s
-								}
-								{
-									id: "celestial_enchantments:vampire_slash"
-									lvl: 5s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "ak:model/named/sin/lust/sange.obj"
-								RepairCounter: 0
-								SpecialAttackType: "ak:bloodsucking_sickle"
-								StandbyRenderType: 3b
-								SummonedSwordColor: -1238719
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "ak:model/named/sin/lust/blood.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 100.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 200
-								proudSoul: 0
 								translationKey: "item.ak.lust"
 							}
 						}
@@ -4434,48 +3696,8 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 10s
-								}
-								{
-									id: "celestial_enchantments:vampire_slash"
-									lvl: 5s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "ak:model/named/sin/jealous/sange.obj"
-								RepairCounter: 0
-								SpecialAttackType: "ak:bloodsucking_sickle"
-								StandbyRenderType: 3b
-								SummonedSwordColor: -1238719
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "ak:model/named/sin/jealous/blood.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 100.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 200
-								proudSoul: 0
 								translationKey: "item.ak.jealous"
 							}
 						}
@@ -4522,49 +3744,9 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 10s
-								}
-								{
-									id: "celestial_enchantments:vampire_slash"
-									lvl: 5s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "ak:model/named/sin/tai_ti/sange.obj"
-								RepairCounter: 0
-								SpecialAttackType: "ak:bloodsucking_sickle"
-								StandbyRenderType: 3b
-								SummonedSwordColor: -1238719
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "ak:model/named/sin/tai_ti/blood.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 100.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 200
-								proudSoul: 0
-								translationKey: "item.ak.tai_ti"
+								translationKey: "item.ak.arrogant"
 							}
 						}
 					}
@@ -4610,48 +3792,8 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 10s
-								}
-								{
-									id: "celestial_enchantments:vampire_slash"
-									lvl: 5s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "ak:model/named/sin/rage/sange.obj"
-								RepairCounter: 0
-								SpecialAttackType: "ak:bloodsucking_sickle"
-								StandbyRenderType: 3b
-								SummonedSwordColor: -1238719
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "ak:model/named/sin/rage/blood.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 100.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 200
-								proudSoul: 0
 								translationKey: "item.ak.rage"
 							}
 						}
@@ -4662,27 +3804,24 @@
 				}
 			]
 			x: 5.5d
-			y: 20.0d
+			y: 21.5d
 		}
 		{
 			dependencies: ["7F8988206F5785D9"]
 			description: [
-				"包括月光樱「吹雪一闪」、夜叉。"
+				"包括夜叉、夜叉「鬼哭」。"
 				""
-				"&2特性：请勿用幻影剑类SA攻击玩家的仆从生物，会导致游戏崩溃。"
+				"&c特性：请勿用幻影剑类SA攻击玩家的仆从生物，会导致游戏崩溃。"
 				"{@pagebreak}"
-				"包括：夜樱·「胧月」。"
-				""
-				"&e胧月·夜櫻缭乱：属于固定法伤。"
 			]
-			icon: "irons_spellbooks:divine_pearl"
+			icon: "crabbersdelight:pearl"
 			id: "2FA35A7D3A1956E3"
 			rewards: [{
 				id: "23F537BDB48C3476"
 				type: "xp"
 				xp: 100
 			}]
-			subtitle: "SA：烈风幻影剑 \\& SA：胧月·夜櫻缭乱"
+			subtitle: "SA：烈风幻影剑 "
 			tasks: [
 				{
 					id: "230614E2B0BAAE6A"
@@ -4693,38 +3832,38 @@
 								AttackAmplifier: 0.0f
 								ComboRoot: "slashblade:standby"
 								Damage: 0
-								ModelName: "slashblade_addon:model/blademaster/blademaster.obj"
+								ModelName: "slashblade:model/named/yasha/yasha.obj"
 								RepairCounter: 0
 								SpecialAttackType: "slashblade_addon:gale_swords"
 								StandbyRenderType: 2b
-								SummonedSwordColor: -217321
+								SummonedSwordColor: -13941616
 								SummonedSwordColorInverse: 0b
 								TargetEntity: 0
-								TextureName: "slashblade_addon:model/blademaster/moonlightcherry.png"
+								TextureName: "slashblade:model/named/yasha/yasha.png"
 								_onClick: 0b
 								adjustXYZ: [
 									0.0d
 									0.0d
 									0.0d
 								]
-								baseAttackModifier: 18.0f
+								baseAttackModifier: 16.0f
 								currentCombo: "slashblade:none"
 								fallDecreaseRate: 0.0f
 								isBroken: 0b
-								isDefaultBewitched: 1b
+								isDefaultBewitched: 0b
 								isSealed: 0b
 								killCount: 0
 								lastActionTime: 0L
-								maxDamage: 36
+								maxDamage: 32
 								proudSoul: 0
-								translationKey: "item.slashblade_addon.moonlight_cherry"
+								translationKey: "item.slashblade.yasha"
 							}
 						}
 						id: "slashblade:slashblade"
 						tag: {
 							bladeState: {
-								TextureName: "slashblade_addon:model/blademaster/moonlightcherry.png"
-								translationKey: "item.slashblade_addon.moonlight_cherry"
+								TextureName: "slashblade:model/named/yasha/yasha.png"
+								translationKey: "item.slashblade.yasha"
 							}
 						}
 					}
@@ -4741,22 +3880,21 @@
 								AttackAmplifier: 0.0f
 								ComboRoot: "slashblade:standby"
 								Damage: 0
-								ModelName: "shizuku:model/shizuku/yeying.obj"
+								ModelName: "slashblade:model/named/yasha/yasha_true.obj"
 								RepairCounter: 0
-								SpecialAttackType: "shizuku:yingsa"
-								SpecialEffects: ["shizuku:jingxin"]
-								StandbyRenderType: 1b
-								SummonedSwordColor: -65281
+								SpecialAttackType: "slashblade_addon:rapid_blistering_swords"
+								StandbyRenderType: 2b
+								SummonedSwordColor: -13941616
 								SummonedSwordColorInverse: 0b
 								TargetEntity: 0
-								TextureName: "shizuku:model/shizuku/longyue.png"
+								TextureName: "slashblade:model/named/yasha/yasha.png"
 								_onClick: 0b
 								adjustXYZ: [
 									0.0d
 									0.0d
 									0.0d
 								]
-								baseAttackModifier: 60.0f
+								baseAttackModifier: 36.0f
 								currentCombo: "slashblade:none"
 								fallDecreaseRate: 0.0f
 								isBroken: 0b
@@ -4764,16 +3902,16 @@
 								isSealed: 0b
 								killCount: 0
 								lastActionTime: 0L
-								maxDamage: 600
+								maxDamage: 72
 								proudSoul: 0
-								translationKey: "item.shizuku.yeying"
+								translationKey: "item.slashblade.yasha_true"
 							}
 						}
 						id: "slashblade:slashblade"
 						tag: {
 							bladeState: {
-								TextureName: "shizuku:model/shizuku/longyue.png"
-								translationKey: "item.shizuku.yeying"
+								TextureName: "slashblade:model/named/yasha/yasha.png"
+								translationKey: "item.slashblade.yasha_true"
 							}
 						}
 					}
@@ -4782,17 +3920,17 @@
 					weak_nbt_match: true
 				}
 			]
-			x: 10.0d
+			x: 13.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["7F8988206F5785D9"]
 			description: [
-				"包括神威刀「坎那」。"
+				"云轮SA包括：宝刀「付丧」结月、結月刀「付喪-改」。"
 				""
-				"&2特性：请勿用幻影剑类SA攻击玩家的仆从生物，会导致游戏崩溃。"
+				"&c特性：请勿用幻影剑类SA攻击玩家的仆从生物，会导致游戏崩溃。"
 			]
-			icon: "irons_spellbooks:lightning_bottle"
+			icon: "deep_aether:skyjade"
 			id: "0EF4A8994F8BEA41"
 			rewards: [{
 				id: "52E68EBF30ACADA6"
@@ -4800,73 +3938,123 @@
 				xp: 100
 			}]
 			subtitle: "SA：云轮"
-			tasks: [{
-				id: "6F0E68CBE8C945BD"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							AttackAmplifier: 0.0f
-							ComboRoot: "slashblade:standby"
-							Damage: 0
-							ModelName: "slashblade_addon:model/kamuy/kamuy.obj"
-							RepairCounter: 0
-							SpecialAttackType: "slashblade_addon:lighting_swords"
-							StandbyRenderType: 2b
-							SummonedSwordColor: -333568
-							SummonedSwordColorInverse: 0b
-							TargetEntity: 0
-							TextureName: "slashblade_addon:model/kamuy/lightning.png"
-							_onClick: 0b
-							adjustXYZ: [
-								0.0d
-								0.0d
-								0.0d
-							]
-							baseAttackModifier: 27.0f
-							currentCombo: "slashblade:none"
-							fallDecreaseRate: 0.0f
-							isBroken: 0b
-							isDefaultBewitched: 1b
-							isSealed: 0b
-							killCount: 0
-							lastActionTime: 0L
-							maxDamage: 54
-							proudSoul: 0
-							translationKey: "item.slashblade_addon.kamuy_lightning"
+			tasks: [
+				{
+					id: "6F0E68CBE8C945BD"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "slashblade:model/named/agito.obj"
+								RepairCounter: 0
+								SpecialAttackType: "slashblade:drive_vertical"
+								StandbyRenderType: 2b
+								SummonedSwordColor: -8562554
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "slashblade:model/named/a_tukumo.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 24.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 1b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 48
+								proudSoul: 0
+								translationKey: "item.slashblade.yuzukitukumo"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "slashblade:model/named/a_tukumo.png"
+								translationKey: "item.slashblade.yuzukitukumo"
+							}
 						}
 					}
-					id: "slashblade:slashblade"
-					tag: {
-						bladeState: {
-							TextureName: "slashblade_addon:model/kamuy/lightning.png"
-							translationKey: "item.slashblade_addon.kamuy_lightning"
-						}
-					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
 				}
-				match_nbt: true
-				type: "item"
-				weak_nbt_match: true
-			}]
-			x: 11.5d
+				{
+					id: "3B8AD73A145CF5A4"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "slashblade_addon:model/yukari/model.obj"
+								RepairCounter: 0
+								SpecialAttackType: "slashblade:wave_edge"
+								StandbyRenderType: 2b
+								SummonedSwordColor: -8562554
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "slashblade_addon:model/yukari/texture.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 34.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 0b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 68
+								proudSoul: 0
+								translationKey: "item.slashblade_addon.yukari"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "slashblade_addon:model/yukari/texture.png"
+								translationKey: "item.slashblade_addon.yukari"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 14.5d
 			y: 2.0d
 		}
 		{
-			dependencies: ["7F8988206F5785D9"]
+			dependencies: ["33732BC6796F508C"]
 			description: [
-				"该SA包括「幻魔炼金拵」。"
+				"该SA包括：神威刀「坎那」、「幻魔炼金拵」。"
 				""
 				"&e因陀罗之怒：释放十八把可穿透的幻影剑，每一道幻影剑都会触发闪电。"
 				""
-				"&c联动：该SA属于超高频伤害，搭配疾行项链满速度的情况下，有不俗的伤害加成。"
+				"&3联动：该SA属于超高频伤害，搭配疾行项链满速度的情况下，有不俗的伤害加成。"
 				""
 				"&6解锁：需开启邪术学研究才能看到此武器合成表，相关内容详见咒法章节奥秘全典任务。"
 				""
 				"{ \"text\": \"点击跳转至奥秘全典任务\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5010C285E798814A\" } ,\"color\":\"dark_purple\",\"italic\":\"true\",\"bold\":\"true\"}"
 				""
-				"&2特性：请勿用幻影剑类SA攻击玩家的仆从生物，会导致游戏崩溃。"
+				"&c特性：请勿用幻影剑类SA攻击玩家的仆从生物，会导致游戏崩溃。"
 			]
-			icon: "celestial_artifacts:guardian_eye"
+			icon: "irons_spellbooks:lightning_bottle"
 			id: "111B5AADB337CAB5"
 			rewards: [{
 				id: "7DB9C7023D2C72E0"
@@ -4874,65 +4062,117 @@
 				xp: 100
 			}]
 			subtitle: "SA：因陀罗之怒"
-			tasks: [{
-				id: "6104F0CA6A118D7E"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							AttackAmplifier: 0.0f
-							ComboRoot: "slashblade:standby"
-							Damage: 0
-							ModelName: "slashblade_addon:model/laemmle/blade.obj"
-							RepairCounter: 0
-							SpecialAttackType: "ak:the_wrath_of_indra"
-							StandbyRenderType: 2b
-							SummonedSwordColor: -6656
-							SummonedSwordColorInverse: 0b
-							TargetEntity: 0
-							TextureName: "slashblade_addon:model/laemmle/lem.png"
-							_onClick: 0b
-							adjustXYZ: [
-								0.0d
-								0.0d
-								0.0d
-							]
-							baseAttackModifier: 26.0f
-							currentCombo: "slashblade:none"
-							fallDecreaseRate: 0.0f
-							isBroken: 0b
-							isDefaultBewitched: 0b
-							isSealed: 0b
-							killCount: 0
-							lastActionTime: 0L
-							maxDamage: 52
-							proudSoul: 0
-							translationKey: "item.slashblade_addon.laemmle"
+			tasks: [
+				{
+					id: "6104F0CA6A118D7E"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "slashblade_addon:model/laemmle/blade.obj"
+								RepairCounter: 0
+								SpecialAttackType: "ak:the_wrath_of_indra"
+								StandbyRenderType: 2b
+								SummonedSwordColor: -6656
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "slashblade_addon:model/laemmle/lem.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 26.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 0b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 52
+								proudSoul: 0
+								translationKey: "item.slashblade_addon.laemmle"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "slashblade_addon:model/laemmle/lem.png"
+								translationKey: "item.slashblade_addon.laemmle"
+							}
 						}
 					}
-					id: "slashblade:slashblade"
-					tag: {
-						bladeState: {
-							TextureName: "slashblade_addon:model/laemmle/lem.png"
-							translationKey: "item.slashblade_addon.laemmle"
-						}
-					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
 				}
-				match_nbt: true
-				type: "item"
-				weak_nbt_match: true
-			}]
-			x: 19.0d
-			y: 2.0d
+				{
+					id: "474382C2D243C531"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "slashblade_addon:model/kamuy/kamuy.obj"
+								RepairCounter: 0
+								SpecialAttackType: "slashblade_addon:lighting_swords"
+								StandbyRenderType: 2b
+								SummonedSwordColor: -333568
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "slashblade_addon:model/kamuy/lightning.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 27.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 1b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 54
+								proudSoul: 0
+								translationKey: "item.slashblade_addon.kamuy_lightning"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "slashblade_addon:model/kamuy/lightning.png"
+								translationKey: "item.slashblade_addon.kamuy_lightning"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 8.5d
+			y: 9.5d
 		}
 		{
 			dependencies: ["7F8988206F5785D9"]
 			description: [
-				"包括圣幸刀「绿乃雾」、夜叉「鬼哭」。"
+				"该SA包括：锈掉的鄂门、伪物「鄂门」、鄂门。"
 				""
-				"&2特性：请勿用幻影剑类SA攻击玩家的仆从生物，会导致游戏崩溃。"
+				"&c特性：请勿用幻影剑类SA攻击玩家的仆从生物，会导致游戏崩溃。"
+				""
+				"&6需注意锈掉的鄂门、鄂门、伪物「鄂门」合成较相似。"
 			]
-			icon: "apotheosis:lucky_foot"
+			icon: "grimoireofgaia:shiny_pearl"
 			id: "055B765F1EF28720"
 			rewards: [{
 				id: "0A79A23317E6DF4A"
@@ -4940,60 +4180,204 @@
 				xp: 100
 			}]
 			subtitle: "SA：急袭幻影剑"
-			tasks: [{
-				id: "26D1E334FFC35066"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							AttackAmplifier: 0.0f
-							ComboRoot: "slashblade:standby"
-							Damage: 0
-							ModelName: "slashblade_addon:model/blademaster/blademaster.obj"
-							RepairCounter: 0
-							SpecialAttackType: "slashblade_addon:rapid_blistering_swords"
-							StandbyRenderType: 2b
-							SummonedSwordColor: -14717924
-							SummonedSwordColorInverse: 0b
-							TargetEntity: 0
-							TextureName: "slashblade_addon:model/blademaster/green_mist.png"
-							_onClick: 0b
-							adjustXYZ: [
-								0.0d
-								0.0d
-								0.0d
-							]
-							baseAttackModifier: 18.0f
-							currentCombo: "slashblade:none"
-							fallDecreaseRate: 0.0f
-							isBroken: 0b
-							isDefaultBewitched: 1b
-							isSealed: 0b
-							killCount: 0
-							lastActionTime: 0L
-							maxDamage: 36
-							proudSoul: 0
-							translationKey: "item.slashblade_addon.green_mist"
+			tasks: [
+				{
+					id: "26D1E334FFC35066"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "slashblade:model/named/agito.obj"
+								RepairCounter: 0
+								SpecialAttackType: "slashblade:drive_horizontal"
+								StandbyRenderType: 2b
+								SummonedSwordColor: -7911393
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "slashblade:model/named/agito_rust.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 13.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 0b
+								isSealed: 1b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 26
+								proudSoul: 0
+								translationKey: "item.slashblade.agito_rust"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "slashblade:model/named/agito_rust.png"
+								translationKey: "item.slashblade.agito_rust"
+							}
 						}
 					}
-					id: "slashblade:slashblade"
-					tag: {
-						bladeState: {
-							TextureName: "slashblade_addon:model/blademaster/green_mist.png"
-							translationKey: "item.slashblade_addon.green_mist"
-						}
-					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
 				}
-				match_nbt: true
-				type: "item"
-				weak_nbt_match: true
-			}]
-			x: 13.0d
+				{
+					id: "2B8C2999D9BFC0A3"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "slashblade:model/named/agito.obj"
+								RepairCounter: 0
+								SpecialAttackType: "slashblade:drive_horizontal"
+								StandbyRenderType: 2b
+								SummonedSwordColor: -7911393
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "slashblade:model/named/agito_rust_true.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 13.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 0b
+								isSealed: 1b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 26
+								proudSoul: 0
+								translationKey: "item.slashblade.orotiagito_rust"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "slashblade:model/named/agito_rust_true.png"
+								translationKey: "item.slashblade.orotiagito_rust"
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6889BC458F7519D5"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "slashblade:model/named/agito.obj"
+								RepairCounter: 0
+								SpecialAttackType: "slashblade:wave_edge"
+								StandbyRenderType: 2b
+								SummonedSwordColor: -11259836
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "slashblade:model/named/agito_false.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 33.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 0b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 66
+								proudSoul: 0
+								translationKey: "item.slashblade.agito"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "slashblade:model/named/agito_false.png"
+								translationKey: "item.slashblade.agito"
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6A7E1E0D209ABECF"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "slashblade:model/named/agito.obj"
+								RepairCounter: 0
+								SpecialAttackType: "slashblade:wave_edge"
+								StandbyRenderType: 2b
+								SummonedSwordColor: -11259836
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "slashblade:model/named/agito_true.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 33.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 0b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 66
+								proudSoul: 0
+								translationKey: "item.slashblade.orotiagito_sealed"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "slashblade:model/named/agito_true.png"
+								translationKey: "item.slashblade.orotiagito_sealed"
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["7F8988206F5785D9"]
-			description: ["包括「千鹤」村正、冻樱刃「雪花苍月」、刚剑「胴田贯」。"]
+			description: [
+				"幻影刃SA：包括「千鹤」村正、冻樱刃「雪花苍月」、刚剑「胴田贯」。"
+				""
+				"幻影刃-纵SA包括：妖刀「似蛭」、明兽刃「阳牙冰狼」。"
+			]
 			icon: "minecraft:blade_pottery_sherd"
 			id: "61983A3FD8F32612"
 			rewards: [{
@@ -5001,133 +4385,307 @@
 				type: "xp"
 				xp: 100
 			}]
-			subtitle: "SA：幻影刃"
-			tasks: [{
-				id: "6620FCB0FBC0EF98"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							AttackAmplifier: 0.0f
-							ComboRoot: "slashblade:standby"
-							Damage: 0
-							ModelName: "slashblade:model/named/muramasa/muramasa.obj"
-							RepairCounter: 0
-							SpecialAttackType: "slashblade:drive_horizontal"
-							StandbyRenderType: 2b
-							SummonedSwordColor: -13421569
-							SummonedSwordColorInverse: 0b
-							TargetEntity: 0
-							TextureName: "slashblade:model/named/muramasa/muramasa.png"
-							_onClick: 0b
-							adjustXYZ: [
-								0.0d
-								0.0d
-								0.0d
-							]
-							baseAttackModifier: 21.0f
-							currentCombo: "slashblade:none"
-							fallDecreaseRate: 0.0f
-							isBroken: 0b
-							isDefaultBewitched: 0b
-							isSealed: 0b
-							killCount: 0
-							lastActionTime: 0L
-							maxDamage: 42
-							proudSoul: 0
-							translationKey: "item.slashblade.muramasa"
+			subtitle: "SA：幻影刃 "
+			tasks: [
+				{
+					id: "6620FCB0FBC0EF98"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "slashblade:model/named/muramasa/muramasa.obj"
+								RepairCounter: 0
+								SpecialAttackType: "slashblade:drive_horizontal"
+								StandbyRenderType: 2b
+								SummonedSwordColor: -13421569
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "slashblade:model/named/muramasa/muramasa.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 21.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 0b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 42
+								proudSoul: 0
+								translationKey: "item.slashblade.muramasa"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "slashblade:model/named/muramasa/muramasa.png"
+								translationKey: "item.slashblade.muramasa"
+							}
 						}
 					}
-					id: "slashblade:slashblade"
-					tag: {
-						bladeState: {
-							TextureName: "slashblade:model/named/muramasa/muramasa.png"
-							translationKey: "item.slashblade.muramasa"
-						}
-					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
 				}
-				match_nbt: true
-				type: "item"
-				weak_nbt_match: true
-			}]
-			x: 14.5d
+				{
+					id: "77280E80E46AEF4A"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "slashblade_addon:model/frostwolf/frosty_cherry.obj"
+								RepairCounter: 0
+								SpecialAttackType: "slashblade:drive_horizontal"
+								StandbyRenderType: 2b
+								SummonedSwordColor: -7284756
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "slashblade_addon:model/frostwolf/frosty_cherry.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 28.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 1b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 56
+								proudSoul: 0
+								translationKey: "item.slashblade_addon.frosty_cherry"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "slashblade_addon:model/frostwolf/frosty_cherry.png"
+								translationKey: "item.slashblade_addon.frosty_cherry"
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2DBB16335C20D947"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "slashblade:model/named/muramasa/muramasa.obj"
+								RepairCounter: 0
+								SpecialAttackType: "slashblade:drive_horizontal"
+								StandbyRenderType: 2b
+								SummonedSwordColor: -6924246
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "slashblade:model/named/muramasa/doutanuki.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 25.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 1b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 50
+								proudSoul: 0
+								translationKey: "item.slashblade.doutanuki"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "slashblade:model/named/muramasa/doutanuki.png"
+								translationKey: "item.slashblade.doutanuki"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "2039646D92EF09C3"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "slashblade_addon:model/nihil/nihil.obj"
+								RepairCounter: 0
+								SpecialAttackType: "slashblade:drive_vertical"
+								StandbyRenderType: 4b
+								SummonedSwordColor: -8125912
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "slashblade_addon:model/nihil/nihil.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 23.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 1b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 46
+								proudSoul: 0
+								translationKey: "item.slashblade_addon.nihil"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							Enchantments: [
+								{
+									id: "minecraft:sharpness"
+									lvl: 10s
+								}
+								{
+									id: "minecraft:smite"
+									lvl: 10s
+								}
+								{
+									id: "minecraft:bane_of_arthropods"
+									lvl: 10s
+								}
+								{
+									id: "chapter_of_yuusha_3_core:magic_energy"
+									lvl: 5s
+								}
+								{
+									id: "minecraft:looting"
+									lvl: 2s
+								}
+								{
+									id: "minecraft:fire_aspect"
+									lvl: 1s
+								}
+							]
+							bladeState: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "slashblade_addon:model/nihil/nihil.obj"
+								RepairCounter: 0
+								SpecialAttackType: "slashblade:drive_vertical"
+								StandbyRenderType: 4b
+								SummonedSwordColor: -8125912
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "slashblade_addon:model/nihil/nihil.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 23.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 1b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 46
+								proudSoul: 0
+								translationKey: "item.slashblade_addon.nihil"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "24948BE4E9D7AF9B"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "slashblade_addon:model/frostwolf/frost_wolf.obj"
+								RepairCounter: 0
+								SpecialAttackType: "slashblade:drive_vertical"
+								StandbyRenderType: 2b
+								SummonedSwordColor: -7284756
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "slashblade_addon:model/frostwolf/frost_wolf.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 27.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 1b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 54
+								proudSoul: 0
+								translationKey: "item.slashblade_addon.frost_wolf"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "slashblade_addon:model/frostwolf/frost_wolf.png"
+								translationKey: "item.slashblade_addon.frost_wolf"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 17.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["7F8988206F5785D9"]
-			description: [
-				"包括妖刀「似蛭」、宝刀「付丧」结月、明兽刃「阳牙冰狼」、枯石大刀。"
-				""
-				"&6枯石大刀：当一把位于刀挂台上的无铭「无名」被凋灵的爆炸波及时，这把刀就会转变为枯石大刀。虽然该拔刀需要无铭「无名」作为材料，但不会继承其任何数据。"
-			]
-			icon: "minecraft:ice"
-			id: "60914711E6F9266A"
-			rewards: [{
-				id: "5A64275CF7F69F14"
-				type: "xp"
-				xp: 100
-			}]
-			subtitle: "SA：幻影刃-纵"
-			tasks: [{
-				id: "0313DA9B3C790A20"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							AttackAmplifier: 0.0f
-							ComboRoot: "slashblade:standby"
-							Damage: 0
-							ModelName: "slashblade_addon:model/frostwolf/frost_wolf.obj"
-							RepairCounter: 0
-							SpecialAttackType: "slashblade:drive_vertical"
-							StandbyRenderType: 2b
-							SummonedSwordColor: -7284756
-							SummonedSwordColorInverse: 0b
-							TargetEntity: 0
-							TextureName: "slashblade_addon:model/frostwolf/frost_wolf.png"
-							_onClick: 0b
-							adjustXYZ: [
-								0.0d
-								0.0d
-								0.0d
-							]
-							baseAttackModifier: 27.0f
-							currentCombo: "slashblade:none"
-							fallDecreaseRate: 0.0f
-							isBroken: 0b
-							isDefaultBewitched: 1b
-							isSealed: 0b
-							killCount: 0
-							lastActionTime: 0L
-							maxDamage: 54
-							proudSoul: 0
-							translationKey: "item.slashblade_addon.frost_wolf"
-						}
-					}
-					id: "slashblade:slashblade"
-					tag: {
-						bladeState: {
-							TextureName: "slashblade_addon:model/frostwolf/frost_wolf.png"
-							translationKey: "item.slashblade_addon.frost_wolf"
-						}
-					}
-				}
-				match_nbt: true
-				type: "item"
-				weak_nbt_match: true
-			}]
-			x: 16.0d
-			y: 2.0d
-		}
-		{
-			dependencies: ["7F8988206F5785D9"]
-			description: [
-				"包括鄂门、伪物「鄂门」、「大地之刃」（击杀虚空之花几率获得）、血刀「似蛭」、結月刀「付喪-改」。"
-				""
-				"&6需注意鄂门和伪物「鄂门」合成较为相似。"
-			]
+			description: ["该SA包括：圣幸刀「绿乃雾」、血刀「似蛭」。"]
 			hide_details_until_startable: false
-			icon: "minecraft:nether_star"
+			icon: "apotheosis:lucky_foot"
 			id: "29AC3E3071A1C967"
 			rewards: [{
 				id: "770ADA6248C00E01"
@@ -5135,65 +4693,117 @@
 				xp: 100
 			}]
 			subtitle: "SA：波刀龙胆"
-			tasks: [{
-				id: "29ED482819E8FFD9"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							AttackAmplifier: 0.0f
-							ComboRoot: "slashblade:standby"
-							Damage: 0
-							ModelName: "slashblade:model/named/agito.obj"
-							RepairCounter: 0
-							SpecialAttackType: "slashblade:wave_edge"
-							StandbyRenderType: 2b
-							SummonedSwordColor: -11259836
-							SummonedSwordColorInverse: 0b
-							TargetEntity: 0
-							TextureName: "slashblade:model/named/agito_true.png"
-							_onClick: 0b
-							adjustXYZ: [
-								0.0d
-								0.0d
-								0.0d
-							]
-							baseAttackModifier: 33.0f
-							currentCombo: "slashblade:none"
-							fallDecreaseRate: 0.0f
-							isBroken: 0b
-							isDefaultBewitched: 0b
-							isSealed: 0b
-							killCount: 0
-							lastActionTime: 0L
-							maxDamage: 66
-							proudSoul: 0
-							translationKey: "item.slashblade.orotiagito_sealed"
+			tasks: [
+				{
+					id: "29ED482819E8FFD9"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "slashblade_addon:model/blademaster/blademaster.obj"
+								RepairCounter: 0
+								SpecialAttackType: "slashblade_addon:rapid_blistering_swords"
+								StandbyRenderType: 2b
+								SummonedSwordColor: -14717924
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "slashblade_addon:model/blademaster/green_mist.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 18.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 1b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 36
+								proudSoul: 0
+								translationKey: "item.slashblade_addon.green_mist"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "slashblade_addon:model/blademaster/green_mist.png"
+								translationKey: "item.slashblade_addon.green_mist"
+							}
 						}
 					}
-					id: "slashblade:slashblade"
-					tag: {
-						bladeState: {
-							TextureName: "slashblade:model/named/agito_true.png"
-							translationKey: "item.slashblade.orotiagito_sealed"
-						}
-					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
 				}
-				match_nbt: true
-				type: "item"
-				weak_nbt_match: true
-			}]
-			x: 17.5d
+				{
+					id: "175962E5275BE551"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "slashblade_addon:model/nihil/nihil.obj"
+								RepairCounter: 0
+								SpecialAttackType: "slashblade:wave_edge"
+								StandbyRenderType: 4b
+								SummonedSwordColor: -8125912
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "slashblade_addon:model/nihil/nihilex.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 38.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 1b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 76
+								proudSoul: 0
+								translationKey: "item.slashblade_addon.nihilex"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "slashblade_addon:model/nihil/nihilex.png"
+								translationKey: "item.slashblade_addon.nihilex"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 19.0d
 			y: 2.0d
 		}
 		{
-			dependencies: ["7F8988206F5785D9"]
+			dependencies: ["33732BC6796F508C"]
 			description: [
-				"包括狱刀「似蛭」、塔耳塔洛斯「狱渊之锁」。"
+				"该SA包括：狱刀「似蛭」、塔耳塔洛斯「狱渊之锁」。"
 				""
 				"&c请勿将该SA射入传送门内，游戏会崩溃。"
+				""
+				"&6狱刀「似蛭」需开启邪术学研究才能看到合成表，相关内容详见咒法章节奥秘全典任务。"
 			]
-			icon: "goety_cataclysm:abyss_essence"
+			icon: "malum:auric_embers"
 			id: "6F50ED7BC98D29FB"
 			rewards: [{
 				id: "401A4C2E6FFBB6D0"
@@ -5201,61 +4811,116 @@
 				xp: 100
 			}]
 			subtitle: "SA：焚驱万海的拂晓水平线"
-			tasks: [{
-				id: "5835B93962837147"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							AttackAmplifier: 0.0f
-							ComboRoot: "slashblade:standby"
-							Damage: 0
-							ModelName: "slashblade_addon:model/nihil/nihil.obj"
-							RepairCounter: 0
-							SpecialAttackType: "prinegorerouse:burning_fire_sa"
-							StandbyRenderType: 4b
-							SummonedSwordColor: -8125912
-							SummonedSwordColorInverse: 0b
-							TargetEntity: 0
-							TextureName: "slashblade_addon:model/nihil/nihilul.png"
-							_onClick: 0b
-							adjustXYZ: [
-								0.0d
-								0.0d
-								0.0d
-							]
-							baseAttackModifier: 44.0f
-							currentCombo: "slashblade:none"
-							fallDecreaseRate: 0.0f
-							isBroken: 0b
-							isDefaultBewitched: 1b
-							isSealed: 0b
-							killCount: 0
-							lastActionTime: 0L
-							maxDamage: 88
-							proudSoul: 0
-							translationKey: "item.slashblade_addon.nihilul"
+			tasks: [
+				{
+					id: "5835B93962837147"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "slashblade_addon:model/nihil/nihil.obj"
+								RepairCounter: 0
+								SpecialAttackType: "prinegorerouse:burning_fire_sa"
+								StandbyRenderType: 4b
+								SummonedSwordColor: -8125912
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "slashblade_addon:model/nihil/nihilul.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 44.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 1b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 88
+								proudSoul: 0
+								translationKey: "item.slashblade_addon.nihilul"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "slashblade_addon:model/nihil/nihilul.png"
+								translationKey: "item.slashblade_addon.nihilul"
+							}
 						}
 					}
-					id: "slashblade:slashblade"
-					tag: {
-						bladeState: {
-							TextureName: "slashblade_addon:model/nihil/nihilul.png"
-							translationKey: "item.slashblade_addon.nihilul"
-						}
-					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
 				}
-				match_nbt: true
-				type: "item"
-				weak_nbt_match: true
-			}]
-			x: 20.5d
-			y: 2.0d
+				{
+					id: "1D0C2A2C87DC6457"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "prinegorerouse:model/named/custom/tartarus/tartarus.obj"
+								RepairCounter: 0
+								SpecialAttackType: "prinegorerouse:burning_fire_sa"
+								SpecialEffects: [
+									"prinegorerouse:oracle"
+									"prinegorerouse:reverse_power"
+									"prinegorerouse:porgatory"
+								]
+								StandbyRenderType: 4b
+								SummonedSwordColor: -14392772
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "prinegorerouse:model/named/custom/tartarus/tartarus.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 53.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 1b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 106
+								proudSoul: 0
+								translationKey: "item.prinegorerouse.tartarus_blade"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "prinegorerouse:model/named/custom/tartarus/tartarus.png"
+								translationKey: "item.prinegorerouse.tartarus_blade"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 8.5d
+			y: 11.0d
 		}
 		{
-			dependencies: ["36543904329CB9AE"]
-			description: ["包括神威刀「乌卡」、名刀「大蛇鄂门」、德雷格兰「圣契」。"]
-			icon: "confluence:frozen_turtle_shell"
+			dependencies: ["33732BC6796F508C"]
+			description: ["该SA包括：神威刀「乌卡」、名刀「大蛇鄂门」、千恋万花。"]
+			icon: "call_of_drowner:seagold_ingot"
 			id: "697AF9A0A622205E"
 			rewards: [{
 				id: "3F45CA6FB5A5346B"
@@ -5302,32 +4967,33 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "chapter_of_yuusha_3_core:magic_energy"
-									lvl: 5s
-								}
-								{
-									id: "minecraft:looting"
-									lvl: 5s
-								}
-								{
-									id: "elementalcombat:water_aspect"
-									lvl: 1s
-								}
-							]
 							bladeState: {
+								TextureName: "slashblade_addon:model/kamuy/water.png"
+								translationKey: "item.slashblade_addon.kamuy_water"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "4A84D23B11B49A1A"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
 								AttackAmplifier: 0.0f
 								ComboRoot: "slashblade:standby"
 								Damage: 0
-								ModelName: "slashblade_addon:model/kamuy/kamuy.obj"
+								ModelName: "slashblade:model/named/agito.obj"
 								RepairCounter: 0
 								SpecialAttackType: "slashblade_addon:water_drive"
 								StandbyRenderType: 2b
 								SummonedSwordColor: -16737578
 								SummonedSwordColorInverse: 0b
 								TargetEntity: 0
-								TextureName: "slashblade_addon:model/kamuy/water.png"
+								TextureName: "slashblade:model/named/orotiagito.png"
 								_onClick: 0b
 								adjustXYZ: [
 									0.0d
@@ -5344,7 +5010,14 @@
 								lastActionTime: 0L
 								maxDamage: 90
 								proudSoul: 0
-								translationKey: "item.slashblade_addon.kamuy_water"
+								translationKey: "item.slashblade.orotiagito"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "slashblade:model/named/orotiagito.png"
+								translationKey: "item.slashblade.orotiagito"
 							}
 						}
 					}
@@ -5353,17 +5026,64 @@
 					weak_nbt_match: true
 				}
 				{
-					id: "2E76904C8380832A"
-					item: "confluence:frozen_turtle_shell"
+					id: "15C5DE0781CA524A"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "cialloblade:model/ciallo/blademaster.obj"
+								RepairCounter: 0
+								SpecialAttackType: "slashblade_addon:water_drive"
+								SpecialEffects: [
+									"cialloblade:ciallo"
+									"slashblade_addon:burst_drive"
+								]
+								StandbyRenderType: 1b
+								SummonedSwordColor: -11796736
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "cialloblade:model/ciallo/ciallo.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 57.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 1b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 114
+								proudSoul: 0
+								translationKey: "item.cialloblade.ciallo"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "cialloblade:model/ciallo/ciallo.png"
+								translationKey: "item.cialloblade.ciallo"
+							}
+						}
+					}
+					match_nbt: true
 					type: "item"
+					weak_nbt_match: true
 				}
 			]
 			x: 8.5d
-			y: 9.5d
+			y: 14.0d
 		}
 		{
-			dependencies: ["36543904329CB9AE"]
-			description: ["包括：拔刀剑「猫羽雫」。"]
+			dependencies: ["33732BC6796F508C"]
+			description: ["该SA包括：拔刀剑「猫羽雫」、德雷格兰「圣契」。"]
 			icon: "shizuku:meow_stone"
 			id: "17203DF26AFBAEA3"
 			rewards: [{
@@ -5412,49 +5132,8 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:looting"
-									lvl: 10s
-								}
-								{
-									id: "chapter_of_yuusha_3_core:magic_energy"
-									lvl: 5s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "shizuku:model/shizuku/shizuku.obj"
-								RepairCounter: 0
-								SpecialAttackType: "shizuku:shizukusa"
-								SpecialEffects: ["shizuku:shizuku"]
-								StandbyRenderType: 1b
-								SummonedSwordColor: -16711681
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "shizuku:model/shizuku/shizuku.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 67.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 134
-								proudSoul: 0
 								translationKey: "item.shizuku.shizuku"
 							}
 						}
@@ -5464,22 +5143,66 @@
 					weak_nbt_match: true
 				}
 				{
-					id: "2E977C76657B3643"
-					item: "shizuku:meow_stone"
+					id: "15358E3944CCF1B8"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "prinegorerouse:model/named/custom/deligun/deligun.obj"
+								RepairCounter: 0
+								SpecialAttackType: "slashblade_addon:water_drive"
+								SpecialEffects: ["prinegorerouse:oracle"]
+								StandbyRenderType: 4b
+								SummonedSwordColor: -16737578
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "prinegorerouse:model/named/custom/deligun/deligun.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 55.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 1b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 110
+								proudSoul: 0
+								translationKey: "item.prinegorerouse.deligun_blade"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "prinegorerouse:model/named/custom/deligun/deligun.png"
+								translationKey: "item.prinegorerouse.deligun_blade"
+							}
+						}
+					}
+					match_nbt: true
 					type: "item"
+					weak_nbt_match: true
 				}
 			]
 			x: 8.5d
-			y: 12.5d
+			y: 18.5d
 		}
 		{
-			dependencies: ["36543904329CB9AE"]
+			dependencies: ["33732BC6796F508C"]
 			description: [
-				"包括「天丛云」、神剑「天丛云」。"
+				"该SA包括：「天丛云」、神剑「天丛云」。"
 				""
-				"&e风王之瞳：在目标周围产生风圈，并造成持续伤害。"
+				"&6风王之瞳：在周围产生风圈持续造成近战魔法伤害。"
 				""
-				"&c特性：在使用该SA时玩家如果死亡，游戏会崩溃。"
+				"&e该SA属近战魔法伤害，对部分首领可能有特别效果。"
 			]
 			icon: "ancient_aether:valkyrum"
 			id: "30A1CC77DFA95D5A"
@@ -5528,48 +5251,8 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:smite"
-									lvl: 10s
-								}
-								{
-									id: "minecraft:looting"
-									lvl: 5s
-								}
-								{
-									id: "chapter_of_yuusha_3_core:magic_energy"
-									lvl: 5s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "ak:model/named/cloud/sange.obj"
-								RepairCounter: 0
-								SpecialAttackType: "ak:windy_eyes"
-								StandbyRenderType: 5b
-								SummonedSwordColor: -14512195
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "ak:model/named/cloud/blood.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 42.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 84
-								proudSoul: 0
 								translationKey: "item.ak.cloud"
 							}
 						}
@@ -5579,22 +5262,65 @@
 					weak_nbt_match: true
 				}
 				{
-					id: "4CEC443C0F8FCF3D"
-					item: "ancient_aether:valkyrum"
+					id: "48EAA10D8F52BD82"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "slashblade_addon:model/murakumo/model.obj"
+								RepairCounter: 0
+								SpecialAttackType: "ak:windy_eyes"
+								StandbyRenderType: 2b
+								SummonedSwordColor: -14512195
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "slashblade_addon:model/murakumo/texture.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 47.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 1b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 94
+								proudSoul: 0
+								translationKey: "item.slashblade_addon.murakumo"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "slashblade_addon:model/murakumo/texture.png"
+								translationKey: "item.slashblade_addon.murakumo"
+							}
+						}
+					}
 					type: "item"
 				}
 			]
 			x: 8.5d
-			y: 14.0d
+			y: 20.0d
 		}
 		{
-			dependencies: ["7E0ABBF0AE5F297C"]
+			dependencies: ["7F8988206F5785D9"]
 			description: [
-				"包括散华、「蜘蛛切」、尼尔「永恒旋转之枪」。"
+				"该SA包括：散华、枯石大刀。"
 				""
-				"&6散华获取：用拔刀剑击杀凋灵几率获得，几率随抢夺附魔等级升高而上升。"
+				"&c散华获取：用拔刀剑击杀凋灵几率获得，几率随抢夺附魔等级升高而上升。"
+				""
+				"&6枯石大刀获取：其一、可通过合成获得（继承附魔）。其二、也可将一把位于刀挂台上的无铭「无名」被凋灵的爆炸波及时，这把刀就会转变为枯石大刀（不继承附魔）。"
 			]
-			icon: "confluence:demon_heart"
+			icon: "bhc:wither_bone"
 			id: "36543904329CB9AE"
 			rewards: [{
 				id: "6198D9F2C1090DC0"
@@ -5604,7 +5330,56 @@
 			subtitle: "SA：虚无刀界"
 			tasks: [
 				{
-					id: "797BFDC417E7F561"
+					id: "40A651D6E641D07C"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "slashblade:model/named/dios/dios.obj"
+								RepairCounter: 0
+								SpecialAttackType: "slashblade:void_slash"
+								SpecialEffects: ["slashblade:wither_edge"]
+								StandbyRenderType: 3b
+								SummonedSwordColor: -7911393
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "slashblade:model/named/dios/koseki.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 48.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 1b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 96
+								proudSoul: 0
+								translationKey: "item.slashblade.koseki"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "slashblade:model/named/dios/koseki.png"
+								translationKey: "item.slashblade.koseki"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "2B15434C220576B6"
 					item: {
 						Count: 1
 						ForgeCaps: {
@@ -5641,38 +5416,8 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [{
-								id: "chapter_of_yuusha_3_core:magic_energy"
-								lvl: 5s
-							}]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "slashblade:model/named/sange/sange.obj"
-								RepairCounter: 0
-								SpecialAttackType: "slashblade:void_slash"
-								StandbyRenderType: 2b
-								SummonedSwordColor: -2105473
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "slashblade:model/named/sange/sange.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 36.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 72
-								proudSoul: 0
 								translationKey: "item.slashblade.sange"
 							}
 						}
@@ -5681,22 +5426,13 @@
 					type: "item"
 					weak_nbt_match: true
 				}
-				{
-					id: "091D7E9BEF1A5ED2"
-					item: "confluence:demon_heart"
-					type: "item"
-				}
 			]
-			x: 8.5d
-			y: 8.0d
+			x: 20.5d
+			y: 2.0d
 		}
 		{
-			dependencies: ["36543904329CB9AE"]
-			description: [
-				"该SA包括：阿尔忒弥斯「影月」。"
-				""
-				"&6特性：除了次元斩以外的SA，应该都能让神化武器词缀的星裂效果起效。"
-			]
+			dependencies: ["33732BC6796F508C"]
+			description: ["该SA包括：阿尔忒弥斯「影月」。"]
 			icon: "prinegorerouse:aritemis"
 			id: "39E9F14407893574"
 			rewards: [{
@@ -5705,114 +5441,66 @@
 				xp: 100
 			}]
 			subtitle: "SA：磁暴幻影剑-原型"
-			tasks: [
-				{
-					id: "5935AD8263B78DB9"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							Parent: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "prinegorerouse:model/named/custom/aritemis/artemis_blade.obj"
-								RepairCounter: 0
-								SpecialAttackType: "prinegorerouse:magnetic_storm_sword"
-								SpecialEffects: ["prinegorerouse:clear"]
-								StandbyRenderType: 4b
-								SummonedSwordColor: -1376262
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "prinegorerouse:model/named/custom/aritemis/artemis_blade.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 64.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 128
-								proudSoul: 0
-								translationKey: "item.prinegorerouse.aritemis_blade"
-							}
-						}
-						id: "slashblade:slashblade"
-						tag: {
-							Enchantments: [
-								{
-									id: "chapter_of_yuusha_3_core:magic_energy"
-									lvl: 10s
-								}
-								{
-									id: "minecraft:luck_of_the_sea"
-									lvl: 5s
-								}
-								{
-									id: "elementalcombat:thunder_aspect"
-									lvl: 1s
-								}
+			tasks: [{
+				id: "5935AD8263B78DB9"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							AttackAmplifier: 0.0f
+							ComboRoot: "slashblade:standby"
+							Damage: 0
+							ModelName: "prinegorerouse:model/named/custom/aritemis/artemis_blade.obj"
+							RepairCounter: 0
+							SpecialAttackType: "prinegorerouse:magnetic_storm_sword"
+							SpecialEffects: ["prinegorerouse:clear"]
+							StandbyRenderType: 4b
+							SummonedSwordColor: -1376262
+							SummonedSwordColorInverse: 0b
+							TargetEntity: 0
+							TextureName: "prinegorerouse:model/named/custom/aritemis/artemis_blade.png"
+							_onClick: 0b
+							adjustXYZ: [
+								0.0d
+								0.0d
+								0.0d
 							]
-							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "prinegorerouse:model/named/custom/aritemis/artemis_blade.obj"
-								RepairCounter: 0
-								SpecialAttackType: "prinegorerouse:magnetic_storm_sword"
-								SpecialEffects: ["prinegorerouse:clear"]
-								StandbyRenderType: 4b
-								SummonedSwordColor: -1376262
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "prinegorerouse:model/named/custom/aritemis/artemis_blade.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 64.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 128
-								proudSoul: 0
-								translationKey: "item.prinegorerouse.aritemis_blade"
-							}
+							baseAttackModifier: 64.0f
+							currentCombo: "slashblade:none"
+							fallDecreaseRate: 0.0f
+							isBroken: 0b
+							isDefaultBewitched: 1b
+							isSealed: 0b
+							killCount: 0
+							lastActionTime: 0L
+							maxDamage: 128
+							proudSoul: 0
+							translationKey: "item.prinegorerouse.aritemis_blade"
 						}
 					}
-					match_nbt: true
-					type: "item"
-					weak_nbt_match: true
+					id: "slashblade:slashblade"
+					tag: {
+						bladeState: {
+							TextureName: "prinegorerouse:model/named/custom/aritemis/artemis_blade.png"
+							translationKey: "item.prinegorerouse.aritemis_blade"
+						}
+					}
 				}
-				{
-					id: "0E7471B8F47D43DC"
-					item: "prinegorerouse:aritemis"
-					type: "item"
-				}
-			]
+				match_nbt: true
+				type: "item"
+				weak_nbt_match: true
+			}]
 			x: 8.5d
-			y: 20.0d
+			y: 17.0d
 		}
 		{
-			dependencies: ["7E0ABBF0AE5F297C"]
+			dependencies: ["33732BC6796F508C"]
 			description: [
 				"该SA包括：宿命变星·阿南刻「天数裁定」。"
 				""
-				"&6部分拔刀剑可能无需制作也可通关。"
+				"&6苍穹之十二连：可通过Shift锁定目标让剑气追踪。"
 			]
-			icon: "prinegorerouse:protogenoi"
+			icon: "prinegorerouse:hercules"
 			id: "22BC757CB5140E08"
 			rewards: [{
 				id: "7B6D5794FF878BA3"
@@ -5820,120 +5508,69 @@
 				xp: 100
 			}]
 			subtitle: "SA：苍穹之十二连"
-			tasks: [
-				{
-					id: "4951BF20051AFDC3"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							Parent: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "prinegorerouse:model/named/custom/ananke/ananke_blade.obj"
-								RepairCounter: 0
-								SpecialAttackType: "prinegorerouse:zenith12th"
-								SpecialEffects: [
-									"prinegorerouse:fate"
-									"prinegorerouse:oracle"
-								]
-								StandbyRenderType: 4b
-								SummonedSwordColor: -8035917
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "prinegorerouse:model/named/custom/ananke/ananke.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 66.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 132
-								proudSoul: 0
-								translationKey: "item.prinegorerouse.ananke_blade"
-							}
-						}
-						id: "slashblade:slashblade"
-						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:smite"
-									lvl: 10s
-								}
-								{
-									id: "chapter_of_yuusha_3_core:magic_energy"
-									lvl: 10s
-								}
-								{
-									id: "elementalcombat:thunder_aspect"
-									lvl: 1s
-								}
+			tasks: [{
+				id: "4951BF20051AFDC3"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							AttackAmplifier: 0.0f
+							ComboRoot: "slashblade:standby"
+							Damage: 0
+							ModelName: "prinegorerouse:model/named/custom/ananke/ananke_blade.obj"
+							RepairCounter: 0
+							SpecialAttackType: "prinegorerouse:zenith12th"
+							SpecialEffects: [
+								"prinegorerouse:fate"
+								"prinegorerouse:oracle"
 							]
-							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "prinegorerouse:model/named/custom/ananke/ananke_blade.obj"
-								RepairCounter: 0
-								SpecialAttackType: "prinegorerouse:zenith12th"
-								SpecialEffects: [
-									"prinegorerouse:fate"
-									"prinegorerouse:oracle"
-								]
-								StandbyRenderType: 4b
-								SummonedSwordColor: -8035917
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "prinegorerouse:model/named/custom/ananke/ananke.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 66.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 132
-								proudSoul: 0
-								translationKey: "item.prinegorerouse.ananke_blade"
-							}
+							StandbyRenderType: 4b
+							SummonedSwordColor: -8035917
+							SummonedSwordColorInverse: 0b
+							TargetEntity: 0
+							TextureName: "prinegorerouse:model/named/custom/ananke/ananke.png"
+							_onClick: 0b
+							adjustXYZ: [
+								0.0d
+								0.0d
+								0.0d
+							]
+							baseAttackModifier: 66.0f
+							currentCombo: "slashblade:none"
+							fallDecreaseRate: 0.0f
+							isBroken: 0b
+							isDefaultBewitched: 1b
+							isSealed: 0b
+							killCount: 0
+							lastActionTime: 0L
+							maxDamage: 132
+							proudSoul: 0
+							translationKey: "item.prinegorerouse.ananke_blade"
 						}
 					}
-					match_nbt: true
-					type: "item"
-					weak_nbt_match: true
+					id: "slashblade:slashblade"
+					tag: {
+						bladeState: {
+							TextureName: "prinegorerouse:model/named/custom/ananke/ananke.png"
+							translationKey: "item.prinegorerouse.ananke_blade"
+						}
+					}
 				}
-				{
-					id: "7FCD93BCFD3E65A0"
-					item: "prinegorerouse:protogenoi"
-					type: "item"
-				}
-			]
-			x: 7.0d
-			y: 18.5d
+				match_nbt: true
+				type: "item"
+				weak_nbt_match: true
+			}]
+			x: 8.5d
+			y: 21.5d
 		}
 		{
-			dependencies: ["7E0ABBF0AE5F297C"]
+			dependencies: ["0D49C142D009F289"]
 			description: [
 				"该SA包括：安托则斯「冥光万法」。"
 				""
 				"&e归墟：以目标实体为中心展开区域，区域内所有实体都将受到多段伤害并赋予虚弱效果。"
 			]
-			icon: "depthcrawler:corruptingot"
+			icon: "cataclysm:ignitium_ingot"
 			id: "012DBC5CE352B363"
 			rewards: [{
 				id: "04B4076C21C86086"
@@ -5941,120 +5578,69 @@
 				xp: 100
 			}]
 			subtitle: "SA：归墟"
-			tasks: [
-				{
-					id: "05E6FA23E28DD288"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							Parent: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "prinegorerouse:model/named/custom/antauge/antauge.obj"
-								RepairCounter: 0
-								SpecialAttackType: "ak:ruins"
-								SpecialEffects: [
-									"prinegorerouse:oracle"
-									"prinegorerouse:back"
-								]
-								StandbyRenderType: 4b
-								SummonedSwordColor: -2186452
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "prinegorerouse:model/named/custom/antauge/antauge.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 65.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 130
-								proudSoul: 0
-								translationKey: "item.prinegorerouse.antauge_blade"
-							}
-						}
-						id: "slashblade:slashblade"
-						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:smite"
-									lvl: 20s
-								}
-								{
-									id: "chapter_of_yuusha_3_core:magic_energy"
-									lvl: 10s
-								}
+			tasks: [{
+				id: "05E6FA23E28DD288"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							AttackAmplifier: 0.0f
+							ComboRoot: "slashblade:standby"
+							Damage: 0
+							ModelName: "prinegorerouse:model/named/custom/antauge/antauge.obj"
+							RepairCounter: 0
+							SpecialAttackType: "ak:ruins"
+							SpecialEffects: [
+								"prinegorerouse:oracle"
+								"prinegorerouse:back"
 							]
-							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "prinegorerouse:model/named/custom/antauge/antauge.obj"
-								RepairCounter: 0
-								SpecialAttackType: "ak:ruins"
-								SpecialEffects: [
-									"prinegorerouse:oracle"
-									"prinegorerouse:back"
-								]
-								StandbyRenderType: 4b
-								SummonedSwordColor: -2186452
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "prinegorerouse:model/named/custom/antauge/antauge.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 65.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 130
-								proudSoul: 0
-								translationKey: "item.prinegorerouse.antauge_blade"
-							}
+							StandbyRenderType: 4b
+							SummonedSwordColor: -2186452
+							SummonedSwordColorInverse: 0b
+							TargetEntity: 0
+							TextureName: "prinegorerouse:model/named/custom/antauge/antauge.png"
+							_onClick: 0b
+							adjustXYZ: [
+								0.0d
+								0.0d
+								0.0d
+							]
+							baseAttackModifier: 65.0f
+							currentCombo: "slashblade:none"
+							fallDecreaseRate: 0.0f
+							isBroken: 0b
+							isDefaultBewitched: 1b
+							isSealed: 0b
+							killCount: 0
+							lastActionTime: 0L
+							maxDamage: 130
+							proudSoul: 0
+							translationKey: "item.prinegorerouse.antauge_blade"
 						}
 					}
-					match_nbt: true
-					type: "item"
-					weak_nbt_match: true
+					id: "slashblade:slashblade"
+					tag: {
+						bladeState: {
+							TextureName: "prinegorerouse:model/named/custom/antauge/antauge.png"
+							translationKey: "item.prinegorerouse.antauge_blade"
+						}
+					}
 				}
-				{
-					id: "78F08A555F30594F"
-					item: "depthcrawler:corruptingot"
-					type: "item"
-				}
-			]
+				match_nbt: true
+				type: "item"
+				weak_nbt_match: true
+			}]
 			x: 7.0d
-			y: 20.0d
+			y: 18.5d
 		}
 		{
-			dependencies: ["36543904329CB9AE"]
+			dependencies: ["33732BC6796F508C"]
 			description: [
 				"该SA包括：斩龙者「村雨」。"
 				""
-				"&e暝杀炎魔刀：砍出一刀巨大的火焰斩。"
+				"&6暝杀炎魔刀：砍出一刀巨大的火焰斩。"
 			]
-			icon: "meetyourfight:fortunes_favor"
+			icon: "yuusha:dragon_soul"
 			id: "4A293724EB2B401E"
 			rewards: [{
 				id: "650FAE48F59D89C8"
@@ -6062,116 +5648,65 @@
 				xp: 100
 			}]
 			subtitle: "SA：暝杀炎魔刀"
-			tasks: [
-				{
-					id: "5EBE3C60C0D0EE78"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							Parent: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "ak:model/named/kill_dragon/sange.obj"
-								RepairCounter: 0
-								SpecialAttackType: "ak:fire_slash"
-								StandbyRenderType: 3b
-								SummonedSwordColor: -1238719
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "ak:model/named/kill_dragon/blood.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 56.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 112
-								proudSoul: 0
-								translationKey: "item.ak.kill_dragon"
-							}
-						}
-						id: "slashblade:slashblade"
-						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "chapter_of_yuusha_3_core:magic_energy"
-									lvl: 10s
-								}
-								{
-									id: "minecraft:fire_aspect"
-									lvl: 10s
-								}
-								{
-									id: "minecraft:fire_protection"
-									lvl: 5s
-								}
+			tasks: [{
+				id: "5EBE3C60C0D0EE78"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							AttackAmplifier: 0.0f
+							ComboRoot: "slashblade:standby"
+							Damage: 0
+							ModelName: "ak:model/named/kill_dragon/sange.obj"
+							RepairCounter: 0
+							SpecialAttackType: "ak:fire_slash"
+							StandbyRenderType: 3b
+							SummonedSwordColor: -1238719
+							SummonedSwordColorInverse: 0b
+							TargetEntity: 0
+							TextureName: "ak:model/named/kill_dragon/blood.png"
+							_onClick: 0b
+							adjustXYZ: [
+								0.0d
+								0.0d
+								0.0d
 							]
-							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "ak:model/named/kill_dragon/sange.obj"
-								RepairCounter: 0
-								SpecialAttackType: "ak:fire_slash"
-								StandbyRenderType: 3b
-								SummonedSwordColor: -1238719
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "ak:model/named/kill_dragon/blood.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 56.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 112
-								proudSoul: 0
-								translationKey: "item.ak.kill_dragon"
-							}
+							baseAttackModifier: 56.0f
+							currentCombo: "slashblade:none"
+							fallDecreaseRate: 0.0f
+							isBroken: 0b
+							isDefaultBewitched: 1b
+							isSealed: 0b
+							killCount: 0
+							lastActionTime: 0L
+							maxDamage: 112
+							proudSoul: 0
+							translationKey: "item.ak.kill_dragon"
 						}
 					}
-					match_nbt: true
-					type: "item"
-					weak_nbt_match: true
+					id: "slashblade:slashblade"
+					tag: {
+						bladeState: {
+							TextureName: "ak:model/named/kill_dragon/blood.png"
+							translationKey: "item.ak.kill_dragon"
+						}
+					}
 				}
-				{
-					id: "404582ED288E236C"
-					item: "meetyourfight:fortunes_favor"
-					type: "item"
-				}
-			]
+				match_nbt: true
+				type: "item"
+				weak_nbt_match: true
+			}]
 			x: 8.5d
-			y: 15.5d
+			y: 23.0d
 		}
 		{
-			dependencies: ["36543904329CB9AE"]
+			dependencies: ["0D49C142D009F289"]
 			description: [
-				"包括卡俄斯「溟濛万象」。"
+				"该SA包括：卡俄斯「溟濛万象」。"
 				""
-				"&e湿婆业舞：释放SA后，延迟数秒，对自身为中心对周围造成爆炸效果，爆炸伤害为[玩家最大生命值×该刀的基础伤害×30%]。"
+				"&6湿婆业舞：释放SA后，延迟数秒，对自身为中心对周围造成爆炸效果，爆炸伤害为[玩家最大生命值×该刀的基础伤害×30%]。"
 				""
-				"&c特性：会导致掉落物被爆炸消失，谨慎使用。"
+				"&c此SA并非魔法伤害，不建议使用。纯凑数。"
 			]
 			icon: "prinegorerouse:chaos"
 			id: "7F0231521E85EB37"
@@ -6181,118 +5716,68 @@
 				xp: 100
 			}]
 			subtitle: "SA：湿婆业舞"
-			tasks: [
-				{
-					id: "05A1A33CD5BD6CCB"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							Parent: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "prinegorerouse:model/named/custom/chaos/chaos_blade.obj"
-								RepairCounter: 0
-								SpecialAttackType: "ak:shiva_dance"
-								SpecialEffects: ["prinegorerouse:oracle"]
-								StandbyRenderType: 4b
-								SummonedSwordColor: -13199317
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "prinegorerouse:model/named/custom/chaos/chaos_blade.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 51.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 102
-								proudSoul: 0
-								translationKey: "item.prinegorerouse.chaos_blade"
-							}
-						}
-						id: "slashblade:slashblade"
-						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "hmag:anti_air"
-									lvl: 10s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 10s
-								}
-								{
-									id: "celestial_enchantments:unstable_blade"
-									lvl: 5s
-								}
+			tasks: [{
+				id: "05A1A33CD5BD6CCB"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							AttackAmplifier: 0.0f
+							ComboRoot: "slashblade:standby"
+							Damage: 0
+							ModelName: "prinegorerouse:model/named/custom/chaos/chaos_blade.obj"
+							RepairCounter: 0
+							SpecialAttackType: "ak:shiva_dance"
+							SpecialEffects: ["prinegorerouse:oracle"]
+							StandbyRenderType: 4b
+							SummonedSwordColor: -13199317
+							SummonedSwordColorInverse: 0b
+							TargetEntity: 0
+							TextureName: "prinegorerouse:model/named/custom/chaos/chaos_blade.png"
+							_onClick: 0b
+							adjustXYZ: [
+								0.0d
+								0.0d
+								0.0d
 							]
-							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "prinegorerouse:model/named/custom/chaos/chaos_blade.obj"
-								RepairCounter: 0
-								SpecialAttackType: "ak:shiva_dance"
-								SpecialEffects: ["prinegorerouse:oracle"]
-								StandbyRenderType: 4b
-								SummonedSwordColor: -13199317
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "prinegorerouse:model/named/custom/chaos/chaos_blade.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 51.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 102
-								proudSoul: 0
-								translationKey: "item.prinegorerouse.chaos_blade"
-							}
+							baseAttackModifier: 51.0f
+							currentCombo: "slashblade:none"
+							fallDecreaseRate: 0.0f
+							isBroken: 0b
+							isDefaultBewitched: 1b
+							isSealed: 0b
+							killCount: 0
+							lastActionTime: 0L
+							maxDamage: 102
+							proudSoul: 0
+							translationKey: "item.prinegorerouse.chaos_blade"
 						}
 					}
-					match_nbt: true
-					type: "item"
-					weak_nbt_match: true
+					id: "slashblade:slashblade"
+					tag: {
+						bladeState: {
+							TextureName: "prinegorerouse:model/named/custom/chaos/chaos_blade.png"
+							translationKey: "item.prinegorerouse.chaos_blade"
+						}
+					}
 				}
-				{
-					id: "7AA5DCB757C66E9C"
-					item: "prinegorerouse:chaos"
-					type: "item"
-				}
-			]
-			x: 8.5d
-			y: 17.0d
+				match_nbt: true
+				type: "item"
+				weak_nbt_match: true
+			}]
+			x: 7.0d
+			y: 14.0d
 		}
 		{
-			dependencies: ["36543904329CB9AE"]
+			dependencies: ["0D49C142D009F289"]
 			description: [
 				"该SA包括：御神刀「村雨」。"
 				""
 				"&e烛龙：纯粹的火描绘成龙，打击视线中的一切。"
+				""
+				"&6特性：大部分刀光SA，应该都能让神化武器词缀的星裂效果起效。"
 			]
-			icon: "yuusha:ignitium_star"
+			icon: "yuusha:chaos_stone"
 			id: "281B5C873C4BC965"
 			rewards: [{
 				id: "714D5823BDDB0262"
@@ -6300,116 +5785,65 @@
 				xp: 100
 			}]
 			subtitle: "SA：烛龙"
-			tasks: [
-				{
-					id: "3A4566BE31580EAB"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							Parent: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "ak:model/named/murasame/sange.obj"
-								RepairCounter: 0
-								SpecialAttackType: "ak:dragon"
-								StandbyRenderType: 3b
-								SummonedSwordColor: -2540983
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "ak:model/named/murasame/blood.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 68.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 136
-								proudSoul: 0
-								translationKey: "item.ak.murasame"
-							}
-						}
-						id: "slashblade:slashblade"
-						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:fire_protection"
-									lvl: 10s
-								}
-								{
-									id: "minecraft:fire_aspect"
-									lvl: 10s
-								}
-								{
-									id: "chapter_of_yuusha_3_core:magic_energy"
-									lvl: 10s
-								}
+			tasks: [{
+				id: "3A4566BE31580EAB"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							AttackAmplifier: 0.0f
+							ComboRoot: "slashblade:standby"
+							Damage: 0
+							ModelName: "ak:model/named/murasame/sange.obj"
+							RepairCounter: 0
+							SpecialAttackType: "ak:dragon"
+							StandbyRenderType: 3b
+							SummonedSwordColor: -2540983
+							SummonedSwordColorInverse: 0b
+							TargetEntity: 0
+							TextureName: "ak:model/named/murasame/blood.png"
+							_onClick: 0b
+							adjustXYZ: [
+								0.0d
+								0.0d
+								0.0d
 							]
-							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "ak:model/named/murasame/sange.obj"
-								RepairCounter: 0
-								SpecialAttackType: "ak:dragon"
-								StandbyRenderType: 3b
-								SummonedSwordColor: -2540983
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "ak:model/named/murasame/blood.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 68.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 136
-								proudSoul: 0
-								translationKey: "item.ak.murasame"
-							}
+							baseAttackModifier: 68.0f
+							currentCombo: "slashblade:none"
+							fallDecreaseRate: 0.0f
+							isBroken: 0b
+							isDefaultBewitched: 1b
+							isSealed: 0b
+							killCount: 0
+							lastActionTime: 0L
+							maxDamage: 136
+							proudSoul: 0
+							translationKey: "item.ak.murasame"
 						}
 					}
-					match_nbt: true
-					type: "item"
-					weak_nbt_match: true
+					id: "slashblade:slashblade"
+					tag: {
+						bladeState: {
+							TextureName: "ak:model/named/murasame/blood.png"
+							translationKey: "item.ak.murasame"
+						}
+					}
 				}
-				{
-					id: "35B6D34370C07E2D"
-					item: "yuusha:ignitium_star"
-					type: "item"
-				}
-			]
-			x: 8.5d
-			y: 21.5d
+				match_nbt: true
+				type: "item"
+				weak_nbt_match: true
+			}]
+			x: 7.0d
+			y: 15.5d
 		}
 		{
-			dependencies: ["7E0ABBF0AE5F297C"]
+			dependencies: ["0D49C142D009F289"]
 			description: [
 				"该SA包括：萤。"
 				""
 				"&e星火燃烧：产生4*4排列的16把幻影剑，追踪敌人并发生小型爆炸。"
 				""
-				"&c特性：请勿使用星火燃烧SA攻击呱蛙、爬行、吞噬、啃咬血肉兽，游戏会崩溃。"
+				"&c特性：据说使用星火燃烧SA攻击呱蛙、爬行、吞噬、啃咬血肉兽，游戏会崩溃。"
 				""
 				"&6特性：如果用拔刀剑的近战攻击，带镰血肉兽可以抢走拔刀剑，并在手中不显示模型，但可以用犬牙钓竿钓回来。"
 				""
@@ -6423,116 +5857,66 @@
 				xp: 100
 			}]
 			subtitle: "SA：星火燃烧"
-			tasks: [
-				{
-					id: "2786B4E70698CF23"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							Parent: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "rough_blade:models/sam.obj"
-								RepairCounter: 0
-								SpecialAttackType: "rough_blade:full_fire"
-								SpecialEffects: ["rough_blade:star_fire"]
-								StandbyRenderType: 1b
-								SummonedSwordColor: -1025166
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "rough_blade:textures/model/sam.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 86.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 172
-								proudSoul: 0
-								translationKey: "item.rough_blade.liu_ying"
-							}
-						}
-						id: "slashblade:slashblade"
-						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "enigmaticlegacy:slayer"
-									lvl: 20s
-								}
-								{
-									id: "chapter_of_yuusha_3_core:magic_energy"
-									lvl: 10s
-								}
-								{
-									id: "elementalcombat:light_aspect"
-									lvl: 1s
-								}
+			tasks: [{
+				id: "2786B4E70698CF23"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							AttackAmplifier: 0.0f
+							ComboRoot: "slashblade:standby"
+							Damage: 0
+							ModelName: "rough_blade:models/sam.obj"
+							RepairCounter: 0
+							SpecialAttackType: "rough_blade:full_fire"
+							SpecialEffects: ["rough_blade:star_fire"]
+							StandbyRenderType: 1b
+							SummonedSwordColor: -1025166
+							SummonedSwordColorInverse: 0b
+							TargetEntity: 0
+							TextureName: "rough_blade:textures/model/sam.png"
+							_onClick: 0b
+							adjustXYZ: [
+								0.0d
+								0.0d
+								0.0d
 							]
-							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "rough_blade:models/sam.obj"
-								RepairCounter: 0
-								SpecialAttackType: "rough_blade:full_fire"
-								SpecialEffects: ["rough_blade:star_fire"]
-								StandbyRenderType: 1b
-								SummonedSwordColor: -1025166
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "rough_blade:textures/model/sam.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 86.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 172
-								proudSoul: 0
-								translationKey: "item.rough_blade.liu_ying"
-							}
+							baseAttackModifier: 86.0f
+							currentCombo: "slashblade:none"
+							fallDecreaseRate: 0.0f
+							isBroken: 0b
+							isDefaultBewitched: 1b
+							isSealed: 0b
+							killCount: 0
+							lastActionTime: 0L
+							maxDamage: 172
+							proudSoul: 0
+							translationKey: "item.rough_blade.liu_ying"
 						}
 					}
-					match_nbt: true
-					type: "item"
-					weak_nbt_match: true
+					id: "slashblade:slashblade"
+					tag: {
+						bladeState: {
+							TextureName: "rough_blade:textures/model/sam.png"
+							translationKey: "item.rough_blade.liu_ying"
+						}
+					}
 				}
-				{
-					id: "6E04348FAFE8C0AA"
-					item: "yuusha:orichalcum"
-					type: "item"
-				}
-			]
+				match_nbt: true
+				type: "item"
+				weak_nbt_match: true
+			}]
 			x: 7.0d
-			y: 24.5d
+			y: 27.5d
 		}
 		{
-			dependencies: ["7E0ABBF0AE5F297C"]
+			dependencies: ["0D49C142D009F289"]
 			description: [
 				"该SA包括：影「昆古尼尔」。"
 				""
-				"&e命运：使用会直接消耗该拔刀剑，造成极高倍率的魔伤。据说在锁定的情况下使用，会无法躲避。"
+				"&6命运：使用会直接消耗该拔刀剑，造成极高倍率的魔伤。据说在锁定的情况下使用，会无法躲避。"
+				""
+				"&c此武器并无太大用处。"
 			]
 			icon: "ak:dragon_cross"
 			id: "030B894476297EBF"
@@ -6542,114 +5926,65 @@
 				xp: 100
 			}]
 			subtitle: "SA：命运"
-			tasks: [
-				{
-					id: "29616B9CD065CB22"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							Parent: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "ak:model/named/kungunier/sange.obj"
-								RepairCounter: 0
-								SpecialAttackType: "ak:fate"
-								StandbyRenderType: 3b
-								SummonedSwordColor: -1
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "ak:model/named/kungunier/blood.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 100.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 200
-								proudSoul: 0
-								translationKey: "item.ak.kungunier"
-							}
-						}
-						id: "slashblade:slashblade"
-						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "chapter_of_yuusha_3_core:magic_energy"
-									lvl: 10s
-								}
-								{
-									id: "minecraft:unbreaking"
-									lvl: 0s
-								}
+			tasks: [{
+				id: "29616B9CD065CB22"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							AttackAmplifier: 0.0f
+							ComboRoot: "slashblade:standby"
+							Damage: 0
+							ModelName: "ak:model/named/kungunier/sange.obj"
+							RepairCounter: 0
+							SpecialAttackType: "ak:fate"
+							StandbyRenderType: 3b
+							SummonedSwordColor: -1
+							SummonedSwordColorInverse: 0b
+							TargetEntity: 0
+							TextureName: "ak:model/named/kungunier/blood.png"
+							_onClick: 0b
+							adjustXYZ: [
+								0.0d
+								0.0d
+								0.0d
 							]
-							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "ak:model/named/kungunier/sange.obj"
-								RepairCounter: 0
-								SpecialAttackType: "ak:fate"
-								StandbyRenderType: 3b
-								SummonedSwordColor: -1
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "ak:model/named/kungunier/blood.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 100.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 200
-								proudSoul: 0
-								translationKey: "item.ak.kungunier"
-							}
+							baseAttackModifier: 100.0f
+							currentCombo: "slashblade:none"
+							fallDecreaseRate: 0.0f
+							isBroken: 0b
+							isDefaultBewitched: 1b
+							isSealed: 0b
+							killCount: 0
+							lastActionTime: 0L
+							maxDamage: 200
+							proudSoul: 0
+							translationKey: "item.ak.kungunier"
 						}
 					}
-					match_nbt: true
-					type: "item"
-					weak_nbt_match: true
+					id: "slashblade:slashblade"
+					tag: {
+						bladeState: {
+							TextureName: "ak:model/named/kungunier/blood.png"
+							translationKey: "item.ak.kungunier"
+						}
+					}
 				}
-				{
-					id: "0B16D392EB8B72A6"
-					item: "ak:dragon_cross"
-					type: "item"
-				}
-			]
+				match_nbt: true
+				type: "item"
+				weak_nbt_match: true
+			}]
 			x: 7.0d
-			y: 21.5d
+			y: 24.5d
 		}
 		{
-			dependencies: ["36543904329CB9AE"]
+			dependencies: ["0D49C142D009F289"]
 			description: [
 				"该SA包括：聚变之星·倪克斯「辰宿瞬变」。"
 				""
-				"&e天光绝影的白昼肇开线：释放十字残影。"
-				""
-				"&6该SA的输出相比同阶段的其它SA较弱。"
+				"&6天光绝影的白昼肇开线：释放十字残影。"
 			]
-			icon: "youkaishomecoming:moon_lantern"
+			icon: "youkaishomecoming:udumbara_flower"
 			id: "121D48086A4CA305"
 			rewards: [{
 				id: "3ADC1A6B644DEB14"
@@ -6657,118 +5992,69 @@
 				xp: 100
 			}]
 			subtitle: "SA：天光绝影的白昼肇开线"
-			tasks: [
-				{
-					id: "17999C5577BBB6BF"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							Parent: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "prinegorerouse:model/named/custom/nyx/nyx.obj"
-								RepairCounter: 0
-								SpecialAttackType: "prinegorerouse:divine_cross_sa"
-								SpecialEffects: [
-									"prinegorerouse:oracle"
-									"prinegorerouse:phantom"
-								]
-								StandbyRenderType: 4b
-								SummonedSwordColor: -11737900
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "prinegorerouse:model/named/custom/nyx/nyx.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 55.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 110
-								proudSoul: 0
-								translationKey: "item.prinegorerouse.nyx_blade"
-							}
-						}
-						id: "slashblade:slashblade"
-						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:smite"
-									lvl: 20s
-								}
-								{
-									id: "chapter_of_yuusha_3_core:magic_energy"
-									lvl: 10s
-								}
+			tasks: [{
+				id: "17999C5577BBB6BF"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							AttackAmplifier: 0.0f
+							ComboRoot: "slashblade:standby"
+							Damage: 0
+							ModelName: "prinegorerouse:model/named/custom/nyx/nyx.obj"
+							RepairCounter: 0
+							SpecialAttackType: "prinegorerouse:divine_cross_sa"
+							SpecialEffects: [
+								"prinegorerouse:oracle"
+								"prinegorerouse:phantom"
 							]
-							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "prinegorerouse:model/named/custom/nyx/nyx.obj"
-								RepairCounter: 0
-								SpecialAttackType: "prinegorerouse:divine_cross_sa"
-								SpecialEffects: [
-									"prinegorerouse:oracle"
-									"prinegorerouse:phantom"
-								]
-								StandbyRenderType: 4b
-								SummonedSwordColor: -11737900
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "prinegorerouse:model/named/custom/nyx/nyx.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 55.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 110
-								proudSoul: 0
-								translationKey: "item.prinegorerouse.nyx_blade"
-							}
+							StandbyRenderType: 4b
+							SummonedSwordColor: -11737900
+							SummonedSwordColorInverse: 0b
+							TargetEntity: 0
+							TextureName: "prinegorerouse:model/named/custom/nyx/nyx.png"
+							_onClick: 0b
+							adjustXYZ: [
+								0.0d
+								0.0d
+								0.0d
+							]
+							baseAttackModifier: 55.0f
+							currentCombo: "slashblade:none"
+							fallDecreaseRate: 0.0f
+							isBroken: 0b
+							isDefaultBewitched: 1b
+							isSealed: 0b
+							killCount: 0
+							lastActionTime: 0L
+							maxDamage: 110
+							proudSoul: 0
+							translationKey: "item.prinegorerouse.nyx_blade"
 						}
 					}
-					match_nbt: true
-					type: "item"
-					weak_nbt_match: true
+					id: "slashblade:slashblade"
+					tag: {
+						bladeState: {
+							TextureName: "prinegorerouse:model/named/custom/nyx/nyx.png"
+							translationKey: "item.prinegorerouse.nyx_blade"
+						}
+					}
 				}
-				{
-					id: "2BB4D9E966E67E7A"
-					item: "youkaishomecoming:moon_lantern"
-					type: "item"
-				}
-			]
-			x: 8.5d
-			y: 18.5d
+				match_nbt: true
+				type: "item"
+				weak_nbt_match: true
+			}]
+			x: 7.0d
+			y: 17.0d
 		}
 		{
-			dependencies: ["7E0ABBF0AE5F297C"]
+			dependencies: ["0D49C142D009F289"]
 			description: [
 				"该SA包括：普洛托革诺伊「始源」。"
 				""
-				"&e极「轰震星宿的环宇天界线」：每次刀光伤害，会导致目标当前血量减半。"
+				"&6极「轰震星宿的环宇天界线」：每次刀光伤害，会导致目标当前血量减半。"
+				""
+				"&c此武器并无太大用处。"
 			]
 			icon: "goety_revelation:apocalyptium_ingot"
 			id: "1FF9F7AB6901AE7C"
@@ -6778,132 +6064,72 @@
 				xp: 100
 			}]
 			subtitle: "SA：极「轰震星宿的环宇天界线」"
-			tasks: [
-				{
-					id: "35A5061503633123"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							Parent: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "prinegorerouse:model/named/custom/protogenoi/protogenoi.obj"
-								RepairCounter: 0
-								SpecialAttackType: "prinegorerouse:cosmic_line"
-								SpecialEffects: [
-									"prinegorerouse:oracle"
-									"prinegorerouse:absolute_power"
-									"prinegorerouse:back"
-								]
-								StandbyRenderType: 4b
-								SummonedSwordColor: -12722288
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "prinegorerouse:model/named/custom/protogenoi/protogenoi.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 71.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 142
-								proudSoul: 0
-								translationKey: "item.prinegorerouse.protogenoi_blade"
-							}
-						}
-						id: "slashblade:slashblade"
-						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "enigmaticlegacy:slayer"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:looting"
-									lvl: 10s
-								}
-								{
-									id: "minecraft:fortune"
-									lvl: 10s
-								}
-								{
-									id: "chapter_of_yuusha_3_core:magic_energy"
-									lvl: 10s
-								}
+			tasks: [{
+				id: "35A5061503633123"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							AttackAmplifier: 0.0f
+							ComboRoot: "slashblade:standby"
+							Damage: 0
+							ModelName: "prinegorerouse:model/named/custom/protogenoi/protogenoi.obj"
+							RepairCounter: 0
+							SpecialAttackType: "prinegorerouse:cosmic_line"
+							SpecialEffects: [
+								"prinegorerouse:oracle"
+								"prinegorerouse:absolute_power"
+								"prinegorerouse:back"
 							]
-							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "prinegorerouse:model/named/custom/protogenoi/protogenoi.obj"
-								RepairCounter: 0
-								SpecialAttackType: "prinegorerouse:cosmic_line"
-								SpecialEffects: [
-									"prinegorerouse:oracle"
-									"prinegorerouse:absolute_power"
-									"prinegorerouse:back"
-								]
-								StandbyRenderType: 4b
-								SummonedSwordColor: -12722288
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "prinegorerouse:model/named/custom/protogenoi/protogenoi.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 71.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 142
-								proudSoul: 0
-								translationKey: "item.prinegorerouse.protogenoi_blade"
-							}
+							StandbyRenderType: 4b
+							SummonedSwordColor: -12722288
+							SummonedSwordColorInverse: 0b
+							TargetEntity: 0
+							TextureName: "prinegorerouse:model/named/custom/protogenoi/protogenoi.png"
+							_onClick: 0b
+							adjustXYZ: [
+								0.0d
+								0.0d
+								0.0d
+							]
+							baseAttackModifier: 71.0f
+							currentCombo: "slashblade:none"
+							fallDecreaseRate: 0.0f
+							isBroken: 0b
+							isDefaultBewitched: 1b
+							isSealed: 0b
+							killCount: 0
+							lastActionTime: 0L
+							maxDamage: 142
+							proudSoul: 0
+							translationKey: "item.prinegorerouse.protogenoi_blade"
 						}
 					}
-					match_nbt: true
-					type: "item"
-					weak_nbt_match: true
+					id: "slashblade:slashblade"
+					tag: {
+						bladeState: {
+							TextureName: "prinegorerouse:model/named/custom/protogenoi/protogenoi.png"
+							translationKey: "item.prinegorerouse.protogenoi_blade"
+						}
+					}
 				}
-				{
-					id: "1E2E75C9EB84246F"
-					item: "goety_revelation:apocalyptium_ingot"
-					type: "item"
-				}
-			]
+				match_nbt: true
+				type: "item"
+				weak_nbt_match: true
+			}]
 			x: 7.0d
-			y: 26.0d
+			y: 29.0d
 		}
 		{
-			dependencies: ["7E0ABBF0AE5F297C"]
+			dependencies: ["0D49C142D009F289"]
 			description: [
 				"该SA包括：命·理。"
 				""
-				"&e真我刀界：攻击时会发出刀光，造成大量伤害同时并标记目标，达到一定次数后会秒杀目标（存在特性，部分生物无法秒杀）。"
+				"&6真我刀界：攻击时会发出刀光，造成大量伤害同时并标记目标。可按数字键7来使用小技能，持续消耗标记以控制目标并造成伤害。"
 				""
-				"&c特性：请勿使用星火燃烧SA攻击呱蛙、爬行、吞噬、啃咬血肉兽，游戏会崩溃。"
+				"&e将其放在精致存储内，即可查看信息。"
 			]
-			icon: "prinegorerouse:fatestar"
+			icon: "prinegorerouse:chronos"
 			id: "207361BCEB6E3B20"
 			rewards: [{
 				id: "4A07B59F5BE77BA2"
@@ -6911,119 +6137,57 @@
 				xp: 100
 			}]
 			subtitle: "SA：真我刀界"
-			tasks: [
-				{
-					id: "58FC7B26B3921955"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							Parent: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "rough_blade:models/mingli.obj"
-								RepairCounter: 0
-								SpecialAttackType: "rough_blade:zj"
-								SpecialEffects: ["rough_blade:ming_li"]
-								StandbyRenderType: 1b
-								SummonedSwordColor: -65536
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "rough_blade:textures/model/mingli.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 100.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 200
-								proudSoul: 0
-								translationKey: "item.rough_blade.ming_li"
-							}
-						}
-						id: "slashblade:slashblade"
-						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "enigmaticlegacy:slayer"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:fire_aspect"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 20s
-								}
-								{
-									id: "chapter_of_yuusha_3_core:magic_energy"
-									lvl: 10s
-								}
+			tasks: [{
+				id: "58FC7B26B3921955"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							AttackAmplifier: 0.0f
+							ComboRoot: "slashblade:standby"
+							Damage: 0
+							ModelName: "rough_blade:models/mingli.obj"
+							RepairCounter: 0
+							SpecialAttackType: "rough_blade:zj"
+							SpecialEffects: ["rough_blade:ming_li"]
+							StandbyRenderType: 1b
+							SummonedSwordColor: -65536
+							SummonedSwordColorInverse: 0b
+							TargetEntity: 0
+							TextureName: "rough_blade:textures/model/mingli.png"
+							_onClick: 0b
+							adjustXYZ: [
+								0.0d
+								0.0d
+								0.0d
 							]
-							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "rough_blade:models/mingli.obj"
-								RepairCounter: 0
-								SpecialAttackType: "rough_blade:zj"
-								SpecialEffects: ["rough_blade:ming_li"]
-								StandbyRenderType: 1b
-								SummonedSwordColor: -65536
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "rough_blade:textures/model/mingli.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 100.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 200
-								proudSoul: 0
-								translationKey: "item.rough_blade.ming_li"
-							}
-							exmo_nbt: {
-								skills: [{
-									Level: 1
-									skills: "ZhenLiSa"
-								}]
-							}
+							baseAttackModifier: 100.0f
+							currentCombo: "slashblade:none"
+							fallDecreaseRate: 0.0f
+							isBroken: 0b
+							isDefaultBewitched: 1b
+							isSealed: 0b
+							killCount: 0
+							lastActionTime: 0L
+							maxDamage: 200
+							proudSoul: 0
+							translationKey: "item.rough_blade.ming_li"
 						}
 					}
-					match_nbt: true
-					type: "item"
-					weak_nbt_match: true
+					id: "slashblade:slashblade"
+					tag: {
+						bladeState: {
+							TextureName: "rough_blade:textures/model/mingli.png"
+							translationKey: "item.rough_blade.ming_li"
+						}
+					}
 				}
-				{
-					id: "04B007DC8FA939AB"
-					item: "prinegorerouse:fatestar"
-					type: "item"
-				}
-			]
+				match_nbt: true
+				type: "item"
+				weak_nbt_match: true
+			}]
 			x: 7.0d
-			y: 27.5d
+			y: 20.0d
 		}
 		{
 			dependencies: ["23678F021ED936BF"]
@@ -7080,9 +6244,11 @@
 				""
 				"&c此武器在无耐久后会直接消失。"
 				""
-				"&e新增玩家手持无铭刀「竹光」击杀女仆妖精，必定获得灵魂。"
+				"&e玩家手持无铭刀「竹光」击杀女仆妖精必定获得灵魂。"
 				""
 				"&6迅冲斩：作为在前期好用的剑技，只需要在按住Shift+W键同时右击，即可施放。"
+				""
+				"&3连击B连：右击三下后，停顿后重复右击，即可释放，具有较高的伤害。"
 			]
 			icon: "minecraft:bamboo"
 			id: "44A7D447271555CC"
@@ -7131,106 +6297,37 @@
 		}
 		{
 			dependencies: ["7E0ABBF0AE5F297C"]
-			description: ["枯石大刀：当一把位于刀挂台上的无铭「无名」被凋灵的爆炸波及时，这把刀就会转变为枯石大刀。虽然该拔刀需要无铭「无名」作为材料，但不会继承其任何数据。"]
-			icon: "minecraft:wither_rose"
+			description: ["极为强力的魔伤剑。"]
+			icon: {
+				Count: 1
+				id: "touhou_little_maid:garage_kit"
+				tag: {
+					EntityInfo: {
+						IsYsmModel: 0b
+						MaidTaskDataMaps: { }
+						ModelId: "geckolib:winefox_magical_a12dc19190c076d8d24aff8714515c8e"
+						id: "touhou_little_maid:maid"
+					}
+				}
+			}
 			id: "0D49C142D009F289"
 			rewards: [{
 				id: "6E73F900D8C33B8C"
 				type: "xp"
 				xp: 100
 			}]
-			subtitle: "SA：虚无刀界"
+			subtitle: "&b魔伤剑路线-其三"
 			tasks: [{
-				id: "37C8900C5999CA2A"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							AttackAmplifier: 0.0f
-							ComboRoot: "slashblade:standby"
-							Damage: 0
-							ModelName: "slashblade:model/named/dios/dios.obj"
-							RepairCounter: 0
-							SpecialAttackType: "slashblade:void_slash"
-							SpecialEffects: ["slashblade:wither_edge"]
-							StandbyRenderType: 3b
-							SummonedSwordColor: -7911393
-							SummonedSwordColorInverse: 0b
-							TargetEntity: 0
-							TextureName: "slashblade:model/named/dios/koseki.png"
-							_onClick: 0b
-							adjustXYZ: [
-								0.0d
-								0.0d
-								0.0d
-							]
-							baseAttackModifier: 48.0f
-							currentCombo: "slashblade:none"
-							fallDecreaseRate: 0.0f
-							isBroken: 0b
-							isDefaultBewitched: 1b
-							isSealed: 0b
-							killCount: 0
-							lastActionTime: 0L
-							maxDamage: 96
-							proudSoul: 0
-							translationKey: "item.slashblade.koseki"
-						}
-					}
-					id: "slashblade:slashblade"
-					tag: {
-						Enchantments: [
-							{
-								id: "minecraft:power"
-								lvl: 5s
-							}
-							{
-								id: "chapter_of_yuusha_3_core:magic_energy"
-								lvl: 5s
-							}
-						]
-						bladeState: {
-							AttackAmplifier: 0.0f
-							ComboRoot: "slashblade:standby"
-							Damage: 0
-							ModelName: "slashblade:model/named/dios/dios.obj"
-							RepairCounter: 0
-							SpecialAttackType: "slashblade:void_slash"
-							SpecialEffects: ["slashblade:wither_edge"]
-							StandbyRenderType: 3b
-							SummonedSwordColor: -7911393
-							SummonedSwordColorInverse: 0b
-							TargetEntity: 0
-							TextureName: "slashblade:model/named/dios/koseki.png"
-							_onClick: 0b
-							adjustXYZ: [
-								0.0d
-								0.0d
-								0.0d
-							]
-							baseAttackModifier: 48.0f
-							currentCombo: "slashblade:none"
-							fallDecreaseRate: 0.0f
-							isBroken: 0b
-							isDefaultBewitched: 1b
-							isSealed: 0b
-							killCount: 0
-							lastActionTime: 0L
-							maxDamage: 96
-							proudSoul: 0
-							translationKey: "item.slashblade.koseki"
-						}
-					}
-				}
-				match_nbt: true
-				type: "item"
-				weak_nbt_match: true
+				id: "550A82F934DC43AB"
+				title: "戳我"
+				type: "checkmark"
 			}]
+			title: "极为强力的魔伤剑"
 			x: 7.0d
 			y: 11.0d
 		}
 		{
-			dependencies: ["7E0ABBF0AE5F297C"]
+			dependencies: ["7A59770A0EFBAB36"]
 			description: [
 				"锈刀用来制作其它刀时，并不需要用合成修复后的锈刀才能制作。只要条件满足就能制作。"
 				""
@@ -7282,44 +6379,8 @@
 					}
 					id: "slashblade:slashblade"
 					tag: {
-						Enchantments: [
-							{
-								id: "apotheosis:knowledge"
-								lvl: 5s
-							}
-							{
-								id: "celestial_enchantments:words_of_wisdom"
-								lvl: 3s
-							}
-						]
 						bladeState: {
-							AttackAmplifier: 0.0f
-							ComboRoot: "slashblade:standby"
-							Damage: 0
-							ModelName: "slashblade:model/named/muramasa/muramasa.obj"
-							RepairCounter: 0
-							SpecialAttackType: "slashblade:piercing"
-							StandbyRenderType: 2b
-							SummonedSwordColor: -11327969
-							SummonedSwordColorInverse: 0b
-							TargetEntity: 0
 							TextureName: "slashblade:model/named/muramasa/sabigatana.png"
-							_onClick: 0b
-							adjustXYZ: [
-								0.0d
-								0.0d
-								0.0d
-							]
-							baseAttackModifier: 18.0f
-							currentCombo: "slashblade:none"
-							fallDecreaseRate: 0.0f
-							isBroken: 0b
-							isDefaultBewitched: 0b
-							isSealed: 0b
-							killCount: 0
-							lastActionTime: 0L
-							maxDamage: 36
-							proudSoul: 0
 							translationKey: "item.slashblade.sabigatana"
 						}
 					}
@@ -7329,16 +6390,18 @@
 				weak_nbt_match: true
 			}]
 			x: 5.5d
-			y: 8.0d
+			y: 9.5d
 		}
 		{
-			dependencies: ["7E0ABBF0AE5F297C"]
+			dependencies: ["33732BC6796F508C"]
 			description: [
-				"「蜘蛛切」：击杀灾厄教父较低几率获得。"
+				"该SA包括：「蜘蛛切」、尼尔「永恒旋转之枪」。"
 				""
 				"&6只要把握好节奏，次元斩可以快速连续释放，从而打出高额伤害。"
+				""
+				"&e「蜘蛛切」：击杀灾厄教父较低几率获得。"
 			]
-			icon: "meetyourfight:mossy_tooth"
+			icon: "goety:ominous_orb"
 			id: "15F40A8F8E5BD4FE"
 			rewards: [{
 				id: "6A9D8518846E7F0F"
@@ -7385,44 +6448,8 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "chapter_of_yuusha_3_core:magic_energy"
-									lvl: 5s
-								}
-								{
-									id: "minecraft:looting"
-									lvl: 3s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "ak:model/named/spider/sange.obj"
-								RepairCounter: 0
-								SpecialAttackType: "slashblade:judgement_cut"
-								StandbyRenderType: 3b
-								SummonedSwordColor: -12512187
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "ak:model/named/spider/blood.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 38.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 76
-								proudSoul: 0
 								translationKey: "item.ak.spider"
 							}
 						}
@@ -7432,36 +6459,7 @@
 					weak_nbt_match: true
 				}
 				{
-					id: "78333502E1937B54"
-					item: "meetyourfight:mossy_tooth"
-					type: "item"
-				}
-			]
-			x: 7.0d
-			y: 12.5d
-		}
-		{
-			dependencies: ["7E0ABBF0AE5F297C"]
-			description: [
-				"该SA包括：「星河」繁星。"
-				""
-				"&6合成所需的阎魔刀，必须为用耀偏方三八面魂修复后的阎魔刀，且必须为有附魔的妖刀。"
-				""
-				"&e请勿用来打神化Boss，游戏很可能会崩溃。"
-				""
-				"&c装备纯净伊甸和大天使使用星河的SA会崩溃。"
-			]
-			icon: "meetyourfight:violet_bloom"
-			id: "61E756BCA7AFF058"
-			rewards: [{
-				id: "0EF84E1060C3D05F"
-				type: "xp"
-				xp: 100
-			}]
-			subtitle: "SA：星河之舞"
-			tasks: [
-				{
-					id: "19C8DD52E712AD47"
+					id: "2388A8641A25DD22"
 					item: {
 						Count: 1
 						ForgeCaps: {
@@ -7469,27 +6467,22 @@
 								AttackAmplifier: 0.0f
 								ComboRoot: "slashblade:standby"
 								Damage: 0
-								ModelName: "rough_blade:models/the_flare_star.obj"
+								ModelName: "prinegorerouse:model/named/custom/nier/nier.obj"
 								RepairCounter: 0
-								SpecialAttackType: "rough_blade:star_track_attack"
-								SpecialEffects: [
-									"rough_blade:the_star_power"
-									"rough_blade:refine_up"
-									"rough_blade:starry_sky"
-									"rough_blade:the_weak_power"
-								]
-								StandbyRenderType: 1b
-								SummonedSwordColor: -15132304
+								SpecialAttackType: "slashblade:void_slash"
+								SpecialEffects: ["prinegorerouse:oracle"]
+								StandbyRenderType: 4b
+								SummonedSwordColor: -2105473
 								SummonedSwordColorInverse: 0b
 								TargetEntity: 0
-								TextureName: "rough_blade:textures/model/the_flare_star.png"
+								TextureName: "prinegorerouse:model/named/custom/nier/nier.png"
 								_onClick: 0b
 								adjustXYZ: [
 									0.0d
 									0.0d
 									0.0d
 								]
-								baseAttackModifier: 52.0f
+								baseAttackModifier: 56.0f
 								currentCombo: "slashblade:none"
 								fallDecreaseRate: 0.0f
 								isBroken: 0b
@@ -7497,78 +6490,16 @@
 								isSealed: 0b
 								killCount: 0
 								lastActionTime: 0L
-								maxDamage: 520
+								maxDamage: 112
 								proudSoul: 0
-								translationKey: "item.rough_blade.starry_galaxy"
+								translationKey: "item.prinegorerouse.nier_blade"
 							}
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "enigmaticlegacy:slayer"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 10s
-								}
-								{
-									id: "chapter_of_yuusha_3_core:magic_energy"
-									lvl: 10s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "rough_blade:models/the_flare_star.obj"
-								RepairCounter: 0
-								SpecialAttackType: "rough_blade:star_track_attack"
-								SpecialEffects: [
-									"rough_blade:the_star_power"
-									"rough_blade:refine_up"
-									"rough_blade:starry_sky"
-									"rough_blade:the_weak_power"
-								]
-								StandbyRenderType: 1b
-								SummonedSwordColor: -15132304
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
-								TextureName: "rough_blade:textures/model/the_flare_star.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 52.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 520
-								proudSoul: 0
-								translationKey: "item.rough_blade.starry_galaxy"
-							}
-							exmo_nbt: {
-								skills: [
-									{
-										Level: 1
-										skills: "StarDashSa"
-									}
-									{
-										Level: 1
-										skills: "FallenStarSa"
-									}
-								]
+								TextureName: "prinegorerouse:model/named/custom/nier/nier.png"
+								translationKey: "item.prinegorerouse.nier_blade"
 							}
 						}
 					}
@@ -7576,21 +6507,94 @@
 					type: "item"
 					weak_nbt_match: true
 				}
-				{
-					id: "659A79223D6BE914"
-					item: "meetyourfight:violet_bloom"
-					type: "item"
-				}
 			]
+			x: 8.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["0D49C142D009F289"]
+			description: [
+				"该SA包括：「星河」繁星。"
+				""
+				"&6合成所需的阎魔刀，必须为用耀偏方三八面魂修复后的阎魔刀，且必须为有附魔的妖刀。"
+				""
+				"&e请勿用来打神化Boss，游戏很可能会崩溃。"
+				""
+				"&c据说戴上纯净伊甸和大天使之视后使用星河SA会崩溃。"
+				""
+				"&3锻造数能有效提升其SA的伤害。"
+			]
+			icon: "enigmaticlegacy:astral_dust"
+			id: "61E756BCA7AFF058"
+			rewards: [{
+				id: "0EF84E1060C3D05F"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "SA：星河之舞"
+			tasks: [{
+				id: "19C8DD52E712AD47"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							AttackAmplifier: 0.0f
+							ComboRoot: "slashblade:standby"
+							Damage: 0
+							ModelName: "rough_blade:models/the_flare_star.obj"
+							RepairCounter: 0
+							SpecialAttackType: "rough_blade:star_track_attack"
+							SpecialEffects: [
+								"rough_blade:the_star_power"
+								"rough_blade:refine_up"
+								"rough_blade:starry_sky"
+								"rough_blade:the_weak_power"
+							]
+							StandbyRenderType: 1b
+							SummonedSwordColor: -15132304
+							SummonedSwordColorInverse: 0b
+							TargetEntity: 0
+							TextureName: "rough_blade:textures/model/the_flare_star.png"
+							_onClick: 0b
+							adjustXYZ: [
+								0.0d
+								0.0d
+								0.0d
+							]
+							baseAttackModifier: 52.0f
+							currentCombo: "slashblade:none"
+							fallDecreaseRate: 0.0f
+							isBroken: 0b
+							isDefaultBewitched: 1b
+							isSealed: 0b
+							killCount: 0
+							lastActionTime: 0L
+							maxDamage: 520
+							proudSoul: 0
+							translationKey: "item.rough_blade.starry_galaxy"
+						}
+					}
+					id: "slashblade:slashblade"
+					tag: {
+						bladeState: {
+							TextureName: "rough_blade:textures/model/the_flare_star.png"
+							translationKey: "item.rough_blade.starry_galaxy"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+				weak_nbt_match: true
+			}]
 			x: 7.0d
-			y: 17.0d
+			y: 21.5d
 		}
 		{
 			dependencies: ["5D21AA5310E26507"]
 			description: [
 				"时停斩击SA包括：时空裂痕·「刹那」。"
 				""
-				"&e时停斩击：缓慢周围生物同时造成多道伤害。"
+				"&6时停斩击：缓慢周围生物同时造成多道伤害。"
 			]
 			icon: "locusazzurro_icaruswings:golden_apple_growth_infused_mead"
 			id: "4B033414D900BF29"
@@ -7653,11 +6657,11 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["369C7A9A9F99851C"]
+			dependencies: ["7A59770A0EFBAB36"]
 			description: [
 				"燕返SA包括：燕返·「三连斩」。"
 				""
-				"&e燕返：快速造成3次近战攻击。"
+				"&6燕返：快速造成3次近战攻击。"
 			]
 			icon: {
 				Count: 1
@@ -7712,49 +6716,8 @@
 					}
 					id: "slashblade:slashblade"
 					tag: {
-						Enchantments: [
-							{
-								id: "minecraft:sharpness"
-								lvl: 20s
-							}
-							{
-								id: "minecraft:power"
-								lvl: 10s
-							}
-							{
-								id: "celestial_enchantments:fierce_slash"
-								lvl: 3s
-							}
-						]
 						bladeState: {
-							AttackAmplifier: 0.0f
-							ComboRoot: "slashblade:standby"
-							Damage: 0
-							ModelName: "shizuku:model/shizuku/base.obj"
-							RepairCounter: 0
-							SpecialAttackType: "shizuku:tsubame_gaeshi"
-							SpecialEffects: ["shizuku:shizuku"]
-							StandbyRenderType: 1b
-							SummonedSwordColor: -16776961
-							SummonedSwordColorInverse: 0b
-							TargetEntity: 0
 							TextureName: "shizuku:model/shizuku/huang.png"
-							_onClick: 0b
-							adjustXYZ: [
-								0.0d
-								0.0d
-								0.0d
-							]
-							baseAttackModifier: 25.0f
-							currentCombo: "slashblade:none"
-							fallDecreaseRate: 0.0f
-							isBroken: 0b
-							isDefaultBewitched: 1b
-							isSealed: 0b
-							killCount: 0
-							lastActionTime: 0L
-							maxDamage: 590
-							proudSoul: 0
 							translationKey: "item.shizuku.tsubame_blade"
 						}
 					}
@@ -7764,14 +6727,14 @@
 				weak_nbt_match: true
 			}]
 			x: 5.5d
-			y: 17.0d
+			y: 18.5d
 		}
 		{
-			dependencies: ["369C7A9A9F99851C"]
+			dependencies: ["7A59770A0EFBAB36"]
 			description: [
 				"虚空囚笼SA包括：虚空囚笼·「暗狱」、炼狱刀「死念」。"
 				""
-				"&e虚空囚笼：近距离造成多次物理次元斩伤害，并释放一个延迟伤害的囚笼。"
+				"&6虚空囚笼：近距离造成多次物理次元斩伤害，并释放一个延迟伤害的囚笼。"
 			]
 			icon: "minecraft:dragon_breath"
 			id: "095825956AF99CBA"
@@ -7821,53 +6784,8 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 10s
-								}
-								{
-									id: "celestial_enchantments:void_chain"
-									lvl: 3s
-								}
-								{
-									id: "celestial_enchantments:destruction_crack"
-									lvl: 3s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "shizuku:model/shizuku/base.obj"
-								RepairCounter: 0
-								SpecialAttackType: "shizuku:void_prison"
-								SpecialEffects: ["shizuku:shizuku"]
-								StandbyRenderType: 1b
-								SummonedSwordColor: -13434829
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "shizuku:model/shizuku/c.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 24.5f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 580
-								proudSoul: 0
 								translationKey: "item.shizuku.void_blade"
 							}
 						}
@@ -7914,52 +6832,8 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 10s
-								}
-								{
-									id: "celestial_enchantments:void_chain"
-									lvl: 3s
-								}
-								{
-									id: "celestial_enchantments:destruction_crack"
-									lvl: 3s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "slashblade_addon:model/nihil/nihil.obj"
-								RepairCounter: 0
-								SpecialAttackType: "shizuku:void_prison"
-								StandbyRenderType: 4b
-								SummonedSwordColor: -1238719
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "slashblade_addon:model/nihil/nihil_bx.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 48.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 96
-								proudSoul: 0
 								translationKey: "item.slashblade_addon.nihilbx"
 							}
 						}
@@ -7970,16 +6844,16 @@
 				}
 			]
 			x: 5.5d
-			y: 18.5d
+			y: 20.0d
 		}
 		{
-			dependencies: ["369C7A9A9F99851C"]
+			dependencies: ["7A59770A0EFBAB36"]
 			description: [
 				"瞬空斩SA包括：虚空行者·「瞬影」、柯罗诺斯「永境之主」。"
 				""
-				"&e瞬空斩：瞬移至目标身后背刺并造成范围伤害，如果目标周围有多个生物，则依次分别造成伤害，若处于浮空状态可触发跳劈特效。"
+				"&6瞬空斩：瞬移至目标身后背刺并造成范围伤害，如果目标周围有多个生物，则依次分别造成伤害，若处于浮空状态可触发跳劈特效。"
 				""
-				"&6瞬空斩SA还会给予拔刀剑穿透属性。需上永恒陨星，只有在满耐久时才会有穿透属性。"
+				"&e瞬空斩SA还会给予拔刀剑穿透属性。需上永恒陨星，只有在满耐久时才会有穿透属性。"
 			]
 			icon: "minecraft:chorus_fruit"
 			id: "3EAF21CFBE56B6A1"
@@ -8029,69 +6903,8 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:looting"
-									lvl: 10s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 10s
-								}
-								{
-									id: "farmersdelight:backstabbing"
-									lvl: 10s
-								}
-								{
-									id: "celestial_enchantments:sharp_halberd_tip"
-									lvl: 5s
-								}
-								{
-									id: "celestial_enchantments:unstable_blade"
-									lvl: 3s
-								}
-								{
-									id: "celestial_enchantments:fatal_blow"
-									lvl: 3s
-								}
-								{
-									id: "celestial_enchantments:hidden_blade"
-									lvl: 3s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "shizuku:model/shizuku/base.obj"
-								RepairCounter: 0
-								SpecialAttackType: "shizuku:teleport_slash"
-								SpecialEffects: ["shizuku:shizuku"]
-								StandbyRenderType: 1b
-								SummonedSwordColor: -65281
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "shizuku:model/shizuku/blue.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 55.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 110
-								proudSoul: 0
 								translationKey: "item.shizuku.teleport_blade"
 							}
 						}
@@ -8142,60 +6955,8 @@
 						}
 						id: "slashblade:slashblade"
 						tag: {
-							Enchantments: [
-								{
-									id: "minecraft:sharpness"
-									lvl: 100s
-								}
-								{
-									id: "enigmaticlegacy:slayer"
-									lvl: 100s
-								}
-								{
-									id: "minecraft:looting"
-									lvl: 20s
-								}
-								{
-									id: "minecraft:power"
-									lvl: 10s
-								}
-								{
-									id: "majruszsenchantments:death_wish"
-									lvl: 1s
-								}
-							]
 							bladeState: {
-								AttackAmplifier: 0.0f
-								ComboRoot: "slashblade:standby"
-								Damage: 0
-								ModelName: "prinegorerouse:model/named/custom/chronosn/chronosn.obj"
-								RepairCounter: 0
-								SpecialAttackType: "shizuku:teleport_slash"
-								SpecialEffects: [
-									"prinegorerouse:oracle"
-									"prinegorerouse:absolute_power"
-								]
-								StandbyRenderType: 4b
-								SummonedSwordColor: -6087011
-								SummonedSwordColorInverse: 0b
-								TargetEntity: 0
 								TextureName: "prinegorerouse:model/named/custom/chronosn/chronosn.png"
-								_onClick: 0b
-								adjustXYZ: [
-									0.0d
-									0.0d
-									0.0d
-								]
-								baseAttackModifier: 250.0f
-								currentCombo: "slashblade:none"
-								fallDecreaseRate: 0.0f
-								isBroken: 0b
-								isDefaultBewitched: 1b
-								isSealed: 0b
-								killCount: 0
-								lastActionTime: 0L
-								maxDamage: 500
-								proudSoul: 0
 								translationKey: "item.prinegorerouse.chronosn_blade"
 							}
 						}
@@ -8204,7 +6965,260 @@
 				}
 			]
 			x: 5.5d
-			y: 21.5d
+			y: 23.0d
+		}
+		{
+			dependencies: ["7F8988206F5785D9"]
+			description: [
+				"包括月光樱「吹雪一闪」、夜樱·「胧月」。"
+				""
+				"&e胧月·夜櫻缭乱：属于固定法伤。"
+				""
+				"&c特性：请勿用幻影剑类SA攻击玩家的仆从生物，会导致游戏崩溃。"
+				"{@pagebreak}"
+			]
+			icon: "minecraft:cherry_leaves"
+			id: "40E128E03ED198F8"
+			rewards: [{
+				id: "306A412787CFCA59"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "SA：胧月·夜櫻缭乱"
+			tasks: [
+				{
+					id: "04B1F8265281747C"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "slashblade_addon:model/blademaster/blademaster.obj"
+								RepairCounter: 0
+								SpecialAttackType: "slashblade_addon:gale_swords"
+								StandbyRenderType: 2b
+								SummonedSwordColor: -217321
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "slashblade_addon:model/blademaster/moonlightcherry.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 18.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 1b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 36
+								proudSoul: 0
+								translationKey: "item.slashblade_addon.moonlight_cherry"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "slashblade_addon:model/blademaster/moonlightcherry.png"
+								translationKey: "item.slashblade_addon.moonlight_cherry"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "0F5AC6D9310161CA"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								AttackAmplifier: 0.0f
+								ComboRoot: "slashblade:standby"
+								Damage: 0
+								ModelName: "shizuku:model/shizuku/yeying.obj"
+								RepairCounter: 0
+								SpecialAttackType: "shizuku:yingsa"
+								SpecialEffects: ["shizuku:jingxin"]
+								StandbyRenderType: 1b
+								SummonedSwordColor: -65281
+								SummonedSwordColorInverse: 0b
+								TargetEntity: 0
+								TextureName: "shizuku:model/shizuku/longyue.png"
+								_onClick: 0b
+								adjustXYZ: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								baseAttackModifier: 60.0f
+								currentCombo: "slashblade:none"
+								fallDecreaseRate: 0.0f
+								isBroken: 0b
+								isDefaultBewitched: 1b
+								isSealed: 0b
+								killCount: 0
+								lastActionTime: 0L
+								maxDamage: 600
+								proudSoul: 0
+								translationKey: "item.shizuku.yeying"
+							}
+						}
+						id: "slashblade:slashblade"
+						tag: {
+							bladeState: {
+								TextureName: "shizuku:model/shizuku/longyue.png"
+								translationKey: "item.shizuku.yeying"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			x: 11.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7E0ABBF0AE5F297C"]
+			description: [
+				"更为强力的物伤剑。"
+				"{@pagebreak}"
+			]
+			icon: "minecraft:iron_ingot"
+			id: "7A59770A0EFBAB36"
+			rewards: [{
+				id: "67238173A4D938EB"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&c物伤剑路线-其二"
+			tasks: [{
+				id: "62E362DD97288FD1"
+				title: "戳我"
+				type: "checkmark"
+			}]
+			title: "更为强力的物伤剑"
+			x: 5.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["7E0ABBF0AE5F297C"]
+			description: [
+				"更为强力的魔伤剑"
+				"{@pagebreak}"
+			]
+			icon: "eidolon:silver_ingot"
+			id: "33732BC6796F508C"
+			rewards: [{
+				id: "66F1B5AFC7FBD3B6"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&b魔伤剑路线-其二"
+			tasks: [{
+				id: "1834EFC04B006615"
+				title: "戳我"
+				type: "checkmark"
+			}]
+			title: "更为强力的魔伤剑"
+			x: 8.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["44B24250ADB545EE"]
+			description: ["殽核「刺客」并非必须要用，仅供部分玩家使用。"]
+			icon: "yuusha:focus_4_ass"
+			id: "77A154AF887E6754"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1B669ECDF81639E2"
+				item: "yuusha:focus_4_ass"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				id: "08B695A7BD76AC10"
+				title: "戳我"
+				type: "checkmark"
+			}]
+			title: "殽核「刺客」"
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0D49C142D009F289"]
+			description: [
+				"该SA包括：星河之刃。"
+				""
+				"&6合成所需的阎魔刀，必须为用耀偏方三八面魂修复后的阎魔刀，且必须为有附魔的妖刀。"
+			]
+			icon: "yuusha:curse_astral_dust"
+			id: "6E6178FD6BD5FDBA"
+			rewards: [{
+				id: "67F944E78D1B1A68"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "SA：空·「织罗空间的维度平行线」"
+			tasks: [{
+				id: "2EC984651947C3D4"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							AttackAmplifier: 0.0f
+							ComboRoot: "slashblade:standby"
+							Damage: 0
+							ModelName: "shizuku:model/shizuku/base.obj"
+							RepairCounter: 0
+							SpecialAttackType: "prinegorerouse:over_the_horizon"
+							StandbyRenderType: 1b
+							SummonedSwordColor: -7721984
+							SummonedSwordColorInverse: 0b
+							TargetEntity: 0
+							TextureName: "shizuku:model/shizuku/zi.png"
+							_onClick: 0b
+							adjustXYZ: [
+								0.0d
+								0.0d
+								0.0d
+							]
+							baseAttackModifier: 40.0f
+							currentCombo: "slashblade:none"
+							fallDecreaseRate: 0.0f
+							isBroken: 0b
+							isDefaultBewitched: 1b
+							isSealed: 0b
+							killCount: 0
+							lastActionTime: 0L
+							maxDamage: 80
+							proudSoul: 0
+							translationKey: "item.shizuku.mosmicblade"
+						}
+					}
+					id: "slashblade:slashblade"
+					tag: {
+						bladeState: {
+							TextureName: "shizuku:model/shizuku/zi.png"
+							translationKey: "item.shizuku.mosmicblade"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+				weak_nbt_match: true
+			}]
+			x: 7.0d
+			y: 23.0d
 		}
 	]
 	subtitle: [

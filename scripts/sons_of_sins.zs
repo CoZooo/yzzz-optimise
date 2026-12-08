@@ -77,6 +77,8 @@ import mods.jeitweaker.Jei;
 
 <item:sons_of_sins:urn>.anyDamage().addTooltip("\u00A76右击打开可放入空魂灰烬，空魂装备需要消耗空魂灰烬");
 
+//
+<item:sons_of_sins:cursed_head>.setMaxStackSize(64);
 
 //营养
 <tag:items:diet:proteins>.add(<item:sons_of_sins:charged_creeper_ribs>);

@@ -38,13 +38,13 @@
           "type": "item",
           "name": "minecraft:gravel",
           "entryName": "gravel",
-          "weight": 5
+          "weight": 1
         },
         {
           "type": "item",
           "name": "minecraft:cobblestone",
           "entryName": "cobblestone",
-          "weight": 5
+          "weight": 1
         },
         {
           "type": "item",
@@ -158,67 +158,43 @@
           "type": "item",
           "name": "minecraft:coal",
           "entryName": "coal",
-          "weight": 3
+          "weight": 1
         },
         {
           "type": "item",
           "name": "minecraft:charcoal",
           "entryName": "charcoal",
-          "weight": 3
+          "weight": 1
         },
         {
           "type": "item",
           "name": "minecraft:wheat_seeds",
           "entryName": "wheat_seeds",
-          "weight": 3
+          "weight": 1
         },
         {
           "type": "item",
           "name": "minecraft:stick",
           "entryName": "stick",
-          "weight": 5
+          "weight": 1
         },
         {
           "type": "item",
           "name": "minecraft:bowl",
           "entryName": "bowl",
-          "weight": 3
-        },
-        {
-          "type": "item",
-          "name": "minecraft:leather_helmet",
-          "entryName": "leather_helmet",
-          "weight": 2
-        },
-        {
-          "type": "item",
-          "name": "minecraft:leather_chestplate",
-          "entryName": "leather_chestplate",
-          "weight": 2
-        },
-        {
-          "type": "item",
-          "name": "minecraft:leather_leggings",
-          "entryName": "leather_leggings",
-          "weight": 2
-        },
-        {
-          "type": "item",
-          "name": "minecraft:leather_boots",
-          "entryName": "leather_boots",
-          "weight": 2
+          "weight": 1
         },
         {
           "type": "item",
           "name": "minecraft:flint",
           "entryName": "flint",
-          "weight": 4
+          "weight": 1
         },
         {
           "type": "item",
           "name": "minecraft:clay_ball",
           "entryName": "clay_ball",
-          "weight": 4
+          "weight": 1
         },
         {
           "type": "item",
@@ -230,7 +206,7 @@
           "type": "item",
           "name": "minecraft:leather",
           "entryName": "leather",
-          "weight": 4
+          "weight": 1
         },
         {
           "type": "item",
@@ -248,13 +224,13 @@
           "type": "item",
           "name": "minecraft:bone",
           "entryName": "bone",
-          "weight": 5
+          "weight": 1
         },
         {
           "type": "item",
           "name": "minecraft:rotten_flesh",
           "entryName": "rotten_flesh",
-          "weight": 5
+          "weight": 1
         },
         {
           "type": "item",
@@ -284,19 +260,19 @@
           "type": "item",
           "name": "minecraft:tall_grass",
           "entryName": "tall_grass",
-          "weight": 3
+          "weight": 1
         },
         {
           "type": "item",
           "name": "minecraft:string",
           "entryName": "string",
-          "weight": 3
+          "weight": 1
         },
         {
           "type": "item",
           "name": "minecraft:feather",
           "entryName": "feather",
-          "weight": 4
+          "weight": 1
         },
         {
           "type": "item",

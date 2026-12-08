@@ -1,0 +1,18 @@
+{
+  "type": "malum:spirit_focusing",
+  "time": 20,
+  "durabilityCost": 0,
+  "input": {
+    "item": "too_many_bows:soul_fragment"
+  },
+  "output": {
+    "item": "too_many_bows:soul_fragment",
+    "count": 16
+  },
+  "spirits": [
+    {
+      "type": "sacred",
+      "count": 1
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "category": "equipment",
   "key": {
     "A": {
-      "item": "prinegorerouse:fatestar"
+      "item": "yuusha:ignitium_star"
     },
     "B": {
       "item": "prinegorerouse:chronos"
@@ -13,7 +13,7 @@
       "item": "slashblade:proudsoul_trapezohedron"
     },
     "E": {
-      "item": "goety_revelation:doom_medal"
+      "item": "faded_conquest_2:eye_of_the_storm"
     },
     "D": {
       "type": "slashblade:blade",

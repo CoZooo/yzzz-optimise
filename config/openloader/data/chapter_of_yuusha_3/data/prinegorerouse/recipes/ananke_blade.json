@@ -7,29 +7,29 @@
       "type": "slashblade:blade",
       "item": "slashblade:slashblade",
       "request": {
-        "name": "slashblade:yamato",
+        "name": "shizuku:yeying",
         "sword_type": [
           "broken",
           "sealed"
         ],
-        "proud_soul": 100000,
-        "refine": 10
+        "proud_soul": 80000,
+        "refine": 8
       }
     },
     "C": {
-      "item": "slashblade:proudsoul_trapezohedron"
+      "item": "slashblade:proudsoul_crystal"
     },
     "M": {
-      "item": "cataclysm:cursium_block"
+      "item": "avaritia:crystal_matrix"
     },
     "P": {
-      "item": "prinegorerouse:protogenoi"
+      "item": "prinegorerouse:hercules"
     },
     "R": {
       "item": "aquaculture:neptunium_sword"
     },
     "S": {
-      "item": "cataclysm:ignitium_block"
+      "item": "deep_aether:stratus_block"
     },
     "W": {
       "item": "celestial_core:sakura_sword"

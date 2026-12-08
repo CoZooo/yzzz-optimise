@@ -7,32 +7,29 @@
       "type": "slashblade:blade",
       "item": "slashblade:slashblade",
       "request": {
-        "kill": 800,
         "name": "slashblade:yamato",
         "sword_type": [
           "broken",
           "sealed"
         ],
-        "refine": 8
+        "proud_soul": 100000,
+        "refine": 10
       }
     },
     "C": {
-      "item": "youkaishomecoming:moon_lantern"
+      "item": "youkaishomecoming:udumbara_flower"
     },
     "M": {
       "item": "enigmaticlegacy:astral_dust"
     },
     "R": {
       "item": "yuusha:curse_astral_dust"
-    },
-    "S": {
-      "item": "locusazzurro_icaruswings:demeter_charge"
     }
   },
   "pattern": [
-    "CRS",
+    "CRC",
     "MBM",
-    "SRC"
+    "CRC"
   ],
   "result": {
     "item": "slashblade:slashblade"

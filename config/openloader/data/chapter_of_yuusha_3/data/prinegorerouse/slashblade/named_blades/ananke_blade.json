@@ -2,15 +2,11 @@
   "enchantments": [
     {
       "id": "minecraft:smite",
-      "lvl": 10
+      "lvl": 20
     },
     {
       "id": "chapter_of_yuusha_3_core:magic_energy",
       "lvl": 10
-    },
-    {
-      "id": "elementalcombat:thunder_aspect",
-      "lvl": 1
     }
   ],
   "name": "prinegorerouse:ananke_blade",

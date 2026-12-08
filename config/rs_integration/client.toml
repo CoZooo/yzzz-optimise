@@ -132,7 +132,7 @@
 [autoEat]
 	#展开自动进食菜单
 	#记住自动进食菜单是否展开。
-	menuExpanded = true
+	menuExpanded = false
 
 #JEI 标记
 [jeiOverlay]
@@ -178,7 +178,7 @@
 #计划列表、计划材料格、合成监控器和共用控件的本地配色。
 #使用引号包围的 #RRGGBB 或 #AARRGGBB；AA 为透明度，FF 不透明，00 全透明。
 #配置重新加载后生效；可在游戏内客户端配置界面修改并应用。
-#监控器 theme 为 CUSTOM 时使用以下颜色；递归树由 treeTheme 单独控制。
+#theme 为 CUSTOM 时使用以下颜色，所有合成与控制中心界面共用同一套主题。
 [craftingUi]
 	#面板背景
 	#格式：#RRGGBB 或 #AARRGGBB。默认：#D0CFD6
@@ -300,24 +300,17 @@
 	#材料状态：已完成
 	#格式：#RRGGBB 或 #AARRGGBB。默认：#A4B89A
 	materialCompleted = "#A4B89A"
-	#监控器主题
-	#只切换合成监控器和计划列表，无需重启；递归树使用独立的 treeTheme。
-	#CUSTOM：使用下方颜色和 plan_ui.toml 的自定义配色（保留已有设置）。
-	#FOREST：森林绿；OCEAN：冰川蓝；AMETHYST：丁香紫；WARM_PAPER：暖纸色。
-	#VANILLA：原版灰；BRASS：黄铜工坊；ARCANE：绯月秘法；QUARTZ：石英终端。
-	#ROSE：樱霞；EMBER：余烬；GRAPHITE：石墨。
-	#FROSTED_GLASS：高透磨砂玻璃；BLACK_GLASS：高透黑玻璃。
-	#DEEP_SPACE：宇宙深空。
+	#界面主题（默认 QUARTZ：石英终端）
+	#统一应用于合成计划、合成树、计划列表、运行监控与绑定机器界面，无需重启。
+	#明亮与经典：QUARTZ（石英终端·默认）、VANILLA（原版石板）、PARCHMENT（羊皮卷轴）、
+	#  ARCTIC_BLUEPRINT（极地蓝图）、CELADON（青瓷工坊）、SAKURA_PORCELAIN（绯樱瓷韵）、
+	#  FROSTED_GLASS（霜雾玻璃）、CUSTOM（自定义配色，使用下方颜色和 plan_ui.toml）。
+	#深色与氛围：OBSIDIAN（黑曜终端）、MIDNIGHT_CAD（深海蓝图）、EMERALD_PINE（幽林翠松）、
+	#  BRASS_WORKS（机械黄铜）、FORGE_BASALT（熔炉玄武）、ARCANE_CODEX（星月秘典）、
+	#  DEEP_COSMOS（沉星深空）、SMOKED_GLASS（熏黑玻璃）。
 	#预设模式下暂不使用自定义颜色；切回 CUSTOM 即可恢复，布局不受影响。
-	#Allowed Values: CUSTOM, FOREST, OCEAN, AMETHYST, WARM_PAPER, VANILLA, BRASS, ARCANE, QUARTZ, ROSE, EMBER, GRAPHITE, FROSTED_GLASS, BLACK_GLASS, DEEP_SPACE
-	theme = "WARM_PAPER"
-	#递归树主题
-	#只影响递归树、材料表及树内控件，不改变监控器配色。
-	#Allowed Values: CUSTOM, FOREST, OCEAN, AMETHYST, WARM_PAPER, VANILLA, BRASS, ARCANE, QUARTZ, ROSE, EMBER, GRAPHITE, FROSTED_GLASS, BLACK_GLASS, DEEP_SPACE
-	treeTheme = "WARM_PAPER"
-	#独立主题配置迁移版本；由程序维护。
-	#Range: 0 ~ 1
-	themeSchema = 1
+	#Allowed Values: QUARTZ, VANILLA, PARCHMENT, ARCTIC_BLUEPRINT, CELADON, SAKURA_PORCELAIN, FROSTED_GLASS, CUSTOM, OBSIDIAN, MIDNIGHT_CAD, EMERALD_PINE, BRASS_WORKS, FORGE_BASALT, ARCANE_CODEX, DEEP_COSMOS, SMOKED_GLASS
+	theme = "PARCHMENT"
 
 #计算任务提示；默认屏幕右侧居中，打开界面时隐藏。
 [planningHud]

@@ -13308,13 +13308,13 @@
 	#Spawning options for forbidden_arcanus:lost_soul
 	[forbidden_arcanus.lost_soul]
 		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
+		allowNormalSpawning = false
 		#Should spawners be able to spawn the entity?
-		allowSpawners = true
+		allowSpawners = false
 		#Should spawn eggs be able to spawn the entity?
-		allowSpawnEggs = true
+		allowSpawnEggs = false
 		#Should the entity spawn via mob conversion? i.e. villager -> zombie
-		allowConversions = true
+		allowConversions = false
 
 	#Spawning options for forbidden_arcanus:aureal_bottle
 	[forbidden_arcanus.aureal_bottle]
@@ -20344,6 +20344,39 @@
 		#Should the entity spawn via mob conversion? i.e. villager -> zombie
 		allowConversions = true
 
+	#Spawning options for rough_blade:sakura_attack_effect_entity
+	[rough_blade.sakura_attack_effect_entity]
+		#Should the entity be allowed to spawn normally?
+		allowNormalSpawning = true
+		#Should spawners be able to spawn the entity?
+		allowSpawners = true
+		#Should spawn eggs be able to spawn the entity?
+		allowSpawnEggs = true
+		#Should the entity spawn via mob conversion? i.e. villager -> zombie
+		allowConversions = true
+
+	#Spawning options for rough_blade:sakura_explosion_entity
+	[rough_blade.sakura_explosion_entity]
+		#Should the entity be allowed to spawn normally?
+		allowNormalSpawning = true
+		#Should spawners be able to spawn the entity?
+		allowSpawners = true
+		#Should spawn eggs be able to spawn the entity?
+		allowSpawnEggs = true
+		#Should the entity spawn via mob conversion? i.e. villager -> zombie
+		allowConversions = true
+
+	#Spawning options for rough_blade:sakura_slash_entity
+	[rough_blade.sakura_slash_entity]
+		#Should the entity be allowed to spawn normally?
+		allowNormalSpawning = true
+		#Should spawners be able to spawn the entity?
+		allowSpawners = true
+		#Should spawn eggs be able to spawn the entity?
+		allowSpawnEggs = true
+		#Should the entity spawn via mob conversion? i.e. villager -> zombie
+		allowConversions = true
+
 #Options for the prinegorerouse mod.
 [prinegorerouse]
 
@@ -21143,17 +21176,6 @@
 #Options for the legendreliclib mod.
 [legendreliclib]
 
-	#Spawning options for legendreliclib:sword_spirit
-	[legendreliclib.sword_spirit]
-		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
-		#Should spawners be able to spawn the entity?
-		allowSpawners = true
-		#Should spawn eggs be able to spawn the entity?
-		allowSpawnEggs = true
-		#Should the entity spawn via mob conversion? i.e. villager -> zombie
-		allowConversions = true
-
 	#Spawning options for legendreliclib:base_sword_rain
 	[legendreliclib.base_sword_rain]
 		#Should the entity be allowed to spawn normally?
@@ -21165,8 +21187,8 @@
 		#Should the entity spawn via mob conversion? i.e. villager -> zombie
 		allowConversions = true
 
-	#Spawning options for legendreliclib:delayed_tracking_sword_rain
-	[legendreliclib.delayed_tracking_sword_rain]
+	#Spawning options for legendreliclib:lightning_chain
+	[legendreliclib.lightning_chain]
 		#Should the entity be allowed to spawn normally?
 		allowNormalSpawning = true
 		#Should spawners be able to spawn the entity?

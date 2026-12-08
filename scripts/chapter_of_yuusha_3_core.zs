@@ -33,6 +33,7 @@ import crafttweaker.api.item.property.Rarity;
 //
 craftingTable.remove(<item:goose_hardtack:goose_hardtack>);
 craftingTable.addShapeless("goose_hardtack.goose_hardtack", <item:goose_hardtack:goose_hardtack>, [<item:farmersdelight:wheat_dough>, <item:youkaishomecoming:bowl_of_cream>, <item:crockpot:syrup>]);
+craftingTable.addShapeless("goose_hardtack.goose_hardtack.re", <item:goose_hardtack:goose_hardtack>, [<item:goose_hardtack:goose_hardtack>.anyDamage()]);
 
 //悬赏终端
 craftingTable.remove(<item:betterbounty:bounty_terminal>);
@@ -99,7 +100,7 @@ recipes.addJsonRecipe("chapter_of_yuusha_3_core.eternal_day_flat_dimension",{
 <item:endless_slash_curse:endless_slash_curse>.anyDamage().addTooltip("\u00A7c佩戴后埋伏性狩猎在非冷却期间击杀生物不会进入冷却");
 <item:endless_slash_curse:endless_slash_curse>.anyDamage().addTooltip("\u00A76只有选择玩家是刺客世界线才能获取");
 <item:better_beacon:better_beacon_sss>.anyDamage().addTooltip("\u00A7c佩戴时将自身的负面效果传递给目标生物");
-<item:better_beacon:pure_eden>.anyDamage().addTooltip("\u00A7e佩戴时任意攻击均可清除目标药水效果");
+<item:better_beacon:pure_eden>.anyDamage().addTooltip("\u00A76佩戴时任意攻击均可清除目标药水效果");
 <item:better_beacon:pure_eden>.anyDamage().addTooltip("\u00A7c佩戴后使用部分拔刀剑的SA会崩游戏");
 <item:better_beacon:better_beacon_sss>.setMaxStackSize(1);
 <item:better_beacon:pure_eden>.setMaxStackSize(1);
@@ -124,7 +125,7 @@ recipes.addJsonRecipe("chapter_of_yuusha_3_core.eternal_day_flat_dimension",{
 <tag:items:curios:god_hand>.add(<item:chapter_of_yuusha_3_core:nine_sword_books>);
 
 //
-stoneCutter.addRecipe("chapter_of_yuusha_3_core.piercing.re", <item:minecraft:enchanted_book>.withTag({StoredEnchantments: [{lvl: 3, id: "chapter_of_yuusha_3_core:piercing"}]}), <item:avaritia:diamond_lattice>);
+//stoneCutter.addRecipe("chapter_of_yuusha_3_core.piercing.re", <item:minecraft:enchanted_book>.withTag({StoredEnchantments: [{lvl: 3, id: "chapter_of_yuusha_3_core:piercing"}]}), <item:avaritia:diamond_lattice>);
 stoneCutter.addRecipe("chapter_of_yuusha_3_core.dampening_penetration.re", <item:minecraft:enchanted_book>.withTag({StoredEnchantments: [{lvl: 5, id: "chapter_of_yuusha_3_core:dampening_penetration"}]}), <item:hmag:endless_pearl>);
 stoneCutter.addRecipe("chapter_of_yuusha_3_core.dampening_penetration.re.2", <item:minecraft:enchanted_book>.withTag({StoredEnchantments: [{lvl: 10, id: "chapter_of_yuusha_3_core:dampening_penetration"}]}), <item:apotheosis:infused_breath>);
 stoneCutter.addRecipe("chapter_of_yuusha_3_core.fluid_penetration.re", <item:minecraft:enchanted_book>.withTag({StoredEnchantments: [{lvl: 1, id: "chapter_of_yuusha_3_core:fluid_penetration"}]}), <item:hmag:endless_pearl>);

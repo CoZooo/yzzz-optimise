@@ -66,8 +66,8 @@
 				{
 					"type": "gateways:mob_effect",
 					"effect": {
-						"effect": "endless_slash_curse:damage_resist",
-						"amplifier": 49
+						"effect": "enigmaticaddons:pure_resistance",
+						"amplifier": 0
 					}
 				}
             ],
@@ -112,7 +112,7 @@
 					"type": "gateways:mob_effect",
 					"effect": {
 						"effect": "endless_slash_curse:damage_resist",
-						"amplifier": 49
+						"amplifier": 24
 					}
 				}
             ],
@@ -339,7 +339,7 @@
 					"type": "gateways:mob_effect",
 					"effect": {
 						"effect": "endless_slash_curse:damage_resist",
-						"amplifier": 79
+						"amplifier": 74
 					}
 				}
             ],
@@ -401,11 +401,9 @@
 					}
 				},
 				{
-					"type": "gateways:mob_effect",
-					"effect": {
-						"effect": "endless_slash_curse:damage_resist",
-						"amplifier": 79
-					}
+					"attribute": "obscure_api:dodge",
+					"operation": "ADDITION",
+					"value": 0.75
 				}
             ],
 			"rewards": [
@@ -462,7 +460,7 @@
 					"type": "gateways:mob_effect",
 					"effect": {
 						"effect": "endless_slash_curse:damage_resist",
-						"amplifier": 79
+						"amplifier": 74
 					}
 				}
             ],
@@ -513,7 +511,7 @@
 					"type": "gateways:mob_effect",
 					"effect": {
 						"effect": "endless_slash_curse:damage_resist",
-						"amplifier": 59
+						"amplifier": 49
 					}
 				}
             ],
@@ -555,7 +553,7 @@
 					"type": "gateways:mob_effect",
 					"effect": {
 						"effect": "endless_slash_curse:damage_resist",
-						"amplifier": 49
+						"amplifier": 24
 					}
 				}
             ],
@@ -582,13 +580,6 @@
 					"attribute": "generic.armor",
 					"operation": "ADDITION",
 					"value": 100
-				},
-				{
-					"type": "gateways:mob_effect",
-					"effect": {
-						"effect": "endless_slash_curse:damage_resist",
-						"amplifier": 49
-					}
 				}
             ],
 			"rewards": [

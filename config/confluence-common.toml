@@ -266,7 +266,7 @@ rareCreatures = ["minecraft:panda", "minecraft:skeleton_horse", "minecraft:allay
 		#Range: 0.0 ~ 10.0
 		rangedDamage = 0.5
 		#Range: 0.0 ~ 10.0
-		rangedVelocity = 0.05
+		rangedVelocity = 0.1
 
 	[Attributes."Mechanical Glove"]
 		#Range: 0.0 ~ 10.0
@@ -278,9 +278,9 @@ rareCreatures = ["minecraft:panda", "minecraft:skeleton_horse", "minecraft:allay
 
 	[Attributes."Molten Quiver"]
 		#Range: 0.0 ~ 10.0
-		rangedDamage = 0.55
+		rangedDamage = 1.5
 		#Range: 0.0 ~ 10.0
-		rangedVelocity = 0.05
+		rangedVelocity = 0.5
 
 	[Attributes."Moon Stone"]
 		#Range: 0.0 ~ 10.0
@@ -370,7 +370,7 @@ rareCreatures = ["minecraft:panda", "minecraft:skeleton_horse", "minecraft:allay
 		#Range: 0.0 ~ 10.0
 		rangedDamage = 0.5
 		#Range: 0.0 ~ 10.0
-		rangedVelocity = 0.05
+		rangedVelocity = 0.1
 		#Range: -10000 ~ 10000
 		aggro = 5
 

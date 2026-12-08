@@ -1,17 +1,18 @@
 {
   "enchantments": [
     {
-      "id": "chapter_of_yuusha_3_core:magic_energy",
-      "lvl": 5
+      "id": "enigmaticlegacy:slayer",
+      "lvl": 10
     },
     {
-      "id": "elementalcombat:ice_aspect"
+      "id": "chapter_of_yuusha_3_core:magic_energy",
+      "lvl": 5
     }
   ],
   "name": "slashblade_addon:frost_wolf",
   "properties": {
-    "attack_base": 27.0,
-    "max_damage": 54,
+    "attack_base": 44.0,
+    "max_damage": 88,
     "slash_art": "slashblade:drive_vertical",
     "sword_type": [
       "bewitched"

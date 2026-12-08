@@ -21,7 +21,7 @@
 			rotation: 0.0d
 			width: 31.5d
 			x: -2.5d
-			y: -2.5d
+			y: -3.0d
 		}
 		{
 			alpha: 200
@@ -31,7 +31,7 @@
 			rotation: 0.0d
 			width: 30.0d
 			x: -2.5d
-			y: -2.5d
+			y: -3.0d
 		}
 	]
 	order_index: 3
@@ -43,11 +43,15 @@
 				"6577BA563E6EF855"
 			]
 			description: [
-				"『封弓』：必须要有“无尽箭袋”附魔才能不消耗使用各种特殊箭类。"
+				"『封弓』可用无尽附魔直接射出普通箭矢，但需要有无尽箭袋附魔才能不消耗使用各种特殊箭矢。"
 				""
 				"&6『封弓』兼容所有星月附魔，且可与力量附魔一起。"
 				""
-				"可享受&c骷髅突变体头颅&r的散射增强。"
+				"&e『封弓』可使用特殊箭矢增伤。但星月附魔（比如利箭等）不兼容特殊箭矢，只有普通箭矢适用。"
+				""
+				"&c『封弓』可享受骷髅突变体头颅的散射增强。"
+				""
+				"&3『利箭』附魔可在屠夫、制箭悬赏内几率出现。"
 			]
 			id: "2C6FBF1EF4E43EEE"
 			rewards: [{
@@ -63,11 +67,6 @@
 					id: "minecraft:bow"
 					tag: {
 						Damage: 0
-						Enchantments: [{
-							id: "minecraft:infinity"
-							lvl: 1s
-						}]
-						Unbreakable: 1
 					}
 				}
 				match_nbt: true
@@ -82,9 +81,9 @@
 			dependencies: ["7AB050273283B14D"]
 			dependency_requirement: "one_completed"
 			description: [
-				"现在无限附魔无需箭矢也能直接使用。弓比较好用的附魔还有力量、猎手等。"
+				"无限附魔无需箭矢也能直接使用。弓比较好用的附魔还有本能释放、抑制穿透、流体穿透等。"
 				""
-				"&e在前期还可制作猎手之弓等有用的弓。猎手之弓还可获得需要农夫乐事小刀击杀的产物。"
+				"&e在前期可制作以太之唤、猎手之弓等有特殊用途的弓。猎手之弓还可获得需要农夫乐事小刀击杀的产物。"
 				""
 				"&6现在射在方块上面的无法拾取的箭会直接消失。"
 				""
@@ -93,8 +92,6 @@
 				"&3现在营养值也会增加投射物伤害。详见树海化章节食物营养任务。"
 				""
 				"&5怪物会以射箭的玩家为优先攻击目标。"
-				""
-				"&2据说触发矢量突破时的箭矢伤害，吃不到「箭术伤害」属性加成。"
 				"{@pagebreak}"
 			]
 			id: "6577BA563E6EF855"
@@ -103,7 +100,7 @@
 				type: "xp"
 				xp: 100
 			}]
-			subtitle: "「矢量突破」"
+			subtitle: "「普通箭矢」"
 			tasks: [{
 				id: "63E4B400584F820D"
 				item: "minecraft:arrow"
@@ -115,11 +112,11 @@
 		{
 			dependencies: ["6577BA563E6EF855"]
 			description: [
-				"可制作多种附魔，相关内容见树海化章节。能量晶核也可制作部分弓类附魔。"
+				"可制作多种附魔，相关内容见树海化章节。无尽珍珠也可制作部分弓类附魔。"
 				""
 				"&e部分弓类附魔只能通过附魔台获得。"
 				""
-				"&c需注意，魔化箭矢会给予回响打击攻击，属于暗属性，部分Boss被暗属性攻击会回血。"
+				"&c魔化箭矢会给予回响打击攻击，属于暗属性，部分Boss被暗属性攻击会回血。"
 				""
 				"&6抑制穿透具体计算：在无抑制穿透时，抑制减伤为50%。在有抑制穿透时，设抑制穿透等级为x，精英怪等级为y，差值n=x-y，抑制减伤为z。当n=0时，z=25%。当n>0时，z=25%÷（1+0.5n）。当n=-1时，z=42%，当n<-1时，z=50%。"
 			]
@@ -142,9 +139,11 @@
 			description: [
 				"玩家每拥有 n 点破空之势，会提供（n/2）倍的箭矢加伤。该加伤不会显示在玩家的属性面板内。"
 				""
-				"&6据说破空之势属性的增伤与力量附魔相加。"
+				"&6破空之势属性的增伤与力量附魔相加。"
 				""
 				"&e弓的星级说明：大部分弓都有★级，其★级与弓的基础伤害挂钩，但是并不代表最终伤害。"
+				""
+				"&c特殊箭矢可能会导致部分弓的伤害降低，这是特性。"
 			]
 			id: "1E1FEB3B54AEE4F3"
 			rewards: [{
@@ -152,6 +151,7 @@
 				type: "xp"
 				xp: 100
 			}]
+			subtitle: "「特殊箭矢」"
 			tasks: [
 				{
 					id: "771B426214D7E37D"
@@ -179,9 +179,9 @@
 				""
 				"&6此外还有各种特殊箭类，可JEI查看铁箭的用途合成，或者搜“@xtra”可以显示。"
 				""
-				"&c大部分弓类发射的箭，其元素战斗的属性和攻击类型，会优先计算弓所显示的种类，如果弓为无属性，则再计算箭矢的属性。"
+				"&e大部分弓类发射的箭，其元素战斗的属性和攻击类型，会优先计算弓所显示的种类，如果弓为无属性，则再计算箭矢的属性。"
 				""
-				"&e要注意有部分Boss会完全免疫暗属性。"
+				"&c特殊箭矢可能会导致部分弓的伤害降低，这是特性。"
 			]
 			id: "759D07D62B8BB9A4"
 			rewards: [{
@@ -189,6 +189,7 @@
 				type: "xp"
 				xp: 100
 			}]
+			subtitle: "「特殊箭矢」"
 			tasks: [
 				{
 					id: "7667EC286E5BA7F3"
@@ -245,6 +246,11 @@
 		}
 		{
 			dependencies: ["6577BA563E6EF855"]
+			description: [
+				"潜行释放箭矢可以穿透生物的远程防御，也可以穿透该生物的效果免疫。"
+				""
+				"&c当射击部分免疫负面效果的生物（如不朽者）时，会导致游戏崩溃。"
+			]
 			id: "574D088C9AD25941"
 			rewards: [{
 				id: "0CF1C98130A00353"
@@ -334,7 +340,7 @@
 			description: [
 				"头盔：穿戴时使用封弓会额外射出两发箭矢。"
 				""
-				"胸甲：穿戴时大幅度加快拉弓速度。"
+				"胸甲：穿戴时大幅度提升所有弓的拉弓速度。"
 				""
 				"护腿：穿戴时持续给予玩家（5秒2级）迅捷。"
 				""
@@ -397,7 +403,15 @@
 		}
 		{
 			dependencies: ["6577BA563E6EF855"]
-			description: ["『妖弓』：只可用“无限”附魔，即可不消耗使用各种特殊箭类。"]
+			description: [
+				"『妖弓』可用无限附魔，即能不消耗使用各种普通箭矢和特殊箭矢。"
+				""
+				"&6『妖弓』兼容力量、魔化箭矢附魔。"
+				""
+				"&e『妖弓』可使用特殊箭矢增伤。"
+				""
+				"&c『魔化箭矢』附魔只可通过附魔台附魔获得。"
+			]
 			id: "2B570D069D5D2533"
 			rewards: [{
 				id: "70611FD8CCFFE28F"
@@ -465,7 +479,7 @@
 				type: "item"
 			}]
 			x: -0.5d
-			y: -0.5d
+			y: -6.5d
 		}
 		{
 			dependencies: ["59A055C61E1C9B66"]
@@ -493,7 +507,7 @@
 				type: "item"
 			}]
 			x: -8.0d
-			y: -0.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["6577BA563E6EF855"]
@@ -703,14 +717,14 @@
 				type: "item"
 			}]
 			x: -6.5d
-			y: -0.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["31C5DD8084995479"]
 			description: [
-				"可通过合成获取。"
+				"各种印弓可通过合成获取。"
 				""
-				"&e可给予目标化魂状态，以收割精魂，及获得等同于粗制镰刀击杀的特殊掉落物。"
+				"&e以太之唤可给予目标化魂状态，以收割精魂，及获得等同于粗制镰刀击杀的特殊掉落物。"
 			]
 			id: "55937D7C18DE9662"
 			rewards: [{
@@ -718,23 +732,389 @@
 				type: "xp"
 				xp: 100
 			}]
-			tasks: [{
-				consume_items: false
-				id: "3D4D9A7FE0FDD45E"
-				item: {
-					Count: 1
-					id: "too_many_bows:aethers_call"
-					tag: {
-						Damage: 0
+			tasks: [
+				{
+					consume_items: false
+					id: "3D4D9A7FE0FDD45E"
+					item: {
+						Count: 1
+						id: "too_many_bows:aethers_call"
+						tag: {
+							Damage: 0
+						}
 					}
+					match_nbt: false
+					only_from_crafting: false
+					type: "item"
+					weak_nbt_match: true
 				}
-				match_nbt: false
-				only_from_crafting: false
-				type: "item"
-				weak_nbt_match: true
-			}]
+				{
+					id: "0397F78782F43E67"
+					item: {
+						Count: 1
+						id: "too_many_bows:hunter_bow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "64A55C26983C4C60"
+					item: {
+						Count: 1
+						id: "too_many_bows:emerald_sage_bow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "36A5606978C0EC84"
+					item: {
+						Count: 1
+						id: "too_many_bows:frostbite"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "58DED4B653C53441"
+					item: {
+						Count: 1
+						id: "too_many_bows:ironclad_bow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "40F02373043B81E3"
+					item: {
+						Count: 1
+						id: "too_many_bows:spectral_whisper"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "40C071B7F9222BE2"
+					item: {
+						Count: 1
+						id: "too_many_bows:flame_bow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6E36E38C46E39C88"
+					item: {
+						Count: 1
+						id: "too_many_bows:verdant_viper"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6F1B5FB8CB7BDA1F"
+					item: {
+						Count: 1
+						id: "too_many_bows:sentinels_wrath"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3C3299C03A6D107B"
+					item: {
+						Count: 1
+						id: "too_many_bows:demons_grasp"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "65BC82864407847B"
+					item: {
+						Count: 1
+						id: "too_many_bows:astral_bound"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "60E20EA562170181"
+					item: {
+						Count: 1
+						id: "too_many_bows:tidal_bow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0254D5DA0A11B6E2"
+					item: {
+						Count: 1
+						id: "too_many_bows:wind_bow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "724865A973F5CA09"
+					item: {
+						Count: 1
+						id: "too_many_bows:arc_heavens"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "66EF4C5709602093"
+					item: {
+						Count: 1
+						id: "too_many_bows:burnt_relic"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "28EE82EAD9404DEC"
+					item: {
+						Count: 1
+						id: "too_many_bows:vitality_weaver"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "26C38472DA4641B9"
+					item: {
+						Count: 1
+						id: "too_many_bows:radiance"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "24CB9C361CD4BD6B"
+					item: {
+						Count: 1
+						id: "too_many_bows:ancient_sage_bow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "59E5909FEA8383E8"
+					item: {
+						Count: 1
+						id: "too_many_bows:cyroheart_bow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0D53541E66CFDFA9"
+					item: {
+						Count: 1
+						id: "too_many_bows:twin_shadows"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "48C43D9CDA413B34"
+					item: {
+						Count: 1
+						id: "too_many_bows:crimson_nexus"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0228DEB9396AFC9B"
+					item: {
+						Count: 1
+						id: "too_many_bows:scatter_bow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "01B2AA88B363F078"
+					item: {
+						Count: 1
+						id: "too_many_bows:arcane_bow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "611519AC39F979A4"
+					item: {
+						Count: 1
+						id: "too_many_bows:verdant_vigor"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "61EF1F48FA24F6C0"
+					item: {
+						Count: 1
+						id: "too_many_bows:dark_bow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3A971F3D00DB5402"
+					item: {
+						Count: 1
+						id: "too_many_bows:dragons_breath"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "359800A9ED0441C7"
+					item: {
+						Count: 1
+						id: "too_many_bows:shulker_blast"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "69ABCC199E77000A"
+					item: {
+						Count: 1
+						id: "too_many_bows:ethereal_hunter"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "704D5F22387781D6"
+					item: {
+						Count: 1
+						id: "too_many_bows:torchbearer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4756C92C3D781BEE"
+					item: {
+						Count: 1
+						id: "too_many_bows:dusk_reaper"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5C67178140351D91"
+					item: {
+						Count: 1
+						id: "too_many_bows:webstring"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1DCE53ACA90F9334"
+					item: {
+						Count: 1
+						id: "too_many_bows:solar_bow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "717DBF0A2CD9FCA1"
+					item: {
+						Count: 1
+						id: "too_many_bows:necro_flame_bow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1EC6297129442CCB"
+					item: {
+						Count: 1
+						id: "too_many_bows:auroras_grace"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "印弓"
 			x: -0.5d
-			y: 1.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["6577BA563E6EF855"]
@@ -790,11 +1170,9 @@
 			description: [
 				"开局树海化章节有任务奖励特殊武器，可以开局用用。"
 				""
-				"&6该武器享受箭术技能等级加成。"
+				"&e该武器有较高基础，但只享受箭术PMMO等级加成。"
 				""
-				"&e树海化任务里会奖励一把无限附魔的不可破坏的弓。"
-				""
-				"&2大部分箭矢现在可以无视生物的弹射物免疫和限伤，比如霜冻巨兽、钢铁守护者、滑行魔石、武神女王、帝王云鲸、使徒、亚波伦等。"
+				"&6大部分箭矢现在可以无视生物的弹射物免疫和限伤，比如霜冻巨兽、钢铁守护者、滑行魔石、武神女王、帝王云鲸、使徒、亚波伦等。"
 				""
 				"&3元素战斗：1.大部分弓类发射的箭，其元素战斗的属性和攻击类型，会优先计算弓类所显示的种类，如果弓类为无属性，则再计算箭矢的属性。2.印弓的元素属性为直接继承弓的，无属性的印弓不会继承箭矢的属性。"
 			]
@@ -828,7 +1206,13 @@
 		}
 		{
 			dependencies: ["6577BA563E6EF855"]
-			description: ["『印弓』：射出的箭为固定种类的箭，无法享受特殊箭类的加成，只可使用“无限”附魔无限射箭。"]
+			description: [
+				"『印弓』射出的箭为固定种类的箭，无法享受特殊箭类的加成，只可使用无限附魔无限射箭。"
+				""
+				"&6『印弓』不兼容力量、魔化箭矢等附魔。"
+				""
+				"&e『印弓』不可使用特殊箭矢增伤。但部分印弓可享受吸血箭的附加伤害效果用以破适应。"
+			]
 			id: "31C5DD8084995479"
 			rewards: [{
 				id: "42DA3C370F3FFD0C"
@@ -846,6 +1230,13 @@
 		}
 		{
 			dependencies: ["31C5DD8084995479"]
+			description: [
+				"『吹筒』可用无尽附魔直接射出普通箭矢但伤害会降低，在有无尽箭袋附魔后才能不消耗使用吹镖。"
+				""
+				"&c请勿上穿透引弓附魔！否则会导致游戏崩溃。"
+				""
+				"&6可搭配骷髅突变体头颅。"
+			]
 			id: "68A41FC1455F2AA0"
 			rewards: [{
 				id: "1F39F1C540034E7A"
@@ -864,7 +1255,7 @@
 				type: "item"
 			}]
 			x: -0.5d
-			y: -2.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["41B2AA1772B5055B"]
@@ -1002,7 +1393,7 @@
 				""
 				"&6海王弓&r：用冻结的钥匙开始冻结的箱子（可用滴水石锥制作）几率获得。"
 				""
-				"&6凤舞长弓&r：可开启滑行魔石的宝箱（用青铜钥匙在切石机中可制作对应宝箱）几率获得。"
+				"&6凤舞长弓&r：可开启下界铁掌的宝箱几率获得。"
 			]
 			id: "4A6C6CB2951B47B8"
 			rewards: [{
@@ -1057,8 +1448,48 @@
 					type: "item"
 				}
 			]
+			title: "封弓"
 			x: -3.5d
 			y: -2.0d
+		}
+		{
+			dependencies: ["31C5DD8084995479"]
+			description: ["仅对印弓生效。"]
+			id: "6F3B5B8CFCC8874A"
+			rewards: [{
+				id: "217771C2A67364EA"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "1D67BC7BBD4358C9"
+					item: "too_many_bows:wind_glove"
+					type: "item"
+				}
+				{
+					id: "13509353BA47D5CD"
+					item: "too_many_bows:sharpshot_ring"
+					type: "item"
+				}
+				{
+					id: "49931A7920C5E9CA"
+					item: "too_many_bows:stormbound_signet"
+					type: "item"
+				}
+				{
+					id: "7BC1DE69EABC0942"
+					item: "too_many_bows:fletchers_talisman"
+					type: "item"
+				}
+				{
+					id: "7A3373665F4DE733"
+					item: "too_many_bows:dead_eyes_pendant"
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: -0.5d
 		}
 	]
 	subtitle: [

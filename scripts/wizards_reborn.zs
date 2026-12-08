@@ -207,7 +207,7 @@ craftingTable.addShaped("wizards_reborn.orbital_fluid_retainer", <item:wizards_r
 craftingTable.addShaped("wizards_reborn.wisestone_pedestal", <item:wizards_reborn:wisestone_pedestal>, [[<item:wizards_reborn:polished_wisestone_slab>, <item:wizards_reborn:polished_wisestone>, <item:wizards_reborn:polished_wisestone_slab>], [<item:wizards_reborn:arcane_gold_ingot>, <item:wizards_reborn:polished_wisestone>, <item:wizards_reborn:arcane_gold_ingot>], [<item:wizards_reborn:polished_wisestone_slab>, <item:wizards_reborn:polished_wisestone>, <item:wizards_reborn:polished_wisestone_slab>]]);
 
 //小瓶
-stoneCutter.addRecipe("wizards_reborn.gluttony", <item:wizards_reborn:alchemy_vial_potion>.withTag({alchemyPotion: "wizards_reborn:gluttony", uses: 0}) * 4, <item:avaritia:diamond_lattice>);
+stoneCutter.addRecipe("wizards_reborn.gluttony", <item:wizards_reborn:alchemy_vial_potion>.withTag({alchemyPotion: "wizards_reborn:gluttony", uses: 0}) * 16, <item:avaritia:diamond_lattice>);
 
 
 

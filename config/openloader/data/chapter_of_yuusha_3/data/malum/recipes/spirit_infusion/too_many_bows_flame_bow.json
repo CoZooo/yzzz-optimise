@@ -2,12 +2,12 @@
   "type": "malum:spirit_infusion",
   "extra_items": [
     {
-      "count": 8,
-      "item": "minecraft:charcoal"
-    },
-    {
       "count": 4,
       "item": "celestial_core:fire_essence"
+    },
+    {
+      "count": 2,
+      "item": "yuusha:mutant_cube"
     }
   ],
   "input": {

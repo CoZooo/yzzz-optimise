@@ -1,8 +1,8 @@
 {
-  "direct_hit_damage": 45.0,
+  "direct_hit_damage": 50.0,
   "apply_direct_arrow_damage": true,
   "bonus_magic_damage_enabled": true,
-  "bonus_magic_damage_base": 10000.0,
+  "bonus_magic_damage_base": 7500000.0,
   "use_ranged_damage_attribute_for_bonus_magic_damage": true,
   "ranged_damage_attribute_namespace": "ranged_weapon",
   "ranged_damage_attribute_path": "damage",

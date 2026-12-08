@@ -48,7 +48,7 @@
 	flameArrowBagBowStrength = 1.5
 	#Flame Arrow Bag: arrow knock
 	#Range: 0 ~ 100
-	flameArrowBagArrowKnock = 1
+	flameArrowBagArrowKnock = 0
 	#Flame Arrow Bag: flame
 	#Range: 1 ~ 36000
 	flameArrowBagTime = 60
@@ -60,7 +60,7 @@
 	spiritArrowBagArrowSpeed = 0.5
 	#Spirit Arrow Bag: arrow knock
 	#Range: 0 ~ 100
-	spiritArrowBagArrowKnock = 2
+	spiritArrowBagArrowKnock = 0
 	#Iron Scabbard: interval in seconds for blade modifier effect
 	#Range: 0 ~ 100
 	ironScabbardBladeInterval = 5
@@ -99,7 +99,7 @@
 	twistedScabbardHealRate = 1.0
 	#Magic Arrow Bag: arrow knock
 	#Range: 0 ~ 100
-	magicArrowBagArrowKnock = 1
+	magicArrowBagArrowKnock = 0
 
 [bracelet]
 	#Hidden Bracelet: Hidden effect interval

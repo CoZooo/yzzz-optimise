@@ -8,8 +8,7 @@
       "item": "slashblade:slashblade",
       "request": {
         "name": "slashblade_addon:nihil",
-        "proud_soul": 20000,
-        "refine": 2
+        "proud_soul": 6000
       }
     },
     "D": {
@@ -18,15 +17,12 @@
     "I": {
       "item": "irons_spellbooks:blood_vial"
     },
-    "N": {
-      "item": "aquamirae:ship_graveyard_echo"
-    },
     "S": {
-      "item": "slashblade:proudsoul_crystal"
+      "item": "slashblade:proudsoul_sphere"
     }
   },
   "pattern": [
-    "SNS",
+    "SDS",
     "IBI",
     "SDS"
   ],

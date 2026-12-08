@@ -1,27 +1,26 @@
 {
   "enchantments": [
     {
+      "id": "minecraft:smite",
+      "lvl": 10
+    },
+    {
       "id": "chapter_of_yuusha_3_core:magic_energy",
       "lvl": 5
     },
     {
-      "id": "minecraft:smite",
-      "lvl": 5
-    },
-    {
       "id": "minecraft:fortune",
-      "lvl": 3
-    },
-    {
-      "id": "minecraft:fire_aspect",
-      "lvl": 2
+      "lvl": 5
     }
   ],
   "name": "slashblade_addon:moonlight_cherry",
   "properties": {
-    "attack_base": 18.0,
-    "max_damage": 36,
-    "slash_art": "slashblade_addon:gale_swords",
+    "attack_base": 23.0,
+    "max_damage": 46,
+    "slash_art": "shizuku:yingsa",
+    "special_effects": [
+      "slashblade_addon:burst_drive"
+    ],
     "sword_type": [
       "bewitched"
     ]

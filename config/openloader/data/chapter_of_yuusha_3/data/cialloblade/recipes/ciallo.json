@@ -7,31 +7,22 @@
       "type": "slashblade:blade",
       "item": "slashblade:slashblade",
       "request": {
-        "proud_soul": 80000,
+        "proud_soul": 60000,
         "name": "slashblade_addon:kirisaya",
-        "refine": 8
+        "refine": 6
       }
     },
     "C": {
-      "item": "celestial_core:midnight_fragment"
-    },
-    "D": {
-      "item": "celestial_core:light_fragment"
+      "item": "avaritia:crystal_matrix_ingot"
     },
     "H": {
-      "item": "goety_revelation:quietus_star"
-    },
-    "K": {
-      "item": "eidolon:merammer_root"
-    },
-    "L": {
-      "item": "celestial_core:heart_fragment"
+      "item": "youkaishomecoming:udumbara_flower"
     }
   },
   "pattern": [
-    "CHD",
-    "LEL",
-    "DKC"
+    "CHC",
+    "HEH",
+    "CHC"
   ],
   "result": {
     "item": "slashblade:slashblade"

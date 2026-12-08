@@ -8,15 +8,15 @@
       "item": "slashblade:slashblade",
       "request": {
         "name": "slashblade_addon:nihilex",
-        "proud_soul": 40000,
-        "refine": 4
+        "proud_soul": 10000,
+        "refine": 1
       }
     },
     "P": {
       "item": "malum:auric_embers"
     },
     "S": {
-      "item": "goety_cataclysm:abyss_essence"
+      "item": "cataclysm:lacrima"
     }
   },
   "pattern": [

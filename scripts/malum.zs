@@ -20,7 +20,8 @@
 <item:malum:spirit_catalyzer>.addTooltip("\u00A76有几率出现在秘法悬赏内");
 
 <item:malum:spirit_crucible>.addTooltip("\u00A7e进行精魂聚焦时处于合成表中心的物品不消耗");
-<item:malum:spirit_crucible>.addTooltip("\u00A76只会消耗各种精魂");
+<item:malum:spirit_crucible>.addTooltip("\u00A7c精魂聚焦时只会消耗各种精魂");
+<item:malum:spirit_crucible>.addTooltip("\u00A76新增秘法悬赏内有几率出现");
 <item:malum:hallowed_gold_ingot>.addTooltip("\u00A7e可通过制作获得");
 <item:malum:hallowed_gold_ingot>.addTooltip("\u00A7c新增击杀各种史维特、妖精女仆有几率获得神圣金粒");
 <item:malum:hallowed_gold_nugget>.addTooltip("\u00A7c新增击杀各种史维特、妖精女仆有几率获得神圣金粒");

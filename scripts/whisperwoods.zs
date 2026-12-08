@@ -44,8 +44,9 @@ recipes.addJsonRecipe("hand_of_fate.summon.wisp",{
 <item:whisperwoods:hirschgeist_skull>.anyDamage().addTooltip("\u00A7e释缚的鹿之精魂颅骨可对着炼狱锻炉中心Shift右击几率回收为鬼火刷怪蛋");
 <item:whisperwoods:wisp_spawn_egg>.addTooltip("\u00A7e释缚的鹿之精魂颅骨可对着炼狱锻炉中心Shift右击几率回收为鬼火刷怪蛋");
 <item:whisperwoods:wisp_spawn_egg>.addTooltip("\u00A7c属于友好生物，需在草地刷新");
-<item:whisperwoods:hand_of_fate>.anyDamage().addTooltip("\u00A76可制作，详见遥远世界章节");
-<item:whisperwoods:hand_of_fate>.anyDamage().addTooltip("\u00A7c物品所描述的仪式配方存在特性，无法使用");
+<item:whisperwoods:hand_of_fate>.addTooltip("\u00A76可制作，详见遥远世界章节");
+<item:whisperwoods:hand_of_fate>.addTooltip("\u00A7e可用狱火精魂右击命运之手召唤鬼火");
+<item:whisperwoods:hand_of_fate>.addTooltip("\u00A7c物品所描述的仪式配方存在特性无法使用");
 
 //堆叠
 <item:whisperwoods:hirschgeist_skull>.setMaxStackSize(64);

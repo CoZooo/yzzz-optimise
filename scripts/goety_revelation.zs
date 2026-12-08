@@ -9,7 +9,6 @@ import mods.jeitweaker.Jei;
 <item:goety_revelation:halo_of_the_end>.addTooltip("\u00A72需同时有放置好的灵魂方舟，不然会一直卡灵魂饥饿状态");
 <item:goety_revelation:the_needle>.addTooltip("\u00A7c新增击杀片翼天使复制体有几率获得");
 <item:goety_revelation:the_needle>.addTooltip("\u00A7e此外击杀下界亚波伦也能获得，只有此时的才可右击释放蜇针");
-//<item:goety_revelation:the_needle>.addTooltip("\u00A7e手持堕天末影珍珠右击女神雕像，可清空附近玩家的恶蝗蛰针效果");
 <item:goety_revelation:broken_halo>.addTooltip("\u00A7c新增击杀使徒会有较高几率获得");
 <item:goety_revelation:broken_halo>.addTooltip("\u00A7e佩戴后获得15%的伤害减免，若玩家处于下界，则获得30%的伤害减免");
 <item:goety_revelation:ascension_halo>.addTooltip("\u00A7c在主世界或者下界击杀亚波伦都可获得");
@@ -27,7 +26,6 @@ import mods.jeitweaker.Jei;
 <item:goety_revelation:revelation>.addTooltip("\u00A76需解锁邪术学研究才能看到其复制合成表");
 <item:goety_revelation:ascension_hard_candy>.addTooltip("\u00A7c食用后可且只可增加一个通用饰品栏位");
 <item:goety_revelation:blessing_scroll>.anyDamage().addTooltip("\u00A7e为全伤害加成，并非只增加近战伤害，且为独立乘区加成");
-//<item:goety_revelation:blessing_scroll>.anyDamage().addTooltip("\u00A76数值显示有误，实际为每点幸运分别增加0.25%、0.15%、0.05%");
 <item:goety_revelation:blessing_scroll>.anyDamage().addTooltip("\u00A7c与千咒卷轴属于互斥饰品，不能同时佩戴");
 <item:goety_revelation:dimensional_will>.addTooltip("\u00A7c维度意志可用「+100%效果加成的世界之魂」合成获得");
 <item:goety_revelation:dimensional_will>.addTooltip("\u00A7e此外完成探索的时光成就后可在上层世界章节任务获得");
@@ -47,9 +45,10 @@ import mods.jeitweaker.Jei;
 <item:goety_revelation:spider_fang>.addTooltip("\u00A76击杀育母蜘蛛可获得");
 <item:goety_revelation:spider_fang>.addTooltip("\u00A7c在下界、阿比斯之渊、死寂之海放置蜘蛛网可转化为蜘蛛之母巢穴");
 <item:goety_revelation:spider_fang>.addTooltip("\u00A7e破坏蜘蛛之母巢穴会召唤出育母蜘蛛");
-<item:goety_revelation:bow_of_revelation>.addTooltip("\u00A7e· 该武器享受“弹射物伤害”及全伤害等加成");
-<item:goety_revelation:bow_of_revelation>.addTooltip("\u00A76· 该武器仅不享受破空之势加成");
+<item:goety_revelation:bow_of_revelation>.addTooltip("\u00A7e· 该武器享受力量附魔、投射物伤害及全伤害等加成");
+<item:goety_revelation:bow_of_revelation>.addTooltip("\u00A76· 该武器不享受破空之势加成");
 <item:goety_revelation:bow_of_revelation>.addTooltip("\u00A7c· 射击不朽者等生物会导致游戏崩溃");
+<item:goety_revelation:bow_of_revelation>.addTooltip("\u00A73· 新增击杀使徒有几率获得");
 
 //破妄附魔
 stoneCutter.addRecipe("goety_revelation.enchanted_book.reality_piercer.5", <item:minecraft:enchanted_book>.withTag({StoredEnchantments: [{lvl: 1, id: "goety_revelation:reality_piercer"}]}), <item:goety_revelation:apocalyptium_ingot>);

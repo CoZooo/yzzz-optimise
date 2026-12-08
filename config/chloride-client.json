@@ -49,7 +49,7 @@
   "tileEntityDistanceCulling": false,
   "tileEntityCullingDistanceX": 4096,
   "tileEntityCullingDistanceY": 32,
-  "entityDistanceCulling": true,
+  "entityDistanceCulling": false,
   "entityCullingDistanceX": 256,
   "entityCullingDistanceY": 16,
   "monsterDistanceCulling": false,

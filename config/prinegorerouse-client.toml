@@ -1,0 +1,41 @@
+
+#AquaTime HUD Settings
+[aquatime_hud]
+	#HUD slot: distance from the RIGHT screen edge in scaled pixels; -1 = auto margin.
+	#Range: -1 ~ 100000
+	hud_edge_x = -1
+	#HUD slot: distance from the BOTTOM screen edge in scaled pixels; -1 = auto margin.
+	#Range: -1 ~ 100000
+	hud_edge_y = -1
+	#[legacy] Old absolute HUD X; kept only for one-time migration to hud_edge_x, safe to ignore.
+	#Range: -1 ~ 1000000
+	hud_x = -1
+	#[legacy] Old absolute HUD Y; kept only for one-time migration to hud_edge_y, safe to ignore.
+	#Range: -1 ~ 1000000
+	hud_y = -1
+	#Set to true once the legacy hud_x/hud_y have been converted into hud_edge_x/hud_edge_y.
+	hud_migrated = true
+	#Inventory virtual slot: true = use the built-in default offset; false = use inv_x/inv_y below.
+	inv_auto = true
+	#Inventory virtual slot X offset from the GUI left edge; may be negative to park it outside the panel.
+	#Range: -64 ~ 256
+	inv_x = 134
+	#Inventory virtual slot Y offset from the GUI top edge; may be negative to park it outside the panel.
+	#Range: -64 ~ 256
+	inv_y = 62
+
+#Back-star anchor mapping (model-space guard point -> view-space offset)
+[back_star]
+	#Master switch; off = every blade uses the fixed fallback offset.
+	anchor_enable = true
+	#Reference blade guard point in model space {x,y,z}; default = chaos_blade.
+	guard_ref = [80.6, 3.05, 0.0]
+	#Calibrated view offset {forward, side, up} of the reference blade; negative side = left (main hand).
+	base = [0.55, -0.3, 0.12]
+	#Per-axis gain (view units per model unit) {forward, side, up}. Default only nudges side by guard X.
+	unit_scale = [0.0, 0.002, 0.0]
+	#Which model axis (0=x,1=y,2=z) feeds each view offset component {forward, side, up}.
+	axis_src = [0, 0, 0]
+	#Sign (+1/-1) applied to each view offset component {forward, side, up}.
+	axis_sign = [1, 1, 1]
+

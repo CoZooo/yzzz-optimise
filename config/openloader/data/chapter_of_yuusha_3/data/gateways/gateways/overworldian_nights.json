@@ -13,11 +13,7 @@
                 },
                 {
                     "entity": "minecraft:spider",
-                    "count": 1
-                },
-                {
-                    "entity": "minecraft:creeper",
-                    "count": 1
+                    "count": 2
                 }
             ],
 			"modifiers": [
@@ -36,11 +32,6 @@
                 {
                     "type": "gateways:entity_loot",
                     "entity": "minecraft:spider",
-                    "rolls": 1
-                },
-                {
-                    "type": "gateways:entity_loot",
-                    "entity": "minecraft:creeper",
                     "rolls": 1
                 }
             ],
@@ -62,12 +53,8 @@
                     "count": 3
                 },
                 {
-                    "entity": "minecraft:creeper",
-                    "count": 2
-                },
-                {
                     "entity": "minecraft:witch",
-                    "count": 1
+                    "count": 3
                 }
             ],
 			"modifiers": [
@@ -100,11 +87,6 @@
                 },
                 {
                     "type": "gateways:entity_loot",
-                    "entity": "minecraft:creeper",
-                    "rolls": 1
-                },
-                {
-                    "type": "gateways:entity_loot",
                     "entity": "minecraft:witch",
                     "rolls": 1
                 }
@@ -127,12 +109,8 @@
                     "count": 3
                 },
                 {
-                    "entity": "minecraft:creeper",
-                    "count": 2
-                },
-                {
                     "entity": "minecraft:witch",
-                    "count": 1
+                    "count": 3
                 }
             ],
 			"modifiers": [
@@ -180,11 +158,6 @@
                 },
                 {
                     "type": "gateways:entity_loot",
-                    "entity": "minecraft:creeper",
-                    "rolls": 1
-                },
-                {
-                    "type": "gateways:entity_loot",
                     "entity": "minecraft:witch",
                     "rolls": 1
                 }
@@ -215,12 +188,8 @@
                     "count": 3
                 },
                 {
-                    "entity": "minecraft:creeper",
-                    "count": 2
-                },
-                {
                     "entity": "minecraft:witch",
-                    "count": 1
+                    "count": 3
                 }
             ],
 			"modifiers": [
@@ -269,11 +238,6 @@
                 {
                     "type": "gateways:entity_loot",
                     "entity": "minecraft:spider",
-                    "rolls": 1
-                },
-                {
-                    "type": "gateways:entity_loot",
-                    "entity": "minecraft:creeper",
                     "rolls": 1
                 },
                 {

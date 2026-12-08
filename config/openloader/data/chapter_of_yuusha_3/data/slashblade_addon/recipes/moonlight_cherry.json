@@ -5,7 +5,10 @@
   "key": {
     "B": {
       "type": "slashblade:blade",
-      "item": "slashblade:slashblade_silverbamboo"
+      "item": "slashblade:slashblade_silverbamboo",
+      "request": {
+        "proud_soul": 2000
+      }
     },
     "C": {
       "item": "minecraft:cherry_leaves"

@@ -1,18 +1,25 @@
 {
   "enchantments": [
     {
+      "id": "minecraft:sharpness",
+      "lvl": 20
+    },
+    {
       "id": "chapter_of_yuusha_3_core:magic_energy",
       "lvl": 5
     },
     {
       "id": "minecraft:looting",
-      "lvl": 3
+      "lvl": 5
     }
   ],
   "name": "ak:spider",
   "properties": {
     "attack_base": 38.0,
     "max_damage": 76,
+    "special_effects": [
+      "slashblade_addon:burst_drive"
+    ],
     "slash_art": "slashblade:judgement_cut",
     "sword_type": [
       "bewitched"

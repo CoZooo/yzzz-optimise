@@ -2,25 +2,26 @@
   "enchantments": [
     {
       "id": "minecraft:sharpness",
-      "lvl": 20
-    },
-    {
-      "id": "minecraft:looting",
-      "lvl": 5
+      "lvl": 10
     },
     {
       "id": "chapter_of_yuusha_3_core:magic_energy",
+      "lvl": 5
+    },
+    {
+      "id": "minecraft:looting",
       "lvl": 5
     }
   ],
   "item": "slashblade:slashblade",
   "name": "shizuku:yeying",
   "properties": {
-    "attack_base": 60,
-    "max_damage": 600,
+    "attack_base": 42,
+    "max_damage": 84,
     "slash_art": "shizuku:yingsa",
     "special_effects": [
-      "shizuku:jingxin"
+      "shizuku:jingxin",
+	  "slashblade_addon:burst_drive"
     ],
     "sword_type": [
       "bewitched"

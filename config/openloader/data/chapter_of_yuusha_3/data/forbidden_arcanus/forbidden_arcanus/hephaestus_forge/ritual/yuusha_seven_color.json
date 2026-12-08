@@ -16,7 +16,7 @@
     {
       "amount": 1,
       "ingredient": {
-        "item": "yuusha:chaos_stone"
+        "item": "yuusha:chaos_ingot"
       }
     },
     {
@@ -34,7 +34,13 @@
     {
       "amount": 1,
       "ingredient": {
-        "item": "yuusha:tomb_stone"
+        "item": "moonstone:rage_crystal"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "yuusha:chaos_ingot"
       }
     },
     {
@@ -46,7 +52,13 @@
     {
       "amount": 1,
       "ingredient": {
-        "item": "yuusha:ice_blood"
+        "item": "yuusha:chaos_ingot"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "meetyourfight:fortunes_favor"
       }
     }
   ],

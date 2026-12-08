@@ -6,6 +6,7 @@ import mods.jeitweaker.Jei;
 <item:goety:border_wraith_spawn_egg>.addTooltip("\u00A76玩家击杀流髑死灵法师有几率生成");
 <item:goety:necromancer_spawn_egg>.addTooltip("\u00A76在要塞内会较高几率自然生成");
 <item:goety:philosophers_stone>.anyDamage().addTooltip("\u00A76只有特定空岛任务线才能获得");
+<item:goety:philosophers_stone>.anyDamage().addTooltip("\u00A7c放在物品栏内可解锁无尘章节");
 <item:goety:end_soil>.addTooltip("\u00A76可通过秘术粉转化获得");
 <item:goety:chorus_sapling>.addTooltip("\u00A7c在2×2格末地壤上种植紫颂树苗会长成巨大的紫颂树");
 <item:goety:chorus_sapling>.addTooltip("\u00A76需周围有大量的空间，据说需要在末地维度");
@@ -292,42 +293,42 @@ import mods.jeitweaker.Jei;
 //击杀永恒苦痛之灵获得
 <item:goety:poison_dart_focus>.addTooltip("\u00A72· 2525 基础伤害");
 <item:goety:poison_dart_focus>.addTooltip("\u00A76伤害已大幅提升，右击立刻施法，冷却时间6秒，需放入魔杖施法");
-<item:goety:poison_dart_focus>.addTooltip("\u00A7c该聚晶为毒类型伤害，额外可享受箭术和箭矢伤害加成");
+<item:goety:poison_dart_focus>.addTooltip("\u00A7c该聚晶为毒类型伤害，额外可享受投射物等伤害加成");
 <item:goety:poison_dart_focus>.addTooltip("\u00A7e部分生物会免疫毒类型伤害");
 <item:goety:poison_dart_focus>.addTooltip("\u00A73击杀永恒苦痛之灵有几率获得");
 <item:goety:poison_dart_focus>.addTooltip("\u00A75该聚晶可享受“击中目标造成星裂效果”神化词条");
 <item:goety:ice_spike_focus>.addTooltip("\u00A72· 525 基础伤害");
 <item:goety:ice_spike_focus>.addTooltip("\u00A76伤害已大幅提升，右击立刻施法，冷却时间6秒，需放入魔杖施法");
-<item:goety:ice_spike_focus>.addTooltip("\u00A7c该聚晶为冰属性魔法类型伤害，额外可享受箭术和箭矢伤害加成");
+<item:goety:ice_spike_focus>.addTooltip("\u00A7c该聚晶为冰属性魔法类型伤害，额外可享受投射物等伤害加成");
 <item:goety:ice_spike_focus>.addTooltip("\u00A7e同时穿戴熔火箭袋会导致该聚晶无法造成伤害");
 <item:goety:ice_spike_focus>.addTooltip("\u00A73击杀永恒苦痛之灵有几率获得");
 <item:goety:ice_spike_focus>.addTooltip("\u00A75该聚晶可享受“击中目标造成星裂效果”神化词条");
 <item:goety:fireball_focus>.addTooltip("\u00A72· 225 基础伤害");
 <item:goety:fireball_focus>.addTooltip("\u00A76伤害已大幅提升，右击立刻施法，冷却时间6秒，需放入魔杖施法");
-<item:goety:fireball_focus>.addTooltip("\u00A7c该聚晶为火属性伤害，额外可享受箭术和箭矢伤害加成");
+<item:goety:fireball_focus>.addTooltip("\u00A7c该聚晶为火属性伤害，额外可享受投射物等伤害加成");
 <item:goety:fireball_focus>.addTooltip("\u00A73击杀永恒苦痛之灵有几率获得");
 <item:goety:fireball_focus>.addTooltip("\u00A75该聚晶可享受“击中目标造成星裂效果”神化词条");
 <item:goety:wither_skull_focus>.addTooltip("\u00A72· 2525 基础伤害");
 <item:goety:wither_skull_focus>.addTooltip("\u00A76伤害已大幅提升，右击立刻施法，冷却时间6秒，需放入魔杖施法");
-<item:goety:wither_skull_focus>.addTooltip("\u00A7c该聚晶为凋零类型伤害，额外可享受箭术和箭矢伤害加成");
+<item:goety:wither_skull_focus>.addTooltip("\u00A7c该聚晶为凋零类型伤害，额外可享受投射物等伤害加成");
 <item:goety:wither_skull_focus>.addTooltip("\u00A73击杀永恒苦痛之灵有几率获得");
 <item:goety:wither_skull_focus>.addTooltip("\u00A75该聚晶可享受“击中目标造成星裂效果”神化词条");
 <item:goety:wither_skull_focus>.addTooltip("\u00A7e女仆使用会破坏方块");
 
 <item:goety:blizzard_focus>.addTooltip("\u00A72· 655 基础伤害/发");
 <item:goety:blizzard_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导4秒后持续施法释放，冷却时间4秒，需放入魔杖施法");
-<item:goety:blizzard_focus>.addTooltip("\u00A7c该聚晶伤害额外可享受箭术和箭矢伤害加成，不能无视弹射物免疫");
+<item:goety:blizzard_focus>.addTooltip("\u00A7c该聚晶伤害额外可享受投射物等伤害加成，不能无视弹射物免疫");
 <item:goety:blizzard_focus>.addTooltip("\u00A7e同时穿戴熔火箭袋会导致该聚晶无法造成伤害");
 <item:goety:blizzard_focus>.addTooltip("\u00A75该聚晶可享受“击中目标造成星裂效果”神化词条");
 <item:goety:bombardment_focus>.addTooltip("\u00A72· 455 基础伤害/发");
 <item:goety:bombardment_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导2秒后释放，冷却时间2秒，需放入魔杖施法");
-<item:goety:bombardment_focus>.addTooltip("\u00A7c该聚晶为火属性伤害，额外可享受箭术和箭矢伤害加成");
+<item:goety:bombardment_focus>.addTooltip("\u00A7c该聚晶为火属性伤害，额外可享受投射物等伤害加成");
 <item:goety:bombardment_focus>.addTooltip("\u00A75该聚晶可享受“击中目标造成星裂效果”神化词条");
 <item:goety:bombardment_focus>.addTooltip("\u00A7e下界魔杖可提升伤害，下界长袍可让其无视火焰免疫");
 
 <item:goety:lavaball_focus>.addTooltip("\u00A72· 300 基础伤害");
 <item:goety:lavaball_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导0.5秒后释放，冷却时间1.5秒，需放入魔杖施法");
-<item:goety:lavaball_focus>.addTooltip("\u00A7c该聚晶为火属性伤害，额外可享受箭术和箭矢伤害加成");
+<item:goety:lavaball_focus>.addTooltip("\u00A7c该聚晶为火属性伤害，额外可享受投射物等伤害加成");
 <item:goety:lavaball_focus>.addTooltip("\u00A75该聚晶可享受“击中目标造成星裂效果”神化词条");
 <item:goety:lavaball_focus>.addTooltip("\u00A73可通过制作获得");
 
@@ -358,7 +359,7 @@ import mods.jeitweaker.Jei;
 
 <item:goety:meteor_shower_focus>.addTooltip("\u00A72· 250 基础伤害/段");
 <item:goety:meteor_shower_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导0.5秒后释放，冷却时间0.5秒，需放入魔杖施法");
-<item:goety:meteor_shower_focus>.addTooltip("\u00A7c该聚晶为火属性伤害，额外可享受箭术和箭矢伤害加成");
+<item:goety:meteor_shower_focus>.addTooltip("\u00A7c该聚晶为火属性伤害，额外可享受投射物等伤害加成");
 <item:goety:meteor_shower_focus>.addTooltip("\u00A7e释放时可持续造成多段攻击");
 <item:goety:meteor_shower_focus>.addTooltip("\u00A73可通过制作获得");
 
@@ -425,7 +426,7 @@ import mods.jeitweaker.Jei;
 <item:goety:wind_blast_focus>.addTooltip("\u00A7e开启袭击宝藏袋有几率获得");
 <item:goety:arrow_rain_focus>.addTooltip("\u00A72· 15 基础伤害/发");
 <item:goety:arrow_rain_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导2秒后持续施法，冷却时间2秒，需放入魔杖施法");
-<item:goety:arrow_rain_focus>.addTooltip("\u00A7c该聚晶伤害可享受箭术和投射物伤害加成，不享受魔能加成");
+<item:goety:arrow_rain_focus>.addTooltip("\u00A7c该聚晶伤害可享受投射物等伤害加成，不享受魔能加成");
 <item:goety:arrow_rain_focus>.addTooltip("\u00A7e同时穿戴熔火箭袋会导致该聚晶无法造成伤害");
 <item:goety:arrow_rain_focus>.addTooltip("\u00A75该聚晶可享受“击中目标造成星裂效果”神化词条");
 

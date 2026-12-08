@@ -1,26 +1,22 @@
 {
   "enchantments": [
     {
-      "id": "chapter_of_yuusha_3_core:magic_energy",
+      "id": "enigmaticlegacy:slayer",
       "lvl": 5
     },
     {
-      "id": "enigmaticlegacy:slayer",
+      "id": "chapter_of_yuusha_3_core:magic_energy",
       "lvl": 5
     },
     {
       "id": "apotheosis:scavenger",
       "lvl": 3
-    },
-    {
-      "id": "elementalcombat:darkness_aspect",
-      "lvl": 1
     }
   ],
   "name": "slashblade:yasha",
   "properties": {
-    "attack_base": 16.0,
-    "max_damage": 32,
+    "attack_base": 23.0,
+    "max_damage": 46,
     "slash_art": "slashblade_addon:gale_swords"
   },
   "render": {

@@ -7,9 +7,9 @@
       "type": "slashblade:blade",
       "item": "slashblade:slashblade",
       "request": {
-        "name": "slashblade:sabigatana",
-        "proud_soul": 60000,
-        "refine": 6
+        "name": "slashblade:muramasa",
+        "proud_soul": 20000,
+        "refine": 2
       }
     },
     "C": {

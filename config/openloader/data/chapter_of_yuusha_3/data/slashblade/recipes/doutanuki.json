@@ -8,11 +8,15 @@
       "item": "slashblade:slashblade",
       "request": {
         "name": "slashblade:sabigatana",
-        "proud_soul": 2000
+        "proud_soul": 2000,
+        "sword_type": [
+          "broken",
+          "sealed"
+        ]
       }
     },
     "P": {
-      "item": "slashblade:proudsoul_sphere"
+      "item": "slashblade:proudsoul_ingot"
     }
   },
   "pattern": [

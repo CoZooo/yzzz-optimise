@@ -91,7 +91,7 @@
 	DeathLaserHpdamage = 0.05
 	#Player's Laser's Damage
 	#Range: 0.0 ~ 1000000.0
-	Laserdamage = 8.0
+	Laserdamage = 40.0
 	#Blazing Bone's Damage
 	#Range: 0.0 ~ 1000000.0
 	BlazingBonedamage = 5.0
@@ -130,13 +130,13 @@
 	"Ancient Desert Stele Damage" = 18.0
 	#Player's Phantom Arrow's Damage
 	#Range: 0.0 ~ 1000000.0
-	"Phantom Arrow Damage" = 360.0
+	"Phantom Arrow Damage" = 800.0
 	#Phantom Halberd's Damage
 	#Range: 0.0 ~ 1000000.0
 	"Phantom Halberd Damage" = 12.0
 	#Cursed Sandstorm's Damage
 	#Range: 0.0 ~ 1000000.0
-	"Cursed Sandstorm Damage" = 1200.0
+	"Cursed Sandstorm Damage" = 30000.0
 	#Flame jet's Damage
 	#Range: 0.0 ~ 1000000.0
 	"Flame Jet Damage" = 7.0

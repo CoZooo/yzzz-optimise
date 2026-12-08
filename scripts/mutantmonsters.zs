@@ -5,7 +5,8 @@ import mods.jeitweaker.Jei;
 <item:mutantmonsters:endersoul_hand>.anyDamage().addTooltip("\u00A76如何获取详见上层世界章节");
 <item:mutantmonsters:endersoul_hand>.anyDamage().addTooltip("\u00A7c禁止右击使用，如需放入容器可用漏斗");
 <item:mutantmonsters:hulk_hammer>.anyDamage().addTooltip("\u00A76如何获取详见上层世界章节");
-<item:mutantmonsters:mutant_skeleton_skull>.anyDamage().addTooltip("\u00A76如何获取详见上层世界章节");
+<item:mutantmonsters:mutant_skeleton_skull>.anyDamage().addTooltip("\u00A76穿戴时使用封弓会额外射出两发箭矢");
+<item:mutantmonsters:mutant_skeleton_chestplate>.anyDamage().addTooltip("\u00A76穿戴时大幅度提升所有弓的拉弓速度");
 <item:mutantmonsters:mutant_skeleton_limb>.anyDamage().addTooltip("\u00A7c击杀骷髅突变体可获得");
 
 //隐藏

@@ -937,20 +937,13 @@
 				{
 					"attribute": "obscure_api:dodge",
 					"operation": "ADDITION",
-					"value": 0.5
+					"value": 0.80
 				},
 				{
                     "attribute": "generic.attack_damage",
                     "operation": "MULTIPLY_TOTAL",
                     "value": 10000.0
-                },
-				{
-					"type": "gateways:mob_effect",
-					"effect": {
-						"effect": "endless_slash_curse:damage_resist",
-						"amplifier": 79
-					}
-				}
+                }
             ],
 			"rewards": [
 				{

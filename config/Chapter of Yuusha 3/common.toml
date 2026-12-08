@@ -112,7 +112,7 @@
 		multishotArrowUnload = true
 		#魔化箭矢伤害转换百分比
 		#Range: 0.001 ~ 100.0
-		magicalArrowDamage = 0.01
+		magicalArrowDamage = 0.02
 		#魔化箭矢附魔生效上限
 		#Range: 0 ~ 255
 		magicalArrowMax = 5
@@ -142,7 +142,7 @@
 		[coreSettings.enchantmentsSettings.magicEnergy]
 			#每级属性增加
 			#Range: 0.0 ~ 3.4028234663852886E38
-			value = 0.05
+			value = 0.5
 			#最大生效属性
 			#Range: 0 ~ 255
 			max = 20
@@ -215,7 +215,7 @@
 			#操作类型: 0=加法, 1=乘法, 2=独立乘法
 			#例如: 'minecraft:generic.max_health,0,1.0,20.0' - 生命值加成，每任务+1，上限20
 			#例如: 'minecraft:generic.attack_damage,1,0.1,2.0' - 攻击伤害倍乘，每任务+10%，上限200%
-			attributes = ["minecraft:generic.max_health,0,0.5,500", "minecraft:generic.movement_speed,1,0.001,0.2", "moonstone:all_attack,1,0.0001,0.1", "minecraft:generic.attack_damage,1,0.001,0.5", "puffish_attributes:player.ranged_damage,1,0.001,0.5", "eidolon:magic_power,1,0.001,0.5", "gunsmithlib:bullet_damage,1,0.0002,0.2"]
+			attributes = ["minecraft:generic.max_health,0,0.5,100", "minecraft:generic.movement_speed,1,0.001,0.2", "moonstone:all_attack,1,0.0001,0.1", "minecraft:generic.attack_damage,1,0.001,0.5", "l2damagetracker:bow_strength,1,0.001,0.5", "eidolon:magic_power,1,0.001,0.5", "gunsmithlib:bullet_damage,1,0.0002,0.2"]
 			#阶段奖励配置列表，格式: '任务数量,奖励类型,参数...'
 			#奖励类型: attribute=属性奖励, effect=状态效果奖励, curios=槽位奖励
 			#属性奖励格式: '任务数量,attribute,属性ID,操作类型,增益值'

@@ -1,0 +1,95 @@
+{
+  "modVersion": "1.4.3",
+  "anchors": {
+    "prinegorerouse:model/named/custom/erebus/erebus.obj": {
+      "gx": 44.98123,
+      "gy": 2.7227802,
+      "gz": 0.047065735,
+      "len": 374.44724
+    },
+    "prinegorerouse:model/named/custom/aritemiss/artemiss_blade.obj": {
+      "gx": 41.740295,
+      "gy": 3.5548,
+      "gz": 0.0,
+      "len": 337.71384
+    },
+    "prinegorerouse:model/named/custom/nyx/nyx.obj": {
+      "gx": 41.7403,
+      "gy": 3.5548,
+      "gz": 0.0,
+      "len": 333.3946
+    },
+    "prinegorerouse:model/named/custom/aritemis/artemis_blade.obj": {
+      "gx": 41.740295,
+      "gy": 3.5548038,
+      "gz": 0.0,
+      "len": 336.1993
+    },
+    "prinegorerouse:model/named/custom/ananke/ananke_blade.obj": {
+      "gx": 41.7403,
+      "gy": 3.5548,
+      "gz": 0.0,
+      "len": 333.3946
+    },
+    "prinegorerouse:model/named/custom/hercules/hercules_blade.obj": {
+      "gx": 41.740295,
+      "gy": 3.5548038,
+      "gz": 0.0,
+      "len": 336.1993
+    },
+    "prinegorerouse:model/named/custom/aeon/aeon.obj": {
+      "gx": 49.158707,
+      "gy": 3.5548058,
+      "gz": 0.0,
+      "len": 405.3902
+    },
+    "prinegorerouse:model/named/custom/chronos/chronos.obj": {
+      "gx": 44.98123,
+      "gy": 2.7227802,
+      "gz": 0.047065735,
+      "len": 374.44724
+    },
+    "prinegorerouse:model/named/custom/deligun/deligun.obj": {
+      "gx": 62.42875,
+      "gy": 3.7960644,
+      "gz": -0.17562866,
+      "len": 354.08304
+    },
+    "prinegorerouse:model/named/custom/tartarus/tartarus.obj": {
+      "gx": 67.69798,
+      "gy": 3.477992,
+      "gz": -5.722046E-6,
+      "len": 370.89508
+    },
+    "prinegorerouse:model/named/custom/protogenoi/protogenoi.obj": {
+      "gx": 49.158707,
+      "gy": 3.5548058,
+      "gz": 0.0,
+      "len": 405.3902
+    },
+    "prinegorerouse:model/named/custom/nier/nier.obj": {
+      "gx": 44.98123,
+      "gy": 2.7227802,
+      "gz": 0.047065735,
+      "len": 374.44724
+    },
+    "prinegorerouse:model/named/custom/chaos/chaos_blade.obj": {
+      "gx": 80.59885,
+      "gy": 3.017334,
+      "gz": 0.0,
+      "len": 455.52588
+    },
+    "prinegorerouse:model/named/custom/antauge/antauge.obj": {
+      "gx": 41.7403,
+      "gy": 3.6019,
+      "gz": 0.0,
+      "len": 333.3946
+    },
+    "prinegorerouse:model/named/custom/chronosn/chronosn.obj": {
+      "gx": 44.98123,
+      "gy": 2.7227802,
+      "gz": 0.047065735,
+      "len": 374.44724
+    }
+  }
+}

@@ -19,20 +19,46 @@
       ]
     },
     {
-      "rolls": 4,
+      "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "yuusha:chaos_star"
+          "name": "yuusha:chaos_star",
+		  "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
         }
       ]
     },
     {
-      "rolls": 4,
+      "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "netherdepthsupgrade:lava_sponge"
+          "name": "netherdepthsupgrade:lava_sponge",
+		  "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "majruszsdifficulty:infernal_sponge",
+		  "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "aether:phoenix_bow"
         }
       ]
     },

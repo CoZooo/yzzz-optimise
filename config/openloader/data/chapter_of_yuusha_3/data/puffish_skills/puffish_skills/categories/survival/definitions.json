@@ -84,7 +84,7 @@
 		}
 	},
 	"root_ranged_damage+1%": {
-		"title": "+2% 箭术伤害",
+		"title": "+2% 投射物伤害",
 		"frame": {
 			"type": "advancement",
 			"data": {
@@ -101,7 +101,7 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:player.ranged_damage",
+					"attribute": "l2damagetracker:bow_strength",
 					"value": 0.02,
 					"operation": "multiply_base"
 				}
@@ -178,7 +178,7 @@
 		}
 	},
 	"ranged_damage+1%": {
-		"title": "+2% 箭术伤害",
+		"title": "+2% 投射物伤害",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -189,7 +189,7 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:player.ranged_damage",
+					"attribute": "l2damagetracker:bow_strength",
 					"value": 0.02,
 					"operation": "multiply_base"
 				}

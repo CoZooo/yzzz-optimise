@@ -1,15 +1,16 @@
 {
   "enchantments": [
     {
+      "id": "minecraft:sharpness",
+      "lvl": 20
+    },
+    {
       "id": "chapter_of_yuusha_3_core:magic_energy",
       "lvl": 5
     },
     {
       "id": "minecraft:looting",
       "lvl": 5
-    },
-    {
-      "id": "elementalcombat:water_aspect"
     }
   ],
   "name": "slashblade:orotiagito",

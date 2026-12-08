@@ -3,5 +3,5 @@
   "fastUpload": true,
   "fastLightTextureUpload": true,
   "cache": true,
-  "bufferSize": 16777216
+  "bufferSize": 4194304
 }

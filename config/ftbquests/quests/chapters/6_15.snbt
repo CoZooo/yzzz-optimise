@@ -50,7 +50,7 @@
 				""
 				"&3不建议普通玩家选择此路线。需要发展大量科技，为科技包玩家特供路线。"
 				""
-				"&2基本除了魔女殉葬路线无法在空岛毕业外，其余职业应该都能毕业。"
+				"&2基本除了魔女殉葬、罪恶同调路线无法在空岛毕业外，其余职业应该都能毕业。"
 				"{@pagebreak}"
 				"空岛队伍相关指令，多人时创建队伍即为新空岛："
 				""
@@ -289,7 +289,7 @@
 		}
 		{
 			dependencies: ["4281692FA707C37B"]
-			description: ["铁块可加速。"]
+			description: ["铁块等可加速。"]
 			id: "213E5124963EC72A"
 			rewards: [{
 				id: "2A0D264C2FD7FBD3"
@@ -306,7 +306,13 @@
 		}
 		{
 			dependencies: ["7839FE7663B8C86B"]
-			description: ["开局送的书可变为纸，也可用树皮制作。"]
+			description: [
+				"开局送的书可变为纸，也可用树皮制作。"
+				""
+				"&6如果选择钓鱼开局，获得的罐头、锡罐可烧制为粗铁。"
+				""
+				"&e各种熟鱼也可转换为罐头。"
+			]
 			id: "32DD82A564D9462C"
 			rewards: [{
 				id: "53C864745ED0D859"
@@ -323,11 +329,7 @@
 		}
 		{
 			dependencies: ["7839FE7663B8C86B"]
-			description: [
-				"可用营火制作。"
-				""
-				"&6如果选择钓鱼开局，获得的罐头、锡罐可烧制为粗铁。"
-			]
+			description: ["可用营火制作。"]
 			id: "0E7AE55B297125D0"
 			rewards: [{
 				id: "2A85EE535C787867"
@@ -901,7 +903,11 @@
 		}
 		{
 			dependencies: ["60E3ADA6F94D2EF9"]
-			description: ["利用悬赏（工具和铁匠）可获得精准采集附魔。"]
+			description: [
+				"利用悬赏（工具和铁匠）可获得精准采集附魔。"
+				""
+				"&6英灵树叶和英灵木，可在方块爆炸后，分别变为冰块和熔岩。"
+			]
 			id: "41B33A4FE3AC3AC8"
 			rewards: [{
 				id: "4AFEC6F00555E923"
@@ -2014,7 +2020,9 @@
 				""
 				"&6以方块形式放置在地上，雷击（可用瓶装雷电等）可将其转化为残缺的哭泣之井残缺。"
 				""
-				"&c该残缺的哭泣之井只能通过转化共振存储盘来获得哭泣之井的转化合成能力。"
+				"&c该残缺的哭泣之井可通过转化共振存储盘来获得哭泣之井的转化合成能力。"
+				""
+				"&e也可通过在其下方留有一格空位，从而进行与原完整哭泣之井相同的合成方式。"
 			]
 			id: "1AAFFF82909FB1BD"
 			rewards: [{
@@ -2205,7 +2213,7 @@
 				""
 				"&6迷阵之母会在63格以下的水体强制几率生成。巨鳗会在63格以上的方块强制几率生成。"
 				""
-				"&c需在冰冻深海群系高度64格以上，且站在冰块上，附近有大片水域（可用海洋精华生成）才能使用成功。"
+				"&c需在冰冻深海群系高度64格以上，且站在冰块上，附近有在高度64格以上的大片水域（可用海洋精华生成）才能使用成功。"
 			]
 			id: "25CC42979AF3D4CA"
 			rewards: [{
@@ -2919,21 +2927,42 @@
 			can_repeat: true
 			dependencies: ["3A3D7B213850FF66"]
 			description: [
-				"可消耗天命碎片抽取首领召唤物（仅包括下界铁掌至异想体303号）。"
+				"消耗天命碎片后自动抽取首领召唤物（仅包括下界铁掌至异想体303号）。"
 				""
-				"&6天命碎片可制作获得。"
+				"&e天命碎片可制作获得。"
 				""
 				"&c大部分生物都需要在永夜空境打，否则生成会有问题。"
 			]
 			id: "6A461E99EAF6869E"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "0D28D9468C56C8A6"
-				table_id: 1690031504133643190L
-				type: "random"
-			}]
+			rewards: [
+				{
+					auto: "enabled"
+					id: "0D28D9468C56C8A6"
+					table_id: 1690031504133643190L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "7D5587139AFECD2C"
+					table_id: 1690031504133643190L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "182C539B904DB6D0"
+					table_id: 1690031504133643190L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "62B8FB24F964D593"
+					table_id: 1690031504133643190L
+					type: "random"
+				}
+			]
 			tasks: [{
 				consume_items: true
+				count: 4L
 				id: "6C664BB7197CE3C3"
 				item: "yuusha:knowledge_fragment"
 				type: "item"
@@ -3023,7 +3052,7 @@
 			description: [
 				"用特定物品右击特定方块可生成半径63格的特定平台。"
 				""
-				"&6该平台会以特定方块的高度为平面。"
+				"&6该平台会以特定方块的高度为平面，高2格。"
 			]
 			id: "2C1D8E6AF72FB8A7"
 			rewards: [{
@@ -3193,7 +3222,7 @@
 			can_repeat: true
 			dependencies: ["3A3D7B213850FF66"]
 			description: [
-				"可消耗天命碎片抽取龙后传送门。"
+				"消耗天命碎片后自动抽取龙后传送门。"
 				""
 				"&e天命碎片可制作获得。"
 				""
@@ -3202,18 +3231,28 @@
 				"&6用青蛙卵等材料可召唤眼球蛙。"
 			]
 			id: "0DC5ED38CD9FA50A"
-			rewards: [{
-				id: "651104A13498E94C"
-				table_id: 4683303691057507557L
-				type: "random"
-			}]
+			rewards: [
+				{
+					auto: "enabled"
+					id: "651104A13498E94C"
+					table_id: 4683303691057507557L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "79302BC51EEFF9B9"
+					table_id: 4683303691057507557L
+					type: "random"
+				}
+			]
 			tasks: [{
 				consume_items: true
+				count: 2L
 				id: "273C4B271665DDAF"
 				item: "yuusha:knowledge_fragment"
 				type: "item"
 			}]
-			title: "召唤物随机抽取"
+			title: "龙后传送门随机抽取"
 			x: 18.0d
 			y: 13.0d
 		}

@@ -134,7 +134,7 @@ import crafttweaker.api.recipe.Brewing;
 <item:minecraft:blade_pottery_sherd>.addTooltip("\u00A7c新增在千古乐事模组的生生不息的樱花树遗迹考古有几率获得");
 <item:minecraft:blade_pottery_sherd>.addTooltip("\u00A7e后续也可通过制作获得");
 
-<item:minecraft:trident>.anyDamage().addTooltip("\u00A7c右击技能可以享受各种投射物、弹射物、箭术伤害加成，但是不享受PMMO箭术等级加成");
+<item:minecraft:trident>.anyDamage().addTooltip("\u00A7c右击技能可享受投射物、弹射物伤害加成，但不享受PMMO箭术等级加成");
 <item:minecraft:trident>.anyDamage().addTooltip("\u00A76三叉戟的左击和右击攻击均属于刺击攻击方式");
 //<item:minecraft:trident>.anyDamage().addTooltip("\u00A7e不建议放在副手，可能会导致游戏崩溃");
 <item:minecraft:trident>.anyDamage().addTooltip("\u00A7e在海底神庙可找到，海底神庙详见天顶巨兽章节远古守卫者任务");

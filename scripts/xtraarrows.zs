@@ -1,3 +1,5 @@
+import mods.jeitweaker.Jei;
+
 //说明
 <item:xtraarrows:iron_arrow>.addTooltip("\u00A7c击杀沼泽巨颌怪必定获得");
 <item:xtraarrows:iron_arrow>.addTooltip("\u00A7e也可通过制作获得");
@@ -44,3 +46,6 @@ craftingTable.remove(<item:xtraarrows:iron_arrow>);
 craftingTable.remove(<item:xtraarrows:golden_arrow>);
 craftingTable.remove(<item:xtraarrows:diamond_arrow>);
 craftingTable.remove(<item:xtraarrows:netherite_arrow>);
+
+//
+Jei.hideIngredient(<item:xtraarrows:golden_arrow>);

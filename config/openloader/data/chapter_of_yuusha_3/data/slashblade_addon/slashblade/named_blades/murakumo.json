@@ -15,8 +15,8 @@
   ],
   "name": "slashblade_addon:murakumo",
   "properties": {
-    "attack_base": 47.0,
-    "max_damage": 94,
+    "attack_base": 52.0,
+    "max_damage": 104,
     "slash_art": "ak:windy_eyes",
     "sword_type": [
       "bewitched"

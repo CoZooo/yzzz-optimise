@@ -1,9 +1,9 @@
 {
-  "direct_hit_damage_override": 50.0,
+  "direct_hit_damage_override": 100.0,
   "set_target_on_fire": false,
   "fire_ticks_on_hit": 200,
   "bonus_fire_damage_enabled": true,
-  "base_fire_damage": 25000.0,
+  "base_fire_damage": 12500000.0,
   "use_ranged_damage_attribute_for_fire_damage": true,
   "ranged_damage_attribute_namespace": "ranged_weapon",
   "ranged_damage_attribute_path": "damage",

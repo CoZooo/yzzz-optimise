@@ -2,15 +2,15 @@
   "enchantments": [
     {
       "id": "minecraft:sharpness",
-      "lvl": 10
+      "lvl": 20
     },
     {
       "id": "minecraft:smite",
-      "lvl": 10
+      "lvl": 20
     },
     {
       "id": "minecraft:bane_of_arthropods",
-      "lvl": 10
+      "lvl": 20
     },
     {
       "id": "chapter_of_yuusha_3_core:magic_energy",
@@ -18,17 +18,16 @@
     },
     {
       "id": "minecraft:looting",
-      "lvl": 3
-    },
-    {
-      "id": "minecraft:fire_aspect",
-      "lvl": 2
+      "lvl": 5
     }
   ],
   "name": "slashblade_addon:nihilex",
   "properties": {
-    "attack_base": 38.0,
-    "max_damage": 76,
+    "attack_base": 65.0,
+    "max_damage": 130,
+    "special_effects": [
+      "slashblade_addon:burst_drive"
+    ],
     "slash_art": "slashblade:wave_edge",
     "sword_type": [
       "bewitched"

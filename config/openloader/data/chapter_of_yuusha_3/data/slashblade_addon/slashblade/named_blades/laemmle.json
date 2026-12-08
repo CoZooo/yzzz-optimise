@@ -9,14 +9,17 @@
       "lvl": 5
     },
     {
-      "id": "elementalcombat:light_aspect",
-      "lvl": 1
+      "id": "goety:soul_eater",
+      "lvl": 3
     }
   ],
   "name": "slashblade_addon:laemmle",
   "properties": {
     "attack_base": 26.0,
     "max_damage": 52,
+    "special_effects": [
+      "slashblade_addon:burst_drive"
+    ],
     "slash_art": "ak:the_wrath_of_indra"
   },
   "render": {

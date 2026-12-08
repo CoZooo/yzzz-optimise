@@ -4,23 +4,28 @@
   "category": "equipment",
   "key": {
     "A": {
-      "tag": "forge:storage_blocks/gold"
+      "item": "malum:block_of_auric_embers"
     },
     "B": {
       "type": "slashblade:blade",
-      "item": "slashblade:slashblade_silverbamboo"
+      "item": "slashblade:slashblade",
+      "request": {
+	    "name": "slashblade:yuzukitukumo",
+        "proud_soul": 40000,
+        "refine": 4
+      }
     },
     "D": {
-      "tag": "forge:storage_blocks/emerald"
+      "item": "call_of_yucutan:hematite_block"
     },
     "N": {
-      "tag": "forge:storage_blocks/iron"
+      "item": "call_of_yucutan:jade_block"
     },
     "Q": {
-      "tag": "forge:storage_blocks/diamond"
+      "item": "malum:block_of_mnemonic_fragment"
     },
     "S": {
-      "item": "irons_spellbooks:lightning_bottle"
+      "item": "irons_spellbooks:energized_core"
     }
   },
   "pattern": [

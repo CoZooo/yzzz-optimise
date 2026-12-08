@@ -17,19 +17,19 @@
       }
     },
     "B": {
-      "item": "yuusha:twist_ingot"
+      "item": "callfromthedepth_:soulingot"
     },
     "C": {
-      "item": "faded_conquest_2:storm_charge"
+      "item": "yuusha:chaos_stone"
     },
     "A": {
-      "item": "meetyourfight:violet_bloom"
+      "item": "minecraft:dragon_egg"
     },
     "E": {
       "item": "slashblade:proudsoul_trapezohedron"
     },
     "F": {
-      "item": "yuusha:ignitium_star"
+      "item": "goety_revelation:quietus_star"
     }
   },
   "pattern": [

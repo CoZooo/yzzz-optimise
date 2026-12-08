@@ -1,8 +1,8 @@
 {
   "enchantments": [
     {
-      "id": "minecraft:power",
-      "lvl": 5
+      "id": "enigmaticlegacy:slayer",
+      "lvl": 10
     },
     {
       "id": "chapter_of_yuusha_3_core:magic_energy",
@@ -11,11 +11,12 @@
   ],
   "name": "slashblade:koseki",
   "properties": {
-    "attack_base": 48.0,
-    "max_damage": 96,
+    "attack_base": 28.0,
+    "max_damage": 56,
     "slash_art": "slashblade:void_slash",
     "special_effects": [
-      "slashblade:wither_edge"
+      "slashblade:wither_edge",
+      "slashblade_addon:burst_drive"
     ],
     "sword_type": [
       "bewitched"

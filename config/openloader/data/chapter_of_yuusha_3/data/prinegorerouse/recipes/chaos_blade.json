@@ -7,13 +7,10 @@
       "type": "slashblade:blade",
       "item": "slashblade:slashblade",
       "request": {
-        "kill": 1000,
-        "name": "slashblade:yamato",
-        "sword_type": [
-          "broken",
-          "sealed"
-        ],
-        "refine": 10
+        "kill": 600,
+        "proud_soul": 60000,
+        "name": "slashblade:koseki",
+        "refine": 6
       }
     },
     "C": {

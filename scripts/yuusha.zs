@@ -677,7 +677,7 @@ craftingTable.addShapeless("yuusha.lost_blade_fake.3", <item:yuusha:lost_blade_f
 craftingTable.addShapeless("yuusha.lost_blade_fake.4", <item:yuusha:lost_blade_fake>, [<item:yuusha:lost_blade>.reuse(), <item:minecraft:bow>.withTag({Unbreakable: 1})]);
 
 //七曜
-craftingTable.addShapeless("yuusha.seven_color.copy", <item:yuusha:seven_color>*7, [<item:yuusha:seven_color>, <item:yuusha:chaos_stone>, <item:yuusha:chaos_stone>, <item:yuusha:chaos_stone>, <item:yuusha:chaos_stone>, <item:yuusha:chaos_stone>, <item:yuusha:chaos_stone>]);
+craftingTable.addShapeless("yuusha.seven_color.copy", <item:yuusha:seven_color>*4, [<item:yuusha:seven_color>, <item:yuusha:chaos_stone>]);
 
 //灵石碎晶
 craftingTable.addShapeless("yuusha.shard_2", <item:yuusha:shard_2>, [<item:yuusha:lost_blade>.reuse(), <item:forbidden_arcanus:arcane_crystal_dust>]);

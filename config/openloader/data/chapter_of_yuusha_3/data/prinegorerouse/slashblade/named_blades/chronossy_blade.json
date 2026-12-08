@@ -13,7 +13,7 @@
   "properties": {
     "attack_base": 100.0,
     "max_damage": 200,
-    "slash_art": "slashblade:sakura_end",
+    "slash_art": "shizuku:shizukusa",
     "special_effects": [
       "prinegorerouse:empty"
     ],

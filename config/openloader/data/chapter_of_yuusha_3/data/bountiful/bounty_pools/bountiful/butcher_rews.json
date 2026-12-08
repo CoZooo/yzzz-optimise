@@ -42,6 +42,18 @@
 			"unitWorth": 125
 		},
 
+        "butcher_rew_ench_book_sharp_arrow": {
+            "type": "item",
+            "rarity": "UNCOMMON",
+            "content": "minecraft:enchanted_book",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 1500,
+            "nbt": "{StoredEnchantments:[{lvl:3s,id:\"celestial_enchantments:sharp_arrow\"}]}"
+        },
+
 		"butcher_rew_leather": {
 			"type": "item",
 			"content": "minecraft:leather",

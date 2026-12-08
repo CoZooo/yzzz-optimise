@@ -10,16 +10,13 @@
       "type": "slashblade:blade",
       "item": "slashblade:slashblade",
       "request": {
-        "name": "slashblade_addon:kamuy_lightning",
+	    "name": "slashblade:yuzukitukumo",
         "proud_soul": 60000,
         "refine": 6
       }
     },
     "D": {
-      "item": "confluence:frozen_turtle_shell"
-    },
-    "N": {
-      "item": "confluence:demon_heart"
+      "item": "celestial_core:death_essence"
     },
     "Q": {
       "item": "minecraft:snow_block"
@@ -31,7 +28,7 @@
   "pattern": [
     "SDS",
     "ABQ",
-    "SNS"
+    "SDS"
   ],
   "result": {
     "item": "slashblade:slashblade"

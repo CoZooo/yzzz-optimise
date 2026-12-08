@@ -2,6 +2,7 @@
   "schemaVersion": 2,
   "items": [
     "$minecraft:weapon",
+    "$minecraft:bow",
     "goety:dark_scythe",
     "goety:dark_metal_scythe",
     "goety:death_scythe",

@@ -34,7 +34,18 @@
             "unitWorth": 3500,
             "nbt": "{StoredEnchantments:[{lvl:1s,id:\"minecraft:silk_touch\"}]}"
         },
-
+		
+        "armorer_rew_ench_book_chainsaw": {
+            "type": "item",
+            "content": "minecraft:enchanted_book",
+            "amount": {
+                "min": 1,
+                "max": 1
+            },
+            "unitWorth": 1500,
+            "nbt": "{StoredEnchantments:[{lvl:1s,id:\"apotheosis:chainsaw\"}]}"
+        },
+		
         "armorer_rew_greek_fire_bucket": {
             "type": "item",
             "content": "locusazzurro_icaruswings:greek_fire_bucket",

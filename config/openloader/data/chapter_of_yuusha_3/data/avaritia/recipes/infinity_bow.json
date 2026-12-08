@@ -7,16 +7,16 @@
   ],
   "inputs": [
     {
-      "item": "yuusha:emper_core"
+      "item": "yuusha:orichalcum"
     },
     {
-      "item": "avaritia:neutron"
+      "item": "yuusha:orichalcum"
     },
     {
-      "item": "yuusha:madoka_law_shard"
+      "item": "yuusha:orichalcum"
     },
     {
-      "item": "avaritia:crystal_matrix"
+      "item": "yuusha:orichalcum"
     }
   ],
   "output": {

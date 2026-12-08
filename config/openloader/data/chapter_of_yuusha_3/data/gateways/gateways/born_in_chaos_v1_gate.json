@@ -217,6 +217,9 @@
 			}
 		}
 	],
+    "rules": {
+        "allow_discarding": true
+    },
     "failures": [
     ]
 }

@@ -11,22 +11,22 @@
         },
 		{
           "type": "minecraft:loot_table",
-		  "weight": 1,
+		  "weight": 2,
           "name": "minecraft:chests/ancient_city"
         },
 		{
           "type": "minecraft:loot_table",
-		  "weight": 1,
+		  "weight": 2,
           "name": "minecraft:chests/ancient_city_ice_box"
         },
 		{
           "type": "minecraft:loot_table",
-		  "weight": 1,
+		  "weight": 2,
           "name": "minecraft:chests/bastion_bridge"
         },
 		{
           "type": "minecraft:loot_table",
-		  "weight": 1,
+		  "weight": 2,
           "name": "minecraft:chests/bastion_hoglin_stable"
         },
 		{
@@ -66,7 +66,7 @@
         },
 		{
           "type": "minecraft:loot_table",
-		  "weight": 1,
+		  "weight": 2,
           "name": "minecraft:chests/jungle_temple_dispenser"
         },
 		{
@@ -81,22 +81,22 @@
         },
 		{
           "type": "minecraft:loot_table",
-		  "weight": 1,
+		  "weight": 2,
           "name": "minecraft:chests/ruined_portal"
         },
 		{
           "type": "minecraft:loot_table",
-		  "weight": 1,
+		  "weight": 2,
           "name": "minecraft:chests/shipwreck_map"
         },
 		{
           "type": "minecraft:loot_table",
-		  "weight": 1,
+		  "weight": 2,
           "name": "minecraft:chests/shipwreck_supply"
         },
 		{
           "type": "minecraft:loot_table",
-		  "weight": 1,
+		  "weight": 2,
           "name": "minecraft:chests/shipwreck_treasure"
         },
 		{
@@ -106,12 +106,12 @@
         },
 		{
           "type": "minecraft:loot_table",
-		  "weight": 1,
+		  "weight": 2,
           "name": "minecraft:chests/stronghold_corridor"
         },
 		{
           "type": "minecraft:loot_table",
-		  "weight": 1,
+		  "weight": 2,
           "name": "minecraft:chests/stronghold_crossing"
         },
 		{
@@ -126,7 +126,7 @@
         },
 		{
           "type": "minecraft:loot_table",
-		  "weight": 1,
+		  "weight": 2,
           "name": "minecraft:chests/underwater_ruin_small"
         },
 		{

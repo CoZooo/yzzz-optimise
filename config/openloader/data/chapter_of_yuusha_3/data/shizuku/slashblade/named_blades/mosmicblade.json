@@ -1,0 +1,35 @@
+{
+  "enchantments": [
+    {
+      "id": "minecraft:sharpness",
+      "lvl": 20
+    },
+    {
+      "id": "chapter_of_yuusha_3_core:magic_energy",
+      "lvl": 15
+    },
+    {
+      "id": "minecraft:looting",
+      "lvl": 10
+    }
+  ],
+  "item": "slashblade:slashblade",
+  "name": "shizuku:mosmicblade",
+  "properties": {
+    "attack_base": 40.0,
+    "max_damage": 80,
+    "slash_art": "prinegorerouse:over_the_horizon",
+    "special_effects": [],
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "carry_type": "default",
+    "model": "shizuku:model/shizuku/base.obj",
+    "summon_sword_color": 9055232,
+    "texture": "shizuku:model/shizuku/zi.png"
+  }
+}
+
+

@@ -39,12 +39,12 @@ import mods.jeitweaker.Jei;
 <item:youkaishomecoming:red_grape_seeds>.addTooltip("\u00A7e可种于耕地，种植时需放置农夫乐事里的绳子");
 <item:youkaishomecoming:black_grape_seeds>.addTooltip("\u00A7e可种于耕地，种植时需放置农夫乐事里的绳子");
 <item:youkaishomecoming:white_grape_seeds>.addTooltip("\u00A7e可种于耕地，种植时需放置农夫乐事里的绳子");
-<item:youkaishomecoming:red_grape_seeds>.addTooltip("\u00A7c需注意不兼容富饶莲叶");
-<item:youkaishomecoming:black_grape_seeds>.addTooltip("\u00A7c需注意不兼容富饶莲叶");
-<item:youkaishomecoming:white_grape_seeds>.addTooltip("\u00A7c需注意不兼容富饶莲叶");
-<item:youkaishomecoming:cucumber_seeds>.addTooltip("\u00A7c需注意不兼容富饶莲叶");
+<item:youkaishomecoming:red_grape_seeds>.addTooltip("\u00A7c无法兼容富饶莲叶的催熟效果");
+<item:youkaishomecoming:black_grape_seeds>.addTooltip("\u00A7c无法兼容富饶莲叶的催熟效果");
+<item:youkaishomecoming:white_grape_seeds>.addTooltip("\u00A7c无法兼容富饶莲叶的催熟效果");
+<item:youkaishomecoming:cucumber_seeds>.addTooltip("\u00A7c无法兼容富饶莲叶的催熟效果");
 <item:youkaishomecoming:green_coffee_bean>.addTooltip("\u00A76需种植在灰化土、泥巴、灵魂土或沃土耕地上");
-<item:youkaishomecoming:green_coffee_bean>.addTooltip("\u00A7c需注意不兼容富饶莲叶");
+<item:youkaishomecoming:green_coffee_bean>.addTooltip("\u00A7c无法兼容富饶莲叶的催熟效果");
 <item:youkaishomecoming:redbean>.addTooltip("\u00A7e可以在桦木森林、竹林、向日葵平原生成野生赤小豆");
 <item:youkaishomecoming:redbean>.addTooltip("\u00A76需种植在砂土、泥巴、黏土块或沃土耕地上");
 

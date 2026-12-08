@@ -166,14 +166,14 @@
       }
     },
     "rough_blade:slash_power_effect": {
-      "enabled": false,
+      "enabled": true,
       "min": {
-        "default": -179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
-        "value": -179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+        "default": -10000000000,
+        "value": -10000000000
       },
       "max": {
-        "default": 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
-        "value": 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+        "default": 10000000000,
+        "value": 10000000000
       }
     },
     "siren_head:shyaw": {
@@ -275,6 +275,17 @@
         "value": 100
       }
     },
+    "legendreliclib:effect_level_bonus": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 999999,
+        "value": 999999
+      }
+    },
     "goety:spell_potency": {
       "enabled": false,
       "min": {
@@ -284,6 +295,17 @@
       "max": {
         "default": 2048,
         "value": 2048
+      }
+    },
+    "legendreliclib:effect_tick_bonus": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 999999,
+        "value": 999999
       }
     },
     "goety_revelation:spell_range": {
@@ -317,6 +339,17 @@
       "max": {
         "default": 32767,
         "value": 32767
+      }
+    },
+    "legendreliclib:wind_flow_enable": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 99999,
+        "value": 99999
       }
     },
     "additionalentityattributes:dig_speed": {
@@ -372,6 +405,17 @@
       "max": {
         "default": 32767,
         "value": 32767
+      }
+    },
+    "legendreliclib:independent_damage_bonus": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
       }
     },
     "additionalentityattributes:water_visibility": {
@@ -781,6 +825,17 @@
         "value": 1000
       }
     },
+    "legendreliclib:super_shine_damage_bonus": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 99999,
+        "value": 99999
+      }
+    },
     "forge:entity_gravity": {
       "enabled": false,
       "min": {
@@ -836,6 +891,17 @@
         "value": 1000
       }
     },
+    "legendreliclib:true_damage": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
+      }
+    },
     "cthulhufishing:summon_damage": {
       "enabled": true,
       "min": {
@@ -856,6 +922,17 @@
       "max": {
         "default": 100,
         "value": 100
+      }
+    },
+    "legendreliclib:frost_flame_enable": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 99999,
+        "value": 99999
       }
     },
     "l2damagetracker:damage_absorption": {
@@ -979,6 +1056,17 @@
         "value": 1000
       }
     },
+    "legendreliclib:super_shine_enable": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 99999,
+        "value": 99999
+      }
+    },
     "goety_revelation:spell_duration": {
       "enabled": false,
       "min": {
@@ -988,6 +1076,17 @@
       "max": {
         "default": 32767,
         "value": 32767
+      }
+    },
+    "legendreliclib:health_bonus": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
       }
     },
     "confluence:aggro": {
@@ -1111,6 +1210,17 @@
         "value": 1024
       }
     },
+    "legendreliclib:critical_damage": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 99999,
+        "value": 99999
+      }
+    },
     "confluence:magic_damage": {
       "enabled": false,
       "min": {
@@ -1197,6 +1307,17 @@
       "max": {
         "default": 1,
         "value": 1
+      }
+    },
+    "legendreliclib:effect_tick_bonus_add": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 999999,
+        "value": 999999
       }
     },
     "malum:spirit_spoils": {
@@ -1471,18 +1592,18 @@
       },
       "max": {
         "default": 10,
-        "value": 1000000
+        "value": 10000000
       }
     },
     "attributeslib:arrow_velocity": {
-      "enabled": false,
+      "enabled": true,
       "min": {
         "default": 0,
         "value": 0
       },
       "max": {
         "default": 10,
-        "value": 10
+        "value": 100
       }
     },
     "youkaishomecoming:graze_effectiveness": {
@@ -1914,6 +2035,28 @@
         "value": 40000
       }
     },
+    "legendreliclib:final_damage_bonus": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
+      }
+    },
+    "legendreliclib:mob_cutting_enable": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 99999,
+        "value": 99999
+      }
+    },
     "goety_revelation:abyss_power": {
       "enabled": false,
       "min": {
@@ -1978,6 +2121,17 @@
       "max": {
         "default": 10,
         "value": 100
+      }
+    },
+    "legendreliclib:damage_filter": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 99999,
+        "value": 99999
       }
     },
     "minecraft:generic.armor_toughness": {
@@ -2101,6 +2255,17 @@
         "value": 1
       }
     },
+    "legendreliclib:true_damage_base": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 99999,
+        "value": 99999
+      }
+    },
     "forge:block_reach": {
       "enabled": false,
       "min": {
@@ -2154,6 +2319,17 @@
       "max": {
         "default": 34,
         "value": 34
+      }
+    },
+    "legendreliclib:wind_flow_damage_bonus": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 99999,
+        "value": 99999
       }
     },
     "goety_revelation:wild_power": {
@@ -2299,6 +2475,17 @@
         "value": 10
       }
     },
+    "legendreliclib:frost_flame_damage_bonus": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 99999,
+        "value": 99999
+      }
+    },
     "malum:soul_ward_capacity": {
       "enabled": false,
       "min": {
@@ -2322,14 +2509,14 @@
       }
     },
     "slashblade:slashblade_damage": {
-      "enabled": false,
+      "enabled": true,
       "min": {
         "default": 0,
         "value": 0
       },
       "max": {
         "default": 512,
-        "value": 2
+        "value": 10000000000
       }
     },
     "yzzz_goose_blacklightvirus:dodge_chance": {
@@ -2629,6 +2816,17 @@
         "value": 2048
       }
     },
+    "legendreliclib:critical_range": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 99999,
+        "value": 99999
+      }
+    },
     "goety_revelation:ill_power": {
       "enabled": false,
       "min": {
@@ -2652,14 +2850,14 @@
       }
     },
     "l2damagetracker:bow_strength": {
-      "enabled": false,
+      "enabled": true,
       "min": {
         "default": 0,
         "value": 0
       },
       "max": {
         "default": 1000,
-        "value": 10000
+        "value": 1000000
       }
     },
     "l2damagetracker:damage_reduction": {
@@ -2839,14 +3037,14 @@
       }
     },
     "rough_blade:max_slash_power": {
-      "enabled": false,
+      "enabled": true,
       "min": {
         "default": 0,
         "value": 0
       },
       "max": {
-        "default": 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
-        "value": 1797693134862315800000000000000000
+        "default": 1000000000,
+        "value": 1000000000
       }
     },
     "gunsmithlib:rpm": {
@@ -2880,6 +3078,17 @@
       "max": {
         "default": 1024,
         "value": 1024
+      }
+    },
+    "legendreliclib:mob_cutting_bonus": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 99999,
+        "value": 99999
       }
     },
     "malum:arcane_resonance": {
@@ -2924,6 +3133,17 @@
       "max": {
         "default": 1024,
         "value": 0.35
+      }
+    },
+    "legendreliclib:independent_damage_to_me_bonus": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
       }
     },
     "siren_head:attackid": {

@@ -1,6 +1,6 @@
 {
-  "deadEyesPendantCritBonus": 0.08,
-  "drawSpeedGloveBonus": 0.75,
-  "sharpshotRingBonus": 0.15,
-  "stormboundSignetBonus": 0.3
+  "deadEyesPendantCritBonus": 0.5,
+  "drawSpeedGloveBonus": 1.0,
+  "sharpshotRingBonus": 0.25,
+  "stormboundSignetBonus": 0.25
 }

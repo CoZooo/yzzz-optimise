@@ -137,8 +137,8 @@
 	#启用余烬炼金兼容
 	#支持余烬复燃的炼金台远程合成。
 	enableEmbersAlchemy = true
-	#启用余烬炼金计算模式
-	#显示确定的基座布局；关闭后仅可使用试错推断模式，需要同时启用余烬炼金兼容。
+	#余烬炼金：透视配方
+	#在计划中显示尚未破解的基座布局，不影响合成使用的模式。保留旧配置键。
 	enableEmbersAlchemyCalculate = false
 	#启用原版机器兼容
 	#支持熔炉、高炉、烟熏炉、营火、切石机及锻造台的绑定和远程合成。
@@ -228,6 +228,9 @@
 	#启用 RSI 的女巫坩埚访问器入口、补水和递归炼制；同时需要 enableGoety 开启。
 	#关闭后保留 Goety 原生坩埚及已有数据，不影响其他 Goety 集成；修改后需重启游戏。
 	enableGoetyCauldron = true
+	#余烬炼金：启用按种子计算模式
+	#默认直接按世界种子计算正确的象征顺序；关闭后只使用已破解记录或试错推断。
+	enableEmbersAlchemySeedMode = true
 
 #自动合成
 [autoCrafting]
@@ -253,7 +256,8 @@
 	#格式为 modid:item_id 或 modid:item_id|mutates；带 mutates 的条目会取出、执行 tick 并存回以保存 NBT，其他条目使用只读副本。
 	passiveTickItems = ["reliquary:pyromancer_staff|mutates", "enigmaticaddons:artificial_flower|mutates", "forbidden_arcanus:spectral_eye_amulet|mutates", "apotheosis:potion_charm|mutates", "muyimeng_charm:fused_potion_charm|mutates", "composite_material:primitive_totem"]
 	#九剑书生效数量上限
-	#统计玩家背包和共振盘中的九剑书；超出数量不生效，原版快捷栏上限为 9。
+	#快捷栏和共振盘共用此数量上限，优先统计快捷栏武器。
+	#勇者章节九剑九意的剑数和额外伤害均按此上限统计拔刀剑。
 	#Range: 1 ~ 36
 	nineSwordMaxCount = 9
 

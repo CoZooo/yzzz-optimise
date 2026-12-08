@@ -7,17 +7,17 @@
       "type": "slashblade:blade",
       "item": "slashblade:slashblade_silverbamboo",
       "request": {
-        "proud_soul": 4000
+        "proud_soul": 2000
       }
     },
     "D": {
-      "item": "minecraft:blue_dye"
+      "item": "celestial_core:sakura_fragment"
     },
     "I": {
       "item": "minecraft:ice"
     },
     "P": {
-      "item": "slashblade:proudsoul_sphere"
+      "item": "slashblade:proudsoul"
     },
     "Q": {
       "item": "minecraft:quartz"

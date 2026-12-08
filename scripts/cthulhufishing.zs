@@ -70,7 +70,7 @@ craftingTable.addShapeless("cthulhufishing.revelation_fabric", <item:cthulhufish
 craftingTable.remove(<item:cthulhufishing:heavy_fishing_road>);
 craftingTable.addShaped("cthulhufishing.heavy_fishing_road", <item:cthulhufishing:heavy_fishing_road>, [[<item:minecraft:air>, <item:obscure_api:astral_dust>, <item:minecraft:air>], [<item:malum:warp_flux>, <item:aquaculture:neptunium_fishing_rod>.anyDamage(), <item:malum:warp_flux>], [<item:minecraft:air>, <item:obscure_api:astral_dust>, <item:minecraft:air>]]);
 
-//深渊遗物
+//深渊方核
 craftingTable.addShaped("cthulhufishing.relic", <item:cthulhufishing:relic>, [[<item:cthulhufishing:reagent>.anyDamage(), <item:cthulhufishing:reagent>.anyDamage(), <item:cthulhufishing:reagent>.anyDamage()], [<item:cthulhufishing:reagent>.anyDamage(), <item:moonstone:ectoplasmcube>, <item:cthulhufishing:reagent>.anyDamage()], [<item:cthulhufishing:reagent>.anyDamage(), <item:cthulhufishing:reagent>.anyDamage(), <item:cthulhufishing:reagent>.anyDamage()]]);
 
 //鱼饵
@@ -173,7 +173,7 @@ stoneCutter.addRecipe("minecraft.enchanted_book.frozen_catcher_enchantment", <it
 <item:cthulhufishing:reagent>.anyDamage().addTooltip("\u00A7c击杀冰封蟹、化石鱼、巨型迷离之眼可获得");
 <item:cthulhufishing:reagent>.anyDamage().addTooltip("\u00A76相关内容详见上层世界、天顶巨兽章节");
 <item:cthulhufishing:reagent>.anyDamage().addTooltip("\u00A7e超级血月的怪物也会掉落较多的深渊反应物");
-<item:cthulhufishing:reagent>.anyDamage().addTooltip("\u00A72还可利用深渊遗物获得更多的深渊反应物");
+<item:cthulhufishing:reagent>.anyDamage().addTooltip("\u00A72还可利用深渊方核获得更多的深渊反应物");
 
 <item:cthulhufishing:heavy_fishing_road>.anyDamage().addTooltip("\u00A7c右击垂钓每竿有冷却时间限制");
 <item:cthulhufishing:heavy_fishing_road>.anyDamage().addTooltip("\u00A76可制作获得，相关内容详见上层世界章节任务");

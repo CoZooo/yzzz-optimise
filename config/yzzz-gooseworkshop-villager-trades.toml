@@ -1,9 +1,0 @@
-
-[villager_trade_blacklist]
-	enabled = true
-	items = ["minecraft:arrow"]
-	namespaces = []
-	tags = []
-	check_inputs = false
-	check_wandering_trader = true
-

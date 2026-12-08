@@ -1,18 +1,22 @@
 {
   "enchantments": [
     {
+      "id": "enigmaticlegacy:slayer",
+      "lvl": 5
+    },
+    {
       "id": "chapter_of_yuusha_3_core:magic_energy",
       "lvl": 5
     }
   ],
   "name": "slashblade:agito_rust",
   "properties": {
-    "attack_base": 13.0,
-    "max_damage": 26,
-    "sword_type": [
-      "sealed"
+    "attack_base": 26.0,
+    "max_damage": 52,
+    "special_effects": [
+      "slashblade_addon:burst_drive"
     ],
-    "slash_art": "slashblade:drive_horizontal"
+    "slash_art": "slashblade_addon:rapid_blistering_swords"
   },
   "render": {
     "model": "slashblade:model/named/agito.obj",

@@ -1,0 +1,31 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "morebows:diamond_bow"
+  },
+  "craftType": "forge",
+  "soulCost": 4000,
+  "duration": 5,
+  "ingredients": [
+    {
+      "item": "minecraft:netherite_block"
+    },
+    {
+      "item": "minecraft:netherite_block"
+    },
+    {
+      "item": "minecraft:netherite_block"
+    },
+    {
+      "item": "minecraft:netherite_block"
+    },
+    {
+      "item": "callfromthedepth_:immemorialupgradesmithingtemplate"
+    }
+  ],
+  "result": {
+    "item": "morebows:netherite_bow",
+    "keepingNBT" : true
+  }
+}

@@ -10,21 +10,21 @@
     },
     {
       "id": "minecraft:looting",
-      "lvl": 10
+      "lvl": 20
     },
     {
       "id": "minecraft:fortune",
-      "lvl": 10
+      "lvl": 20
     },
     {
       "id": "chapter_of_yuusha_3_core:magic_energy",
-      "lvl": 10
+      "lvl": 20
     }
   ],
   "name": "prinegorerouse:protogenoi_blade",
   "properties": {
-    "attack_base": 71.0,
-    "max_damage": 142,
+    "attack_base": 100.0,
+    "max_damage": 200,
     "slash_art": "prinegorerouse:cosmic_line",
     "special_effects": [
       "prinegorerouse:oracle",

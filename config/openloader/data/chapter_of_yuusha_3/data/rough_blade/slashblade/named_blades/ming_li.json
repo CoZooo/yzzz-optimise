@@ -10,17 +10,17 @@
     },
     {
       "id": "minecraft:power",
-      "lvl": 20
+      "lvl": 15
     },
     {
       "id": "chapter_of_yuusha_3_core:magic_energy",
-      "lvl": 20
+      "lvl": 15
     }
   ],
   "name": "rough_blade:ming_li",
   "properties": {
-    "attack_base": 100.0,
-    "max_damage": 200,
+    "attack_base": 80.0,
+    "max_damage": 160,
     "slash_art": "rough_blade:zj",
     "special_effects": [
       "rough_blade:ming_li"

@@ -19,17 +19,16 @@
     {
       "id": "minecraft:looting",
       "lvl": 5
-    },
-    {
-      "id": "minecraft:fire_aspect",
-      "lvl": 2
     }
   ],
   "name": "slashblade_addon:nihilul",
   "properties": {
-    "attack_base": 44.0,
-    "max_damage": 88,
+    "attack_base": 75.0,
+    "max_damage": 150,
     "slash_art": "prinegorerouse:burning_fire_sa",
+    "special_effects": [
+      "slashblade_addon:burst_drive"
+    ],
     "sword_type": [
       "bewitched"
     ]

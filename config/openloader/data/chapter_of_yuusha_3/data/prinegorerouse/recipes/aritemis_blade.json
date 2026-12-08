@@ -8,18 +8,18 @@
       "item": "slashblade:slashblade",
       "request": {
         "name": "slashblade:yasha_true",
-        "proud_soul": 100000,
-        "refine": 10
+        "proud_soul": 60000,
+        "refine": 6
       }
     },
     "M": {
-      "item": "slashblade:proudsoul_trapezohedron"
+      "item": "slashblade:proudsoul_crystal"
     },
     "S": {
       "item": "prinegorerouse:aritemis"
     },
     "W": {
-      "item": "cataclysm:witherite_block"
+      "item": "yuusha:sea_core"
     },
     "D": {
       "item": "irons_spellbooks:lightning_rune"

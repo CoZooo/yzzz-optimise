@@ -7,10 +7,6 @@
     {
       "id": "chapter_of_yuusha_3_core:magic_energy",
       "lvl": 10
-    },
-    {
-      "id": "apotheosis:knowledge",
-      "lvl": 5
     }
   ],
   "name": "prinegorerouse:tartarus_blade",
@@ -21,7 +17,8 @@
     "special_effects": [
       "prinegorerouse:oracle",
       "prinegorerouse:porgatory",
-      "prinegorerouse:reverse_power"
+      "prinegorerouse:reverse_power",
+      "slashblade_addon:burst_drive"
     ],
     "sword_type": [
       "bewitched"

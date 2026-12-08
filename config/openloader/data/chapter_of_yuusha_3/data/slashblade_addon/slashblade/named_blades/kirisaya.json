@@ -2,26 +2,22 @@
   "enchantments": [
     {
       "id": "enigmaticlegacy:slayer",
-      "lvl": 10
-    },
-    {
-      "id": "minecraft:sharpness",
-      "lvl": 10
+      "lvl": 5
     },
     {
       "id": "chapter_of_yuusha_3_core:magic_energy",
       "lvl": 5
     },
     {
-      "id": "elementalcombat:thunder_aspect",
+      "id": "majruszsenchantments:leech",
       "lvl": 1
     }
   ],
   "name": "slashblade_addon:kirisaya",
   "properties": {
-    "attack_base": 43.0,
-    "max_damage": 86,
-    "slash_art": "slashblade:drive_horizontal",
+    "attack_base": 31.0,
+    "max_damage": 62,
+    "slash_art": "slashblade:piercing",
     "special_effects": [
       "slashblade_addon:burst_drive"
     ],

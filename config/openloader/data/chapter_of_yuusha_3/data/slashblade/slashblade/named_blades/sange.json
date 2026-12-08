@@ -1,14 +1,21 @@
 {
   "enchantments": [
     {
+      "id": "enigmaticlegacy:slayer",
+      "lvl": 20
+    },
+    {
       "id": "chapter_of_yuusha_3_core:magic_energy",
-      "lvl": 5
+      "lvl": 10
     }
   ],
   "name": "slashblade:sange",
   "properties": {
-    "attack_base": 36.0,
-    "max_damage": 72,
+    "attack_base": 52.0,
+    "max_damage": 104,
+    "special_effects": [
+      "slashblade_addon:burst_drive"
+    ],
     "slash_art": "slashblade:void_slash",
     "sword_type": [
       "bewitched"

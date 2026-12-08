@@ -7,9 +7,8 @@
       "type": "slashblade:blade",
       "item": "slashblade:slashblade",
       "request": {
-        "proud_soul": 60000,
         "name": "slashblade_addon:moonlight_cherry",
-        "refine": 6
+        "proud_soul": 2000
       }
     },
     "A": {

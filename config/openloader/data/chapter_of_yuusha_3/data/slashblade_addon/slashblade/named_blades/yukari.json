@@ -1,23 +1,26 @@
 {
   "enchantments": [
     {
+      "id": "minecraft:sharpness",
+      "lvl": 20
+    },
+    {
       "id": "chapter_of_yuusha_3_core:magic_energy",
       "lvl": 5
     },
     {
-      "id": "minecraft:sharpness",
+      "id": "celestial_enchantments:born_in_shadow",
       "lvl": 5
-    },
-    {
-      "id": "elementalcombat:darkness_aspect",
-      "lvl": 1
     }
   ],
   "name": "slashblade_addon:yukari",
   "properties": {
     "attack_base": 34.0,
     "max_damage": 68,
-    "slash_art": "slashblade:wave_edge",
+    "slash_art": "slashblade_addon:lighting_swords",
+    "special_effects": [
+      "slashblade_addon:burst_drive"
+    ],
     "sword_type": [
       "none"
     ]

@@ -11,7 +11,7 @@
 	#if true, players will get the buffs from SE.
 	do_debuff_work = true
 	#Determines the difficulty of crafting blades
-	#ranging zero to ten.
-	#Range: 0 ~ 10
+	#ranging zero to infinity.
+	#Range: > 1
 	difficulty = 5
 

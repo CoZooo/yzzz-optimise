@@ -6,10 +6,7 @@
       "item": "slashblade:slashblade_bamboo"
     },
     "D": {
-      "item": "nethersdelight:propelpearl"
-    },
-    "E": {
-      "tag": "crockpot:parrot_eggs"
+      "item": "immortalers_delight:contains_tea_leisamboo"
     },
     "I": {
       "item": "eidolon:silver_ingot"
@@ -22,9 +19,9 @@
     }
   },
   "pattern": [
-    " EI",
-    "SBD",
-    "PS "
+    " DI",
+    "SBS",
+    "PD "
   ],
   "result": {
     "item": "slashblade:slashblade_silverbamboo",

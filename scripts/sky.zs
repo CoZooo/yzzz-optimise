@@ -24,6 +24,7 @@ craftingTable.addShapeless("malum.natural_quartz.sky", <item:malum:natural_quart
 craftingTable.addShapeless("aether.quicksoil.sky", <item:aether:quicksoil>, [<item:minecraft:sand>, <item:goety:philosophers_stone>.reuse()]);
 craftingTable.addShapeless("aquaculture.box.sky.1", <item:aquaculture:box>, [<item:majruszsaccessories:angler_trophy>.anyDamage(), <item:goety:philosophers_stone>.reuse()]);
 craftingTable.addShapeless("aquaculture.box.sky.2", <item:aquaculture:box>, [<item:majruszsaccessories:unbreakable_fishing_line>.anyDamage(), <item:goety:philosophers_stone>.reuse()]);
+craftingTable.addShapeless("crabbersdelight.can.sky", <item:crabbersdelight:can>, [<tag:items:forge:cooked_fishes>, <item:goety:philosophers_stone>.reuse()]);
 
 //
 craftingTable.removeByName("goety:psgold");

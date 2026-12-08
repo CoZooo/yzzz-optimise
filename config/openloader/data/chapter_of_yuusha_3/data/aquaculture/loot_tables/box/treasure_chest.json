@@ -8,25 +8,25 @@
           "type": "item",
           "name": "minecraft:iron_ingot",
           "entryName": "iron_ingot",
-          "weight": 40
+          "weight": 1
         },
         {
           "type": "item",
           "name": "minecraft:gold_ingot",
           "entryName": "gold_ingot",
-          "weight": 30
+          "weight": 1
         },
         {
           "type": "item",
           "name": "minecraft:diamond",
           "entryName": "diamond",
-          "weight": 15
+          "weight": 1
         },
         {
           "type": "item",
           "name": "minecraft:emerald",
           "entryName": "emerald",
-          "weight": 15
+          "weight": 1
         }
       ]
     }

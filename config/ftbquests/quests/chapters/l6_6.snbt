@@ -563,7 +563,11 @@
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
-			description: ["详看[树海化]章节中[奇异饰品]。"]
+			description: [
+				"在前期可较为容易获得的抗击退饰品。需10点击退抗性才能免疫击退。"
+				""
+				"&6详看[树海化]章节中[奇异饰品]。"
+			]
 			id: "4BD34FF4B89286C5"
 			rewards: [{
 				id: "313A78716D99C034"
@@ -576,7 +580,7 @@
 				item: "artifacts:steadfast_spikes"
 				type: "item"
 			}]
-			x: -26.5d
+			x: -25.5d
 			y: -31.5d
 		}
 		{
@@ -7017,6 +7021,7 @@
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
+			description: ["在前期可较为容易获得的抗击退饰品。需10点击退抗性才能免疫击退。"]
 			id: "06541744F6B0E6FC"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -7024,11 +7029,35 @@
 				table_id: 2805430797220875844L
 				type: "random"
 			}]
-			tasks: [{
-				id: "3CE4BA9B9C621659"
-				item: "moonstone:obsidianring"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "3CE4BA9B9C621659"
+					item: "moonstone:obsidianring"
+					type: "item"
+				}
+				{
+					id: "4CFEE3251A0D5416"
+					item: {
+						Count: 1
+						id: "confluence:cobalt_shield"
+						tag: {
+							itemModifier: "celestial_forge:magic_breath"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4E520626AC68D178"
+					item: {
+						Count: 1
+						id: "embers:dawnstone_mail"
+						tag: {
+							itemModifier: "celestial_forge:intrepid"
+						}
+					}
+					type: "item"
+				}
+			]
 			x: -24.5d
 			y: -31.5d
 		}
@@ -8266,7 +8295,6 @@
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
-			description: ["花精灵自然生成于在高度64层及以上的从林群系中。可消耗孢子花等材料在召唤祭坛中召唤。"]
 			id: "50872DD48B9530D3"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -8625,7 +8653,6 @@
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
-			description: ["花精灵自然生成于在高度64层及以上的从林群系中。可消耗孢子花等材料在召唤祭坛中召唤。"]
 			id: "60B7D0F86224C342"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -8942,7 +8969,7 @@
 				item: "enigmaticaddons:revival_leaf"
 				type: "item"
 			}]
-			x: -25.5d
+			x: -26.5d
 			y: -31.5d
 		}
 		{
@@ -9076,7 +9103,11 @@
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
-			description: ["饰品的加成数值描述有误，实际为100+血战加成/4，其为全伤害加成，但非近战伤害仅享受一半的加成。"]
+			description: [
+				"饰品的加成数值描述有误，实际为100+血战加成/4，其为全伤害加成，但非近战伤害仅享受一半的加成。"
+				""
+				"&6可与血战沙场之证联动加伤。"
+			]
 			id: "465E3AF53C61663F"
 			rewards: [{
 				exclude_from_claim_all: true

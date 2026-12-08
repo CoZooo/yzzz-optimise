@@ -4,7 +4,7 @@
   "category": "equipment",
   "key": {
     "A": {
-      "item": "slashblade:proudsoul_trapezohedron"
+      "item": "slashblade:proudsoul_crystal"
     },
     "B": {
       "item": "deep_aether:chromatic_aercloud"
@@ -18,29 +18,22 @@
     "E": {
       "item": "ancient_aether:valkyrum_sword"
     },
-    "Z": {
-      "item": "prinegorerouse:hercules"
-    },
     "X": {
-      "item": "prinegorerouse:erebus"
+      "item": "cataclysm:sandstorm_in_a_bottle"
     },
     "F": {
       "type": "slashblade:blade",
       "item": "slashblade:slashblade",
       "request": {
-        "name": "slashblade:yamato",
-        "sword_type": [
-          "broken",
-          "sealed"
-        ],
-        "proud_soul": 100000,
-        "refine": 10
+        "name": "slashblade:sange",
+        "proud_soul": 80000,
+        "refine": 8
       }
     }
   },
   "pattern": [
     "ABC",
-    "ZEX",
+    "XEX",
     "FDA"
   ],
   "result": {

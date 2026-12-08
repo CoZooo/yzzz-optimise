@@ -7,7 +7,7 @@
       "type": "slashblade:blade",
       "item": "slashblade:slashblade",
       "request": {
-        "name": "slashblade:sabigatana",
+        "name": "slashblade_addon:frosty_cherry",
         "proud_soul": 80000,
         "refine": 8
       }
@@ -23,12 +23,15 @@
     },
     "F": {
       "item": "yuusha:blood_bone_heart"
+    },
+    "G": {
+      "item": "yuusha:ice_blood"
     }
   },
   "pattern": [
     "DFC",
     "EBE",
-    "CFD"
+    "CGD"
   ],
   "result": {
     "item": "slashblade:slashblade"

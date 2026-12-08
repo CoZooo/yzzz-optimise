@@ -9,5 +9,5 @@
 
 	"block.hmag.ender_plasm_block": "末影血滴块",
   "enchantment.hmag.anti_air" : "空中杀手",
-  "enchantment.hmag.anti_air.desc" : "提高对空中生物的伤害。"
+  "enchantment.hmag.anti_air.desc" : "每级提高10%对在空中的生物的伤害。"
 }

@@ -658,6 +658,7 @@
 	{
 		"when": "onjoin",
 		"healthset": 175000,
+		"damageadd": 500,
 		"mob": ["stalwart_dungeons:nether_keeper"]
 	},
 	{
@@ -1124,7 +1125,15 @@
 		"damageset": 10500,
 		"knockbackresistanceset": 10,
 		"speedadd": 0.4,
-		"mob": ["goety:guardian_servant", "goety_cataclysm:deepling_brute_servant", "goety_cataclysm:deepling_priest_servant", "goety_cataclysm:deepling_warlock_servant"]
+		"mob": ["goety_cataclysm:deepling_brute_servant", "goety_cataclysm:deepling_priest_servant", "goety_cataclysm:deepling_warlock_servant"]
+	},
+	{
+		"when": "onjoin",
+		"healthset": 4750,
+		"damageset": 21000,
+		"knockbackresistanceset": 10,
+		"speedadd": 0.4,
+		"mob": ["goety:guardian_servant"]
 	},
 	{
 		"when": "onjoin",

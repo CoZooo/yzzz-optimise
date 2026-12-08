@@ -1,6 +1,6 @@
 {
 	"type": "apotheosis:attribute",
-	"attribute": "attributeslib:draw_speed",
+	"attribute": "attributeslib:crit_chance",
 	"operation": "ADDITION",
 	"values": {
 		"common": {

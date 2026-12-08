@@ -1,0 +1,39 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "too_many_bows:power_crystal"
+  },
+  "craftType": "forge",
+  "soulCost": 12000,
+  "duration": 5,
+  "ingredients": [
+    {
+      "item": "eidolon:shadow_gem"
+    },
+    {
+      "item": "eidolon:shadow_gem"
+    },
+    {
+      "item": "eidolon:shadow_gem"
+    },
+    {
+      "item": "eidolon:shadow_gem"
+    },
+    {
+      "item": "cataclysm:sandstorm_in_a_bottle"
+    },
+    {
+      "item": "cataclysm:sandstorm_in_a_bottle"
+    },
+    {
+      "item": "callfromthedepth_:soulingot"
+    },
+    {
+      "item": "callfromthedepth_:soulingot"
+    }
+  ],
+  "result": {
+    "item": "cataclysm:wrath_of_the_desert"
+  }
+}

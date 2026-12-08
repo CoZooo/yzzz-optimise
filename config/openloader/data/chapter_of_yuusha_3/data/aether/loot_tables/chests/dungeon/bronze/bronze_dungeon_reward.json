@@ -95,11 +95,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "aether:phoenix_bow",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
           "name": "aether:flaming_sword",
           "weight": 4
         },

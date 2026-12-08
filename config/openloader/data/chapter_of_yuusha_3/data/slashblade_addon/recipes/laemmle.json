@@ -7,28 +7,31 @@
       "type": "slashblade:blade",
       "item": "slashblade:slashblade",
       "request": {
+	    "name": "slashblade:yuzukitukumo",
         "proud_soul": 40000,
-		"name": "ak:spider",
         "refine": 4
       }
     },
     "G": {
-      "item": "cataclysm:essence_of_the_storm"
+      "item": "irons_spellbooks:energized_core"
     },
     "O": {
-      "item": "call_of_yucutan:jade_block"
+      "item": "malum:block_of_mnemonic_fragment"
     },
     "Q": {
       "item": "malum:block_of_auric_embers"
     },
     "X": {
-      "item": "endrem:guardian_eye"
+      "item": "call_of_yucutan:jade_block"
+    },
+    "N": {
+      "item": "call_of_yucutan:hematite_block"
     }
   },
   "pattern": [
     "XGO",
     "GBG",
-    "QGX"
+    "QGN"
   ],
   "result": {
     "item": "slashblade:slashblade"
