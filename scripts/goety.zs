@@ -229,58 +229,58 @@ import mods.jeitweaker.Jei;
 <item:goety:sword_focus>.addTooltip("\u00A76伤害较低，只有女仆法术战斗能使用");
 
 //近战类
-<item:goety:shockwave_focus>.addTooltip("\u00A72· 925 基础伤害");
+<item:goety:shockwave_focus>.addTooltip("\u00A72· 1100 基础伤害");
 <item:goety:shockwave_focus>.addTooltip("\u00A76伤害已大幅提升，右击立刻施法，冷却时间2.5秒，需放入魔杖施法");
 <item:goety:shockwave_focus>.addTooltip("\u00A7c该聚晶为无属性魔法类型伤害");
-<item:goety:thunderbolt_focus>.addTooltip("\u00A72· 925 基础伤害");
+<item:goety:thunderbolt_focus>.addTooltip("\u00A72· 1100 基础伤害");
 <item:goety:thunderbolt_focus>.addTooltip("\u00A76伤害已大幅提升，右击立刻施法，冷却时间2.5秒，需放入魔杖施法");
 <item:goety:thunderbolt_focus>.addTooltip("\u00A7c该聚晶为雷属性魔法类型伤害");
-<item:goety:discharge_focus>.addTooltip("\u00A72· 925 基础伤害");
+<item:goety:discharge_focus>.addTooltip("\u00A72· 1100 基础伤害");
 <item:goety:discharge_focus>.addTooltip("\u00A76伤害已大幅提升，右击立刻施法，冷却时间2.5秒，需放入魔杖施法");
 <item:goety:discharge_focus>.addTooltip("\u00A7c该聚晶为雷属性魔法类型伤害");
-<item:goety:frost_nova_focus>.addTooltip("\u00A72· 925 基础伤害");
+<item:goety:frost_nova_focus>.addTooltip("\u00A72· 1100 基础伤害");
 <item:goety:frost_nova_focus>.addTooltip("\u00A76伤害已大幅提升，右击立刻施法，冷却时间2.5秒，需放入魔杖施法");
 <item:goety:frost_nova_focus>.addTooltip("\u00A7c该聚晶为冰属性魔法类型伤害");
 
-<item:goety:monsoon_focus>.addTooltip("\u00A72· 925 基础伤害/段");
+<item:goety:monsoon_focus>.addTooltip("\u00A72· 1100 基础伤害/段");
 <item:goety:monsoon_focus>.addTooltip("\u00A76伤害已大幅提升，右击立刻施法，冷却时间3秒，需放入魔杖施法");
 <item:goety:monsoon_focus>.addTooltip("\u00A7c该聚晶为雷属性魔法类型伤害，属间接攻击");
 <item:goety:monsoon_focus>.addTooltip("\u00A7e会持续造成多段伤害");
 
-<item:goety:shocking_focus>.addTooltip("\u00A72· 385 基础伤害/段");
+<item:goety:shocking_focus>.addTooltip("\u00A72· 400 基础伤害/段");
 <item:goety:shocking_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导1秒后释放，冷却时间1秒，需放入魔杖施法");
 <item:goety:shocking_focus>.addTooltip("\u00A7c该聚晶为雷属性魔法类型伤害");
 
 //击杀释缚的鹿之精魂获得  远程类
-<item:goety:biting_focus>.addTooltip("\u00A72· 3525 基础伤害");
+<item:goety:biting_focus>.addTooltip("\u00A72· 4000 基础伤害");
 <item:goety:biting_focus>.addTooltip("\u00A76伤害已大幅提升，右击立刻施法，冷却时间6秒，需放入魔杖施法");
 <item:goety:biting_focus>.addTooltip("\u00A7c该聚晶为无属性魔法类型伤害");
 <item:goety:biting_focus>.addTooltip("\u00A73击杀释缚的鹿之精魂有几率获得");
-<item:goety:teeth_focus>.addTooltip("\u00A72· 3525 基础伤害");
+<item:goety:teeth_focus>.addTooltip("\u00A72· 4000 基础伤害");
 <item:goety:teeth_focus>.addTooltip("\u00A76伤害已大幅提升，右击立刻施法，冷却时间6秒，需放入魔杖施法");
 <item:goety:teeth_focus>.addTooltip("\u00A7c该聚晶为无属性魔法类型伤害");
 <item:goety:teeth_focus>.addTooltip("\u00A73击杀释缚的鹿之精魂有几率获得");
-<item:goety:soul_bolt_focus>.addTooltip("\u00A72· 3525 基础伤害");
+<item:goety:soul_bolt_focus>.addTooltip("\u00A72· 4000 基础伤害");
 <item:goety:soul_bolt_focus>.addTooltip("\u00A76伤害已大幅提升，右击立刻施法，冷却时间6秒，需放入魔杖施法");
 <item:goety:soul_bolt_focus>.addTooltip("\u00A7c该聚晶为无属性魔法类型伤害");
 <item:goety:soul_bolt_focus>.addTooltip("\u00A73击杀释缚的鹿之精魂有几率获得");
 <item:goety:soul_bolt_focus>.addTooltip("\u00A72该聚晶可享受“击中目标造成星裂效果”神化词条");
-<item:goety:soul_bolt_focus>.addTooltip("\u00A75无名魔杖可提升其伤害");
-<item:goety:iceology_focus>.addTooltip("\u00A72· 3525 基础伤害");
+<item:goety:soul_bolt_focus>.addTooltip("\u00A75无名魔杖施法可翻倍其基础伤害");
+<item:goety:iceology_focus>.addTooltip("\u00A72· 4000 基础伤害");
 <item:goety:iceology_focus>.addTooltip("\u00A76伤害已大幅提升，右击立刻施法，冷却时间6秒，需放入魔杖施法");
 <item:goety:iceology_focus>.addTooltip("\u00A7c该聚晶为冰属性魔法类型伤害");
 <item:goety:iceology_focus>.addTooltip("\u00A73击杀释缚的鹿之精魂有几率获得");
 <item:goety:iceology_focus>.addTooltip("\u00A75击中目标会给予目标震撼效果");
-<item:goety:electrocute_focus>.addTooltip("\u00A72· 3525 基础伤害");
+<item:goety:electrocute_focus>.addTooltip("\u00A72· 4000 基础伤害");
 <item:goety:electrocute_focus>.addTooltip("\u00A76伤害已大幅提升，右击立刻施法，冷却时间6秒，需放入魔杖施法");
 <item:goety:electrocute_focus>.addTooltip("\u00A7c该聚晶为雷属性魔法类型伤害");
 <item:goety:electrocute_focus>.addTooltip("\u00A73击杀释缚的鹿之精魂有几率获得");
-<item:goety:sonic_boom_focus>.addTooltip("\u00A72· 3525 基础伤害");
+<item:goety:sonic_boom_focus>.addTooltip("\u00A72· 4000 基础伤害");
 <item:goety:sonic_boom_focus>.addTooltip("\u00A76伤害已大幅提升，右击立刻施法，冷却时间6秒，需放入魔杖施法");
 <item:goety:sonic_boom_focus>.addTooltip("\u00A7c该聚晶为无属性魔法类型伤害");
 <item:goety:sonic_boom_focus>.addTooltip("\u00A73击杀释缚的鹿之精魂有几率获得");
 
-<item:goety:feast_focus>.addTooltip("\u00A72· 3525 基础伤害/段");
+<item:goety:feast_focus>.addTooltip("\u00A72· 4000 基础伤害/段");
 <item:goety:feast_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导4秒后释放，冷却时间0.5秒，需放入魔杖施法");
 <item:goety:feast_focus>.addTooltip("\u00A7c该聚晶为无属性魔法类型伤害");
 <item:goety:feast_focus>.addTooltip("\u00A7e持续施法期间会有多段伤害");
@@ -292,46 +292,40 @@ import mods.jeitweaker.Jei;
 <item:goety:quaking_focus>.addTooltip("\u00A73请勿使用地卜魔杖施法，有特性会导致伤害降低");
 
 //击杀永恒苦痛之灵获得
-<item:goety:poison_dart_focus>.addTooltip("\u00A72· 2525 基础伤害");
+<item:goety:poison_dart_focus>.addTooltip("\u00A72· 25000 基础伤害");
 <item:goety:poison_dart_focus>.addTooltip("\u00A76伤害已大幅提升，右击立刻施法，冷却时间6秒，需放入魔杖施法");
-<item:goety:poison_dart_focus>.addTooltip("\u00A7c该聚晶为毒类型伤害，额外可享受投射物等伤害加成");
+<item:goety:poison_dart_focus>.addTooltip("\u00A7c该聚晶为毒类型伤害，额外享受部分特殊伤害加成");
 <item:goety:poison_dart_focus>.addTooltip("\u00A7e部分生物会免疫毒类型伤害");
 <item:goety:poison_dart_focus>.addTooltip("\u00A73击杀永恒苦痛之灵有几率获得");
 <item:goety:poison_dart_focus>.addTooltip("\u00A75该聚晶可享受“击中目标造成星裂效果”神化词条");
-<item:goety:ice_spike_focus>.addTooltip("\u00A72· 750 基础伤害");
+<item:goety:ice_spike_focus>.addTooltip("\u00A72· 4500 基础伤害");
 <item:goety:ice_spike_focus>.addTooltip("\u00A76伤害已大幅提升，右击立刻施法，冷却时间6秒，需放入魔杖施法");
-<item:goety:ice_spike_focus>.addTooltip("\u00A7c该聚晶为冰属性魔法类型伤害，额外可享受投射物等伤害加成");
+<item:goety:ice_spike_focus>.addTooltip("\u00A7c该聚晶为冰属性魔法类型伤害，额外享受部分特殊伤害加成");
 <item:goety:ice_spike_focus>.addTooltip("\u00A7e同时穿戴熔火箭袋会导致该聚晶无法造成伤害");
 <item:goety:ice_spike_focus>.addTooltip("\u00A73击杀永恒苦痛之灵有几率获得");
 <item:goety:ice_spike_focus>.addTooltip("\u00A75该聚晶可享受“击中目标造成星裂效果”神化词条");
-<item:goety:fireball_focus>.addTooltip("\u00A72· 225 基础伤害");
+<item:goety:fireball_focus>.addTooltip("\u00A72· 3500 基础伤害");
 <item:goety:fireball_focus>.addTooltip("\u00A76伤害已大幅提升，右击立刻施法，冷却时间6秒，需放入魔杖施法");
-<item:goety:fireball_focus>.addTooltip("\u00A7c该聚晶为火属性伤害，额外可享受投射物等伤害加成");
+<item:goety:fireball_focus>.addTooltip("\u00A7c该聚晶为火属性伤害，额外享受部分特殊伤害加成");
 <item:goety:fireball_focus>.addTooltip("\u00A73击杀永恒苦痛之灵有几率获得");
 <item:goety:fireball_focus>.addTooltip("\u00A75该聚晶可享受“击中目标造成星裂效果”神化词条");
-<item:goety:wither_skull_focus>.addTooltip("\u00A72· 2525 基础伤害");
+<item:goety:wither_skull_focus>.addTooltip("\u00A72· 4500 基础伤害");
 <item:goety:wither_skull_focus>.addTooltip("\u00A76伤害已大幅提升，右击立刻施法，冷却时间6秒，需放入魔杖施法");
-<item:goety:wither_skull_focus>.addTooltip("\u00A7c该聚晶为凋零类型伤害，额外可享受投射物等伤害加成");
+<item:goety:wither_skull_focus>.addTooltip("\u00A7c该聚晶为凋零类型伤害，额外享受部分特殊伤害加成");
 <item:goety:wither_skull_focus>.addTooltip("\u00A73击杀永恒苦痛之灵有几率获得");
 <item:goety:wither_skull_focus>.addTooltip("\u00A75该聚晶可享受“击中目标造成星裂效果”神化词条");
 <item:goety:wither_skull_focus>.addTooltip("\u00A7e女仆使用会破坏方块");
 
-<item:goety:blizzard_focus>.addTooltip("\u00A72· 750 基础伤害/发");
+<item:goety:blizzard_focus>.addTooltip("\u00A72· 4500 基础伤害/发");
 <item:goety:blizzard_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导4秒后持续施法释放，冷却时间4秒，需放入魔杖施法");
-<item:goety:blizzard_focus>.addTooltip("\u00A7c该聚晶伤害额外可享受投射物等伤害加成，不能无视弹射物免疫");
+<item:goety:blizzard_focus>.addTooltip("\u00A7c该聚晶伤害额外享受部分特殊伤害加成，不能无视弹射物免疫");
 <item:goety:blizzard_focus>.addTooltip("\u00A7e同时穿戴熔火箭袋会导致该聚晶无法造成伤害");
 <item:goety:blizzard_focus>.addTooltip("\u00A75该聚晶可享受“击中目标造成星裂效果”神化词条");
-<item:goety:bombardment_focus>.addTooltip("\u00A72· 455 基础伤害/发");
+<item:goety:bombardment_focus>.addTooltip("\u00A72· 3500 基础伤害/发");
 <item:goety:bombardment_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导2秒后释放，冷却时间2秒，需放入魔杖施法");
-<item:goety:bombardment_focus>.addTooltip("\u00A7c该聚晶为火属性伤害，额外可享受投射物等伤害加成");
+<item:goety:bombardment_focus>.addTooltip("\u00A7c该聚晶为火属性伤害，额外享受部分特殊伤害加成");
 <item:goety:bombardment_focus>.addTooltip("\u00A75该聚晶可享受“击中目标造成星裂效果”神化词条");
-<item:goety:bombardment_focus>.addTooltip("\u00A7e下界魔杖可提升伤害，下界长袍可让其无视火焰免疫");
-
-<item:goety:lavaball_focus>.addTooltip("\u00A72· 300 基础伤害");
-<item:goety:lavaball_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导0.5秒后释放，冷却时间1.5秒，需放入魔杖施法");
-<item:goety:lavaball_focus>.addTooltip("\u00A7c该聚晶为火属性伤害，额外可享受投射物等伤害加成");
-<item:goety:lavaball_focus>.addTooltip("\u00A75该聚晶可享受“击中目标造成星裂效果”神化词条");
-<item:goety:lavaball_focus>.addTooltip("\u00A73可通过制作获得");
+<item:goety:bombardment_focus>.addTooltip("\u00A7e下界魔杖可提升伤害，需下界长袍让其无视火焰免疫");
 
 <item:goety:ghost_fire_focus>.addTooltip("\u00A72· 2 非玩家伤害");
 <item:goety:ghost_fire_focus>.addTooltip("\u00A76需按住右键引导0.5秒后释放，冷却时间1秒，需放入魔杖施法");
@@ -358,19 +352,25 @@ import mods.jeitweaker.Jei;
 <item:goety:ice_storm_focus>.addTooltip("\u00A7c该聚晶为冰属性魔法类型伤害，攻击时可造成多段伤害");
 <item:goety:ice_storm_focus>.addTooltip("\u00A73可通过制作获得");
 
-<item:goety:meteor_shower_focus>.addTooltip("\u00A72· 250 基础伤害/段");
+<item:goety:meteor_shower_focus>.addTooltip("\u00A72· 450 基础伤害/段");
 <item:goety:meteor_shower_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导0.5秒后释放，冷却时间0.5秒，需放入魔杖施法");
-<item:goety:meteor_shower_focus>.addTooltip("\u00A7c该聚晶为火属性伤害，额外可享受投射物等伤害加成");
+<item:goety:meteor_shower_focus>.addTooltip("\u00A7c该聚晶为火属性伤害，额外享受部分特殊伤害加成");
 <item:goety:meteor_shower_focus>.addTooltip("\u00A7e释放时可持续造成多段攻击");
 <item:goety:meteor_shower_focus>.addTooltip("\u00A73可通过制作获得");
 
-<item:goety:charge_focus>.addTooltip("\u00A72· 450 基础伤害");
+<item:goety:lavaball_focus>.addTooltip("\u00A72· 450 基础伤害");
+<item:goety:lavaball_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导0.5秒后释放，冷却时间1.5秒，需放入魔杖施法");
+<item:goety:lavaball_focus>.addTooltip("\u00A7c该聚晶为火属性伤害，额外享受部分特殊伤害加成");
+<item:goety:lavaball_focus>.addTooltip("\u00A75该聚晶可享受“击中目标造成星裂效果”神化词条");
+<item:goety:lavaball_focus>.addTooltip("\u00A73可通过制作获得");
+
+<item:goety:charge_focus>.addTooltip("\u00A72· 650 基础伤害");
 <item:goety:charge_focus>.addTooltip("\u00A76伤害已大幅提升，右击立刻施法，冷却时间1秒，需放入魔杖施法");
 <item:goety:charge_focus>.addTooltip("\u00A7e该聚晶的右击充能范围享受实体范围加成");
 <item:goety:charge_focus>.addTooltip("\u00A7c该聚晶为雷属性魔法类型伤害");
 <item:goety:charge_focus>.addTooltip("\u00A73可通过制作获得");
 
-<item:goety:lightning_focus>.addTooltip("\u00A72· 285 基础伤害");
+<item:goety:lightning_focus>.addTooltip("\u00A72· 350 基础伤害");
 <item:goety:lightning_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导0.5秒后释放，冷却时间1秒，需放入魔杖施法");
 <item:goety:lightning_focus>.addTooltip("\u00A7c该聚晶为雷属性魔法类型伤害");
 <item:goety:lightning_focus>.addTooltip("\u00A7e有几率额外附加一次感电伤害");
@@ -386,13 +386,13 @@ import mods.jeitweaker.Jei;
 <item:goety:eruption_focus>.addTooltip("\u00A7c该聚晶为火属性类型伤害");
 <item:goety:eruption_focus>.addTooltip("\u00A73可通过制作获得");
 
-<item:goety:rupture_focus>.addTooltip("\u00A72· 25000 基础伤害/段");
-<item:goety:rupture_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导48秒后释放，冷却时间48秒，需放入魔杖施法");
+<item:goety:rupture_focus>.addTooltip("\u00A72· 100000 基础伤害/段");
+<item:goety:rupture_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导10秒后释放，冷却时间240秒，需放入魔杖施法");
 <item:goety:rupture_focus>.addTooltip("\u00A75该聚晶无法享受“击中目标造成星裂效果”神化词条");
 <item:goety:rupture_focus>.addTooltip("\u00A7c该聚晶为无属性魔法类型伤害");
 <item:goety:rupture_focus>.addTooltip("\u00A73可通过制作获得");
 
-<item:goety:hail_focus>.addTooltip("\u00A72· 1535 非玩家伤害/段");
+<item:goety:hail_focus>.addTooltip("\u00A72· 1800 非玩家伤害/段");
 <item:goety:hail_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导0.5秒后释放，冷却时间4秒，需放入魔杖施法");
 <item:goety:hail_focus>.addTooltip("\u00A73可通过制作获得");
 
@@ -427,31 +427,31 @@ import mods.jeitweaker.Jei;
 <item:goety:wind_blast_focus>.addTooltip("\u00A7e开启袭击宝藏袋有几率获得");
 <item:goety:arrow_rain_focus>.addTooltip("\u00A72· 10 基础伤害/发");
 <item:goety:arrow_rain_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导2秒后持续施法，冷却时间2秒，需放入魔杖施法");
-<item:goety:arrow_rain_focus>.addTooltip("\u00A7c该聚晶伤害可享受投射物等伤害加成，不享受魔能加成");
+<item:goety:arrow_rain_focus>.addTooltip("\u00A7c该聚晶伤害可享受部分特殊伤害加成，不享受魔能加成");
 <item:goety:arrow_rain_focus>.addTooltip("\u00A7e同时穿戴熔火箭袋会导致该聚晶无法造成伤害");
 <item:goety:arrow_rain_focus>.addTooltip("\u00A75该聚晶可享受“击中目标造成星裂效果”神化词条");
 
-<item:goety:bubble_stream_focus>.addTooltip("\u00A72· 635 非玩家伤害");
+<item:goety:bubble_stream_focus>.addTooltip("\u00A72· 750 非玩家伤害");
 <item:goety:bubble_stream_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键持续施法释放，冷却时间2秒，需放入魔杖施法");
 <item:goety:bubble_stream_focus>.addTooltip("\u00A7e造成伤害不属于玩家伤害");
 <item:goety:bubble_stream_focus>.addTooltip("\u00A7c该聚晶为水属性魔法类型伤害");
 
-<item:goety:bouncy_bubble_focus>.addTooltip("\u00A72· 9250 基础伤害");
+<item:goety:bouncy_bubble_focus>.addTooltip("\u00A72· 50000 基础伤害");
 <item:goety:bouncy_bubble_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导1秒后持续施法，冷却时间1秒，需放入魔杖施法");
 <item:goety:bouncy_bubble_focus>.addTooltip("\u00A75该聚晶不能享受“击中目标造成星裂效果”神化词条");
 <item:goety:bouncy_bubble_focus>.addTooltip("\u00A7c该聚晶为水属性魔法类型伤害");
 <item:goety:bouncy_bubble_focus>.addTooltip("\u00A73深渊魔杖：单次施法后改为一次召唤两个弹力泡泡，而不是一个");
-<item:goety:steaming_focus>.addTooltip("\u00A72· 9250 基础伤害");
+<item:goety:steaming_focus>.addTooltip("\u00A72· 50000 基础伤害");
 <item:goety:steaming_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导1秒后持续施法，冷却时间1秒，需放入魔杖施法");
 <item:goety:steaming_focus>.addTooltip("\u00A75该聚晶可享受“击中目标造成星裂效果”神化词条");
 <item:goety:steaming_focus>.addTooltip("\u00A7c该聚晶为水属性魔法类型伤害");
 <item:goety:steaming_focus>.addTooltip("\u00A73深渊魔杖：允许你连续发射更多蒸汽泵弹，对总伤提升巨大");
 
-<item:goety:prisma_beam_focus>.addTooltip("\u00A72· 650 基础伤害");
+<item:goety:prisma_beam_focus>.addTooltip("\u00A72· 3000 基础伤害");
 <item:goety:prisma_beam_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导0.5秒后释放，冷却时间0.5秒，需放入魔杖施法");
-<item:goety:prisma_beam_focus>.addTooltip("\u00A7c该聚晶为水属性魔法物理类型伤害，同时附加额外不同的伤害类型");
+<item:goety:prisma_beam_focus>.addTooltip("\u00A7c该聚晶为水属性魔法类型伤害，同时附加额外的物理伤害");
 <item:goety:prisma_beam_focus>.addTooltip("\u00A7e可配合寻位眼镜进行锁定生物");
-<item:goety:tidal_focus>.addTooltip("\u00A72· 525 基础伤害");
+<item:goety:tidal_focus>.addTooltip("\u00A72· 1800 基础伤害");
 <item:goety:tidal_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导1秒后释放，冷却时间1秒，需放入魔杖施法");
 <item:goety:tidal_focus>.addTooltip("\u00A7c该聚晶为水属性魔法类型伤害");
 <item:goety:tidal_focus>.addTooltip("\u00A7e用深渊魔杖施法时会一次释放3道潮汐波");
@@ -461,9 +461,9 @@ import mods.jeitweaker.Jei;
 <item:goety:bolting_focus>.addTooltip("\u00A7c该聚晶为雷属性魔法类型伤害");
 <item:goety:bolting_focus>.addTooltip("\u00A7e使用风暴魔杖时在冲刺时和到达终点时会分别造成一段伤害");
 
-<item:goety:blossoming_focus>.addTooltip("\u00A72· 2100 基础伤害/段");
+<item:goety:blossoming_focus>.addTooltip("\u00A72· 4000 基础伤害/段");
 <item:goety:blossoming_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导1秒后释放，冷却时间1秒，需放入魔杖施法");
-<item:goety:blossoming_focus>.addTooltip("\u00A7e投掷和后续会分别造成一段伤害");
+<item:goety:blossoming_focus>.addTooltip("\u00A7e投掷和后续会分别造成一段伤害，荒野魔杖可增大二段范围");
 <item:goety:blossoming_focus>.addTooltip("\u00A7c该聚晶为草属性类型伤害");
 
 <item:goety:skull_focus>.addTooltip("\u00A72· 250 基础伤害");
@@ -474,9 +474,9 @@ import mods.jeitweaker.Jei;
 <item:goety:killing_focus>.addTooltip("\u00A76需按住右键引导0.5秒后释放，冷却时间0.5秒，需放入魔杖施法");
 <item:goety:killing_focus>.addTooltip("\u00A7c造成的伤害会被抗性减伤，且不享受任何加成");
 
-<item:goety:trident_storm_focus>.addTooltip("\u00A72· 50000 基础伤害/段");
+<item:goety:trident_storm_focus>.addTooltip("\u00A72· 400000 基础伤害/段");
 <item:goety:trident_storm_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导5秒后释放，需放入魔杖施法");
-<item:goety:trident_storm_focus>.addTooltip("\u00A7e可以造成多段伤害");
+<item:goety:trident_storm_focus>.addTooltip("\u00A7e深渊魔杖可提升其作用范围");
 
 <item:goety:empty_focus>.addTooltip("\u00A7e可通过考古骨头右击转变的可疑沙砾几率获得");
 <item:goety:empty_focus>.addTooltip("\u00A76也可通过牧师悬赏获得");

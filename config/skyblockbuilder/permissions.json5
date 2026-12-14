@@ -30,7 +30,7 @@
     "home": true,
     
     // Cooldown in ticks for teleporting back home. [default: 3600 = 3min]
-    "homeCooldown": 3600,
+    "homeCooldown": 1200,
     
     // Should fall damage be removed when teleporting? [default: false]
     "noFallDamage": false,
@@ -42,7 +42,7 @@
     "spawn": true,
     
     // Cooldown in ticks for teleporting to spawn. [default: 3600 = 3min]
-    "spawnCooldown": 3600,
+    "spawnCooldown": 1200,
     
     // Dimensions in this list are not allowed for executing teleportation commands. Inverted behaviour if you set "allow_list" to true.
     // This is a resource list. See https://moddingx.org/libx/org/moddingx/libx/util/data/ResourceList.html#use_resource_lists_in_configs
@@ -52,6 +52,6 @@
     },
     
     // Cooldown in ticks for visiting other islands. [default: 3600 = 3min]
-    "visitCooldown": 3600
+    "visitCooldown": 1200
   }
 }

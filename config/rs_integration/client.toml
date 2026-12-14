@@ -132,7 +132,7 @@
 [autoEat]
 	#展开自动进食菜单
 	#记住自动进食菜单是否展开。
-	menuExpanded = false
+	menuExpanded = true
 
 #JEI 标记
 [jeiOverlay]

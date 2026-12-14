@@ -1,0 +1,269 @@
+
+[aphasia_punctuation]
+	#饰品最多可放入的法术书/连招套组数量，范围：1-8，默认：4
+	#Range: 1 ~ 8
+	maxSpellbookSlots = 4
+	#起手后未释放下一道法术的断章超时秒数，范围：1.0-60.0，默认：6.0
+	#Range: 1.0 ~ 60.0
+	comboTimeoutSeconds = 6.0
+	#【成章】放完最后一道法术时，整套法术冷却之和的结算倍率，范围：0.05-5.0，默认：0.5（50%）
+	#Range: 0.05 ~ 5.0
+	completeComboCooldownMultiplier = 0.5
+	#【断章】超时未续词或中途切换连招时，整套法术冷却之和的结算倍率，范围：0.05-5.0，默认：1.0（100%）
+	#Range: 0.05 ~ 5.0
+	breakComboCooldownMultiplier = 1.0
+	#连招共用冷却最大上限（tick），范围：200-72000，默认：12000
+	#Range: 200 ~ 72000
+	maxGlobalCooldownTicks = 12000
+	#【！抢咏】仅对吟唱法术生效，瞬发时的冷却倍率，默认：2.0（+100%）
+	#Range: 1.0 ~ 10.0
+	bangCooldownMultiplier = 2.0
+	#【？略读】弹道自动追踪时的伤害降低比例，默认：0.25（-25%）
+	#Range: 0.0 ~ 0.95
+	questionDamagePenalty = 0.25
+	#【？略读】弹道飞行速度降低比例，默认：0.15（-15%）
+	#Range: 0.0 ~ 0.8
+	questionSpeedPenalty = 0.15
+	#【？略读】弹道自动追踪最大索敌半径（格），默认：28.0
+	#Range: 4.0 ~ 64.0
+	questionHomingRange = 28.0
+	#【？略读】弹道每 tick 朝目标转向速率（0.05-1.0），默认：0.26
+	#Range: 0.05 ~ 1.0
+	questionHomingTurnRate = 0.26
+	#【……蓄咏】额外提升的法术等级，默认：2
+	#Range: 0 ~ 10
+	ellipsisBonusSpellLevel = 2
+	#【……蓄咏】伤害与治疗提高比例，默认：0.35（+35%）
+	#Range: 0.0 ~ 5.0
+	ellipsisPowerBonus = 0.35
+	#【……蓄咏】吟唱法术的吟唱时间倍率，默认：2.0（+100%）
+	#Range: 1.0 ~ 10.0
+	ellipsisCastTimeMultiplier = 2.0
+	#【……蓄咏】瞬发法术转为吟唱时的时长（tick，20 tick = 1 秒），默认：20
+	#Range: 1 ~ 200
+	ellipsisInstantCastTicks = 20
+	#【……蓄咏】法力消耗提高比例，默认：0.30（+30%）
+	#Range: 0.0 ~ 5.0
+	ellipsisManaPenalty = 0.3
+	#【《》典引】不消耗法力，每消耗 10% 最大法力的原法力所扣除的最大生命比例，默认：0.04（4%）
+	#Range: 0.0 ~ 0.5
+	bookquoteHpPer10PctMaxMana = 0.04
+	#【《》典引】单次血祭扣除的最大生命上限比例，默认：0.45（45%）
+	#Range: 0.0 ~ 1.0
+	bookquoteMaxHpCostRatio = 0.45
+	#【《》典引】此法术冷却倍率，默认：1.3（+30%）
+	#Range: 1.0 ~ 10.0
+	bookquoteCooldownMultiplier = 1.3
+	#【“”复诵】自动再放一次的延迟（tick），默认：10（0.5 秒）
+	#Range: 1 ~ 60
+	quoteEchoDelayTicks = 10
+	#【“”复诵】复诵一击保留的伤害与治疗倍率，默认：0.60（60%）
+	#Range: 0.05 ~ 2.0
+	quoteEchoPowerMultiplier = 0.6
+	#【“”复诵】本体施放的法力消耗倍率，默认：1.8（+80%）
+	#Range: 1.0 ~ 5.0
+	quoteManaMultiplier = 1.8
+	#【“”复诵】此法术冷却倍率，默认：1.8（+80%）
+	#Range: 1.0 ~ 10.0
+	quoteCooldownMultiplier = 1.8
+	#【：引语】此法术伤害与治疗降低比例，默认：0.60（-60%）
+	#Range: 0.0 ~ 0.99
+	colonSelfPenalty = 0.6
+	#【：引语】下一道法术伤害与治疗加成比例，默认：0.45（+45%）
+	#Range: 0.0 ~ 5.0
+	colonNextBonus = 0.45
+	#【：引语】下一道法术吟唱时间缩减比例，默认：0.30（-30%）
+	#Range: 0.0 ~ 0.95
+	colonNextCastTimeReduction = 0.3
+	#【、连珠】压缩后的下一道法术续词限时（秒），默认：2.0
+	#Range: 0.5 ~ 20.0
+	pauseTimeoutSeconds = 2.0
+	#【、连珠】限时内接出下一道法术时返还两次施法合计法力的比例，默认：0.35（35%）
+	#Range: 0.0 ~ 1.0
+	pauseManaRefundRatio = 0.35
+	#【、连珠】限时接出下一道法术时赋予的额外法术等级，默认：1
+	#Range: 0 ~ 10
+	pauseNextBonusLevel = 1
+	#【——删节】削减下一道法术冷却的比例，默认：0.50（-50%）
+	#Range: 0.0 ~ 0.95
+	dashNextCooldownReduction = 0.5
+	#【——删节】下一道法术的法力消耗倍率，默认：2.0（+100%）
+	#Range: 1.0 ~ 5.0
+	dashNextManaMultiplier = 2.0
+	#【——删节】施放下一道法术后自身易伤持续时长（tick），默认：80（4 秒）
+	#Range: 0 ~ 600
+	dashVulnerabilityDurationTicks = 80
+	#【——删节】易伤期间受到的伤害提高比例，默认：0.20（+20%）
+	#Range: 0.0 ~ 3.0
+	dashVulnerabilityBonus = 0.2
+	#【；转承】回复的最大法力比例，默认：0.20（20%）
+	#Range: 0.0 ~ 1.0
+	semiManaRestoreRatio = 0.2
+	#【；转承】后续所有法术伤害与治疗提高比例，默认：0.15（+15%）
+	#Range: 0.0 ~ 3.0
+	semiSecondHalfBonus = 0.15
+	#【；转承】此法术伤害与治疗降低比例，默认：0.50（-50%）
+	#Range: 0.0 ~ 0.99
+	semiSelfPenalty = 0.5
+	#【；转承】此法术冷却倍率，默认：1.5（+50%）
+	#Range: 1.0 ~ 10.0
+	semiSelfCooldownMultiplier = 1.5
+	#【；转承】连招总冷却额外提高比例，默认：0.15（+15%）
+	#Range: 0.0 ~ 3.0
+	semiComboCooldownPenalty = 0.15
+	#【。落款】此前每施放 1 道法术赋予的伤害与治疗加成比例，默认：0.12（+12%）
+	#Range: 0.0 ~ 2.0
+	periodBonusPerPrevStep = 0.12
+	#【。落款】前置叠层伤害与治疗加成上限，默认：0.60（+60%）
+	#Range: 0.0 ~ 5.0
+	periodMaxBonus = 0.6
+	#【。落款】成章时连招总冷却缩减比例，默认：0.15（-15%）
+	#Range: 0.0 ~ 0.9
+	periodCompleteCooldownRefund = 0.15
+	#【。落款】断章时连招总冷却额外提高比例，默认：0.35（+35%）
+	#Range: 0.0 ~ 5.0
+	periodBreakCooldownPenalty = 0.35
+	#【。落款】断章时的沉默时长（tick），默认：40（2 秒）
+	#Range: 0 ~ 400
+	periodBreakSilenceTicks = 40
+	#【，换气】施放后获得减伤护体的持续时长（tick），默认：60（3 秒）
+	#Range: 0 ~ 600
+	commaShieldDurationTicks = 60
+	#【，换气】护体期间受到的伤害降低比例，默认：0.35（-35%）
+	#Range: 0.0 ~ 0.9
+	commaDamageReduction = 0.35
+	#【，换气】此法术冷却倍率，默认：1.4（+40%）
+	#Range: 1.0 ~ 10.0
+	commaCooldownMultiplier = 1.4
+	#【，换气】下一道法术伤害与治疗降低比例，默认：0.20（-20%）
+	#Range: 0.0 ~ 0.95
+	commaNextPenalty = 0.2
+	#【（）旁注】此法术冷却缩减比例，默认：0.75（-75%）
+	#Range: 0.0 ~ 1.0
+	parenCooldownReduction = 0.75
+	#【（）旁注】此法术伤害与治疗降低比例，默认：0.70（-70%）
+	#Range: 0.0 ~ 0.99
+	parenSelfPenalty = 0.7
+	#【（）旁注】此法术法力消耗提高比例，默认：0.50（+50%）
+	#Range: 0.0 ~ 5.0
+	parenManaPenalty = 0.5
+	#【—联词】合并施放下一道法术的延迟（tick），默认：0（与本道法术同时释放）
+	#Range: 0 ~ 60
+	hyphenDelayTicks = 0
+	#【—联词】合并扣除两道法术合计法力时的额外消耗比例，默认：0.40（+40%）
+	#Range: 0.0 ~ 5.0
+	hyphenManaPenalty = 0.4
+	#【—联词】合并两道法术各自的伤害与治疗降低比例，默认：0.20（-20%）
+	#Range: 0.0 ~ 0.95
+	hyphenDamagePenalty = 0.2
+	#【·异韵】下一道为不同学派时赋予下一道法术的伤害与治疗加成，默认：0.40（+40%）
+	#Range: 0.0 ~ 5.0
+	interpunctDiffBonus = 0.4
+	#【·异韵】下一道为不同学派时此法术的冷却缩减比例，默认：0.30（-30%）
+	#Range: 0.0 ~ 0.95
+	interpunctDiffCooldownReduction = 0.3
+	#【·异韵】下一道为同学派时两道法术的伤害与治疗降低比例，默认：0.25（-25%）
+	#Range: 0.0 ~ 0.95
+	interpunctSamePenalty = 0.25
+	#【·异韵】下一道为同学派时此法术的冷却提高比例，默认：0.30（+30%）
+	#Range: 0.0 ~ 5.0
+	interpunctSameCooldownPenalty = 0.3
+	#【·异韵】下一道为不同学派时，是否无视元素战斗（ElementalCombat）的抗性减伤与元素吸收，默认：true
+	interpunctBypassElementalResist = true
+	#【/断锋】目标每损失 10% 生命赋予此法术的伤害加成比例，默认：0.08（+8%）
+	#Range: 0.0 ~ 1.0
+	slashBonusPer10MissingHp = 0.08
+	#【/断锋】斩杀伤害加成上限，默认：0.64（+64%）
+	#Range: 0.0 ~ 5.0
+	slashMaxBonus = 0.64
+	#【/断锋】高于该生命比例的目标会触发伤害降低，默认：0.70（70%）
+	#Range: 0.0 ~ 1.0
+	slashHighHpThreshold = 0.7
+	#【/断锋】对高生命目标的伤害降低比例，默认：0.30（-30%）
+	#Range: 0.0 ~ 0.95
+	slashHighHpPenalty = 0.3
+	#【/断锋】此法术冷却提高比例，默认：0.25（+25%）
+	#Range: 0.0 ~ 5.0
+	slashCooldownPenalty = 0.25
+	#【/断锋】目标低于该生命比例时无视强敌（Champions）的适应/抑制减伤与护盾（设 0 关闭），默认：0.35（35%）
+	#Range: 0.0 ~ 1.0
+	slashChampionBypassThreshold = 0.35
+
+	#各标点可放位置（ANY=任意, NOT_LAST=非末格, MIDDLE_ONLY=仅中段, LAST_ONLY=仅末格）与每套限 1 限制
+	[aphasia_punctuation.mark_rules]
+		#【！】可放位置规则，默认：ANY
+		#Allowed Values: ANY, NOT_LAST, MIDDLE_ONLY, LAST_ONLY
+		bangPositionRule = "ANY"
+		#【！】是否每套连招限放 1 枚，默认：false
+		bangUniquePerCombo = false
+		#【？】可放位置规则，默认：ANY
+		#Allowed Values: ANY, NOT_LAST, MIDDLE_ONLY, LAST_ONLY
+		questionPositionRule = "ANY"
+		#【？】是否每套连招限放 1 枚，默认：false
+		questionUniquePerCombo = false
+		#【……】可放位置规则，默认：ANY
+		#Allowed Values: ANY, NOT_LAST, MIDDLE_ONLY, LAST_ONLY
+		ellipsisPositionRule = "ANY"
+		#【……】是否每套连招限放 1 枚，默认：false
+		ellipsisUniquePerCombo = false
+		#【《》】可放位置规则，默认：ANY
+		#Allowed Values: ANY, NOT_LAST, MIDDLE_ONLY, LAST_ONLY
+		bookquotePositionRule = "ANY"
+		#【《》】是否每套连招限放 1 枚，默认：true
+		bookquoteUniquePerCombo = true
+		#【“”】可放位置规则，默认：ANY
+		#Allowed Values: ANY, NOT_LAST, MIDDLE_ONLY, LAST_ONLY
+		quotePositionRule = "ANY"
+		#【“”】是否每套连招限放 1 枚，默认：true
+		quoteUniquePerCombo = true
+		#【：】可放位置规则，默认：NOT_LAST
+		#Allowed Values: ANY, NOT_LAST, MIDDLE_ONLY, LAST_ONLY
+		colonPositionRule = "NOT_LAST"
+		#【：】是否每套连招限放 1 枚，默认：false
+		colonUniquePerCombo = false
+		#【、】可放位置规则，默认：NOT_LAST
+		#Allowed Values: ANY, NOT_LAST, MIDDLE_ONLY, LAST_ONLY
+		pausePositionRule = "NOT_LAST"
+		#【、】是否每套连招限放 1 枚，默认：false
+		pauseUniquePerCombo = false
+		#【——】可放位置规则，默认：NOT_LAST
+		#Allowed Values: ANY, NOT_LAST, MIDDLE_ONLY, LAST_ONLY
+		dashPositionRule = "NOT_LAST"
+		#【——】是否每套连招限放 1 枚，默认：true
+		dashUniquePerCombo = true
+		#【；】可放位置规则，默认：MIDDLE_ONLY
+		#Allowed Values: ANY, NOT_LAST, MIDDLE_ONLY, LAST_ONLY
+		semiPositionRule = "MIDDLE_ONLY"
+		#【；】是否每套连招限放 1 枚，默认：true
+		semiUniquePerCombo = true
+		#【。】可放位置规则，默认：LAST_ONLY
+		#Allowed Values: ANY, NOT_LAST, MIDDLE_ONLY, LAST_ONLY
+		periodPositionRule = "LAST_ONLY"
+		#【。】是否每套连招限放 1 枚，默认：false
+		periodUniquePerCombo = false
+		#【，】可放位置规则，默认：NOT_LAST
+		#Allowed Values: ANY, NOT_LAST, MIDDLE_ONLY, LAST_ONLY
+		commaPositionRule = "NOT_LAST"
+		#【，】是否每套连招限放 1 枚，默认：true
+		commaUniquePerCombo = true
+		#【（）】可放位置规则，默认：ANY
+		#Allowed Values: ANY, NOT_LAST, MIDDLE_ONLY, LAST_ONLY
+		parenPositionRule = "ANY"
+		#【（）】是否每套连招限放 1 枚，默认：true
+		parenUniquePerCombo = true
+		#【—】可放位置规则，默认：NOT_LAST
+		#Allowed Values: ANY, NOT_LAST, MIDDLE_ONLY, LAST_ONLY
+		hyphenPositionRule = "NOT_LAST"
+		#【—】是否每套连招限放 1 枚，默认：true
+		hyphenUniquePerCombo = true
+		#【·】可放位置规则，默认：NOT_LAST
+		#Allowed Values: ANY, NOT_LAST, MIDDLE_ONLY, LAST_ONLY
+		interpunctPositionRule = "NOT_LAST"
+		#【·】是否每套连招限放 1 枚，默认：false
+		interpunctUniquePerCombo = false
+		#【/】可放位置规则，默认：ANY
+		#Allowed Values: ANY, NOT_LAST, MIDDLE_ONLY, LAST_ONLY
+		slashPositionRule = "ANY"
+		#【/】是否每套连招限放 1 枚，默认：true
+		slashUniquePerCombo = true
+

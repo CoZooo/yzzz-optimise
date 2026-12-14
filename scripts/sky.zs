@@ -317,7 +317,7 @@ recipes.addJsonRecipe("graveyard.ore_loot.sky",{
     type:"lychee:block_interacting",
     item_in: { item: "minecraft:cobweb" },
     block_in: "minecraft:sand",
-    post:  {  type: "execute",  command: "fill ~ ~ ~ ~ ~ ~ minecraft:suspicious_sand{LootTable:\"graveyard:chests/ore_loot\"} replace minecraft:sand"}
+    post:  {  type: "execute",  command: "fill ~ ~ ~ ~ ~ ~ minecraft:suspicious_sand{LootTable:\"yuusha:archaeology/archaeology_sky\"} replace minecraft:sand"}
 });
 recipes.addJsonRecipe("treasurebags.nature.sky",{ 
     type:"lychee:block_interacting",

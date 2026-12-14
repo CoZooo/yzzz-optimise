@@ -869,7 +869,7 @@
 				id: "037D04BC90E092C5"
 				item: {
 					Count: 1
-					id: "too_many_bows:verdant_viper"
+					id: "too_many_bows:aethers_call"
 					tag: {
 						Damage: 0
 					}
@@ -1503,11 +1503,18 @@
 				"&o&7也有一些流派会给武器跟护甲重铸属性书上的副词条......&r"
 			]
 			id: "26E9DD2B2543186E"
-			rewards: [{
-				id: "36F5B2EC9C0B7D1B"
-				item: "yuusha:qb"
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "36F5B2EC9C0B7D1B"
+					item: "yuusha:qb"
+					type: "item"
+				}
+				{
+					id: "18226B259C3CECB6"
+					item: "yuusha:focus_8"
+					type: "item"
+				}
+			]
 			shape: "octagon"
 			subtitle: "有人的地方就有绳索与棍棒......"
 			tasks: [{
@@ -2889,19 +2896,11 @@
 				xp: 3
 			}]
 			shape: "octagon"
-			tasks: [
-				{
-					id: "6CC26E4A53545CCA"
-					item: "callfromthedepth_:weepingsoul"
-					type: "item"
-				}
-				{
-					icon: "callfromthedepth_:corruptedstone"
-					id: "2CB17B69E13F2CEE"
-					structure: "callfromthedepth_:ancient_arena"
-					type: "structure"
-				}
-			]
+			tasks: [{
+				id: "6CC26E4A53545CCA"
+				item: "callfromthedepth_:weepingsoul"
+				type: "item"
+			}]
 			title: "远古竞技场"
 			x: -22.0d
 			y: 26.0d
@@ -2930,19 +2929,11 @@
 				xp: 3
 			}]
 			shape: "octagon"
-			tasks: [
-				{
-					icon: "callfromthedepth_:stone_of_sacrificial"
-					id: "032053028E9573A4"
-					structure: "callfromthedepth_:ancientsacrificialbastion"
-					type: "structure"
-				}
-				{
-					id: "266930D11C9473E2"
-					item: "callfromthedepth_:soulinagony"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "266930D11C9473E2"
+				item: "callfromthedepth_:soulinagony"
+				type: "item"
+			}]
 			title: "远古祭祀堡垒"
 			x: -19.5d
 			y: 26.0d

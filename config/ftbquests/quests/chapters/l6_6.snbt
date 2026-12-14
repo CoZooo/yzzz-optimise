@@ -472,7 +472,7 @@
 				item: "artifacts:vampiric_glove"
 				type: "item"
 			}]
-			x: 18.5d
+			x: 19.0d
 			y: -5.0d
 		}
 		{
@@ -716,7 +716,7 @@
 				item: "artifacts:superstitious_hat"
 				type: "item"
 			}]
-			x: 19.5d
+			x: 19.0d
 			y: -32.0d
 		}
 		{
@@ -750,8 +750,8 @@
 				item: "artifacts:scarf_of_invisibility"
 				type: "item"
 			}]
-			x: 27.5d
-			y: -30.5d
+			x: 26.5d
+			y: -29.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -956,8 +956,8 @@
 				item: "artifacts:feral_claws"
 				type: "item"
 			}]
-			x: 6.0d
-			y: -22.5d
+			x: 5.5d
+			y: -24.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -976,8 +976,8 @@
 				item: "moonstone:detect"
 				type: "item"
 			}]
-			x: 9.0d
-			y: -19.5d
+			x: 6.5d
+			y: -22.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -992,25 +992,8 @@
 				item: "moonstone:soulbattery"
 				type: "item"
 			}]
-			x: 7.0d
-			y: -22.5d
-		}
-		{
-			dependencies: ["6D17311DA4F0AB14"]
-			description: ["详看[树海化]章节中[奇异饰品]。"]
-			id: "2E4A4442F071F23A"
-			rewards: [{
-				id: "5F0F86B3327E57E9"
-				table_id: 2805430797220875844L
-				type: "random"
-			}]
-			tasks: [{
-				id: "0416AF2603CBA2C7"
-				item: "artifacts:pocket_piston"
-				type: "item"
-			}]
-			x: 26.5d
-			y: -29.0d
+			x: 7.5d
+			y: -24.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -1160,7 +1143,7 @@
 				item: "enigmaticlegacy:heaven_scroll"
 				type: "item"
 			}]
-			x: 22.5d
+			x: 23.0d
 			y: -33.5d
 		}
 		{
@@ -1177,7 +1160,7 @@
 				item: "enigmaticlegacy:fabulous_scroll"
 				type: "item"
 			}]
-			x: 23.5d
+			x: 24.0d
 			y: -33.5d
 		}
 		{
@@ -1212,8 +1195,8 @@
 				item: "enigmaticlegacy:monster_charm"
 				type: "item"
 			}]
-			x: -12.0d
-			y: -21.0d
+			x: -13.5d
+			y: -19.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -1234,7 +1217,7 @@
 				}
 				type: "item"
 			}]
-			x: 20.5d
+			x: 20.0d
 			y: -3.5d
 		}
 		{
@@ -1391,8 +1374,8 @@
 				item: "enigmaticlegacy:cursed_scroll"
 				type: "item"
 			}]
-			x: -13.0d
-			y: -18.0d
+			x: -15.0d
+			y: -16.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -1421,8 +1404,8 @@
 				item: "enigmaticlegacy:berserk_charm"
 				type: "item"
 			}]
-			x: -15.0d
-			y: -15.0d
+			x: -15.5d
+			y: -13.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -1576,8 +1559,8 @@
 				}
 				type: "item"
 			}]
-			x: 14.0d
-			y: -15.0d
+			x: 14.5d
+			y: -22.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -1735,8 +1718,8 @@
 				}
 				type: "item"
 			}]
-			x: -13.0d
-			y: -21.0d
+			x: -14.5d
+			y: -19.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -1791,8 +1774,8 @@
 				}
 				type: "item"
 			}]
-			x: -12.0d
-			y: -22.5d
+			x: -19.5d
+			y: -19.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -3037,7 +3020,7 @@
 				item: "nameless_trinkets:ethereal_wings"
 				type: "item"
 			}]
-			x: 25.5d
+			x: 24.0d
 			y: -5.0d
 		}
 		{
@@ -3055,7 +3038,7 @@
 				item: "nameless_trinkets:vampire_blood"
 				type: "item"
 			}]
-			x: 8.0d
+			x: 12.0d
 			y: -16.5d
 		}
 		{
@@ -3134,7 +3117,7 @@
 				item: "moonstone:cell_inheritance"
 				type: "item"
 			}]
-			x: -32.0d
+			x: -31.5d
 			y: -19.5d
 		}
 		{
@@ -3229,7 +3212,7 @@
 				item: "nameless_trinkets:cracked_crown"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 13.5d
 			y: -19.5d
 		}
 		{
@@ -3247,8 +3230,8 @@
 				item: "nameless_trinkets:gods_crown"
 				type: "item"
 			}]
-			x: 7.0d
-			y: -16.5d
+			x: 9.5d
+			y: -22.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -3281,8 +3264,8 @@
 				item: "nameless_trinkets:miners_soul"
 				type: "item"
 			}]
-			x: 18.5d
-			y: -3.5d
+			x: 27.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -3316,7 +3299,7 @@
 				item: "nameless_trinkets:four_leaf_clover"
 				type: "item"
 			}]
-			x: 25.5d
+			x: 25.0d
 			y: -3.5d
 		}
 		{
@@ -3374,7 +3357,7 @@
 				item: "nameless_trinkets:sigil_of_baphomet"
 				type: "item"
 			}]
-			x: 27.5d
+			x: 27.0d
 			y: -3.5d
 		}
 		{
@@ -3391,7 +3374,7 @@
 				item: "nameless_trinkets:broken_ankh"
 				type: "item"
 			}]
-			x: 27.5d
+			x: 26.0d
 			y: -5.0d
 		}
 		{
@@ -3431,7 +3414,7 @@
 				item: "nameless_trinkets:rage_mind"
 				type: "item"
 			}]
-			x: -20.0d
+			x: -13.0d
 			y: -16.5d
 		}
 		{
@@ -3660,8 +3643,8 @@
 				}
 				type: "item"
 			}]
-			x: -14.0d
-			y: -16.5d
+			x: -15.5d
+			y: -15.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -3766,8 +3749,8 @@
 				}
 				type: "item"
 			}]
-			x: -15.0d
-			y: -16.5d
+			x: -16.5d
+			y: -15.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -3882,8 +3865,8 @@
 				item: "moonstone:nightmare_base_stone_brain"
 				type: "item"
 			}]
-			x: -12.0d
-			y: -15.0d
+			x: -12.5d
+			y: -13.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -4324,7 +4307,7 @@
 				}
 				type: "item"
 			}]
-			x: 24.5d
+			x: 25.0d
 			y: -33.5d
 		}
 		{
@@ -4369,8 +4352,8 @@
 				}
 				type: "item"
 			}]
-			x: 8.0d
-			y: -21.0d
+			x: 12.5d
+			y: -24.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -5295,8 +5278,8 @@
 				}
 				type: "item"
 			}]
-			x: 13.0d
-			y: -21.0d
+			x: 12.5d
+			y: -19.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -5562,7 +5545,7 @@
 				item: "confluence:ankh_shield"
 				type: "item"
 			}]
-			x: 18.5d
+			x: 19.0d
 			y: -33.5d
 		}
 		{
@@ -5579,25 +5562,8 @@
 				item: "confluence:celestial_stone"
 				type: "item"
 			}]
-			x: -19.0d
-			y: -21.0d
-		}
-		{
-			dependencies: ["6D17311DA4F0AB14"]
-			id: "6953EA44E5CE333D"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "08C829E003704FC2"
-				table_id: 2805430797220875844L
-				type: "random"
-			}]
-			tasks: [{
-				id: "1C6560FA1729C9A7"
-				item: "confluence:moon_stone"
-				type: "item"
-			}]
-			x: -29.0d
-			y: -8.5d
+			x: -16.0d
+			y: -24.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -5683,8 +5649,8 @@
 				item: "confluence:warrior_emblem"
 				type: "item"
 			}]
-			x: 7.0d
-			y: -19.5d
+			x: 6.0d
+			y: -18.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -5700,7 +5666,7 @@
 				item: "confluence:flesh_knuckles"
 				type: "item"
 			}]
-			x: -32.0d
+			x: -31.0d
 			y: -8.5d
 		}
 		{
@@ -5734,12 +5700,12 @@
 				item: "confluence:frozen_turtle_shell"
 				type: "item"
 			}]
-			x: 19.5d
+			x: 20.0d
 			y: -33.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
-			description: ["除了枪械与聚晶享受不到增益，其余职业基本都可享受增益。"]
+			description: ["复仇者勋章：除了枪械与聚晶享受不到增益，其余职业基本都可享受增益。"]
 			id: "5717526D4085C683"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -5747,30 +5713,20 @@
 				table_id: 2805430797220875844L
 				type: "random"
 			}]
-			tasks: [{
-				id: "0862455702D3A4F9"
-				item: "confluence:avenger_emblem"
-				type: "item"
-			}]
-			x: -16.0d
-			y: -21.0d
-		}
-		{
-			dependencies: ["6D17311DA4F0AB14"]
-			id: "3065453F594CCF6F"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "2D0307F1C5B8B8C4"
-				table_id: 2805430797220875844L
-				type: "random"
-			}]
-			tasks: [{
-				id: "3FBCA1C6BD17CB61"
-				item: "confluence:destroyer_emblem"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "0862455702D3A4F9"
+					item: "confluence:avenger_emblem"
+					type: "item"
+				}
+				{
+					id: "5D57D17C8E1ED160"
+					item: "confluence:destroyer_emblem"
+					type: "item"
+				}
+			]
 			x: -15.0d
-			y: -21.0d
+			y: -24.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -5809,8 +5765,8 @@
 				item: "confluence:shark_tooth_necklace"
 				type: "item"
 			}]
-			x: 9.0d
-			y: -22.5d
+			x: 6.5d
+			y: -19.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -5907,8 +5863,8 @@
 				item: "malstone:white_arrow_blade"
 				type: "item"
 			}]
-			x: -18.0d
-			y: -18.0d
+			x: -19.0d
+			y: -16.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -5958,7 +5914,7 @@
 				item: "enigmaticlegacy:berserk_charm"
 				type: "item"
 			}]
-			x: -29.0d
+			x: -28.5d
 			y: -19.5d
 		}
 		{
@@ -6013,7 +5969,7 @@
 				type: "item"
 			}]
 			x: -19.0d
-			y: -22.5d
+			y: -24.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -6085,7 +6041,7 @@
 				}
 				type: "item"
 			}]
-			x: 20.5d
+			x: 21.0d
 			y: -33.5d
 		}
 		{
@@ -6102,7 +6058,7 @@
 				item: "confluence:master_ninja_gear"
 				type: "item"
 			}]
-			x: 21.5d
+			x: 22.0d
 			y: -33.5d
 		}
 		{
@@ -6175,8 +6131,8 @@
 				item: "moonstone:brain"
 				type: "item"
 			}]
-			x: -20.0d
-			y: -22.5d
+			x: -19.0d
+			y: -21.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -6227,7 +6183,7 @@
 				item: "confluence:celestial_stone"
 				type: "item"
 			}]
-			x: -27.0d
+			x: -28.0d
 			y: -8.5d
 		}
 		{
@@ -6312,7 +6268,7 @@
 				item: "moonstone:medicinebox"
 				type: "item"
 			}]
-			x: 20.5d
+			x: 20.0d
 			y: -32.0d
 		}
 		{
@@ -6329,8 +6285,8 @@
 				item: "malstone:breaking_the_weapon"
 				type: "item"
 			}]
-			x: -14.0d
-			y: -18.0d
+			x: -16.0d
+			y: -16.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -6365,7 +6321,7 @@
 				item: "moonstone:masticatory"
 				type: "item"
 			}]
-			x: 21.5d
+			x: 21.0d
 			y: -32.0d
 		}
 		{
@@ -6382,7 +6338,7 @@
 				item: "moonstone:polyphagia"
 				type: "item"
 			}]
-			x: 23.5d
+			x: 23.0d
 			y: -32.0d
 		}
 		{
@@ -6399,7 +6355,7 @@
 				item: "moonstone:quadriceps"
 				type: "item"
 			}]
-			x: 22.5d
+			x: 22.0d
 			y: -32.0d
 		}
 		{
@@ -6416,7 +6372,7 @@
 				item: "moonstone:reanimation"
 				type: "item"
 			}]
-			x: 24.5d
+			x: 24.0d
 			y: -32.0d
 		}
 		{
@@ -6433,7 +6389,7 @@
 				item: "enigmaticaddons:quartz_ring"
 				type: "item"
 			}]
-			x: -26.0d
+			x: -27.0d
 			y: -8.5d
 		}
 		{
@@ -6454,25 +6410,8 @@
 				}
 				type: "item"
 			}]
-			x: -17.0d
-			y: -16.5d
-		}
-		{
-			dependencies: ["6D17311DA4F0AB14"]
-			id: "374421CE78DBBB9A"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "3974A9A280070E73"
-				table_id: 2805430797220875844L
-				type: "random"
-			}]
-			tasks: [{
-				id: "4FF19498D46F2CDF"
-				item: "moonstone:blackeorb"
-				type: "item"
-			}]
-			x: 13.0d
-			y: -22.5d
+			x: -18.5d
+			y: -15.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -6538,8 +6477,8 @@
 					type: "item"
 				}
 			]
-			x: -18.0d
-			y: -15.0d
+			x: -18.5d
+			y: -13.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -6555,7 +6494,7 @@
 				item: "moonstone:nightmarestone"
 				type: "item"
 			}]
-			x: 27.5d
+			x: 27.0d
 			y: -33.5d
 		}
 		{
@@ -6572,7 +6511,7 @@
 				item: "moonstone:nightmaretreasure"
 				type: "item"
 			}]
-			x: 23.5d
+			x: 23.0d
 			y: -3.5d
 		}
 		{
@@ -6623,8 +6562,8 @@
 				item: "moonstone:battery"
 				type: "item"
 			}]
-			x: 14.0d
-			y: -21.0d
+			x: 5.5d
+			y: -22.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -6640,8 +6579,8 @@
 				item: "moonstone:bloodvirus"
 				type: "item"
 			}]
-			x: -12.0d
-			y: -18.0d
+			x: -14.0d
+			y: -16.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -6709,8 +6648,8 @@
 				item: "moonstone:fermentation"
 				type: "item"
 			}]
-			x: -13.0d
-			y: -19.5d
+			x: -15.0d
+			y: -18.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -6768,7 +6707,7 @@
 				item: "moonstone:bloodgene"
 				type: "item"
 			}]
-			x: 10.0d
+			x: 10.5d
 			y: -15.0d
 		}
 		{
@@ -6820,8 +6759,8 @@
 				item: "moonstone:ragegene"
 				type: "item"
 			}]
-			x: -12.0d
-			y: -16.5d
+			x: -13.5d
+			y: -15.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -6854,8 +6793,8 @@
 				item: "moonstone:cell_rage"
 				type: "item"
 			}]
-			x: 14.0d
-			y: -18.0d
+			x: 10.0d
+			y: -16.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -6871,8 +6810,8 @@
 				item: "moonstone:twistedamout"
 				type: "item"
 			}]
-			x: -12.0d
-			y: -19.5d
+			x: -13.0d
+			y: -18.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -6893,23 +6832,6 @@
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
-			id: "6DBAAFB7591A8922"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "0553F3899630D463"
-				table_id: 2805430797220875844L
-				type: "random"
-			}]
-			tasks: [{
-				id: "7A10CF4856917E43"
-				item: "moonstone:mayhemcrystal"
-				type: "item"
-			}]
-			x: 11.0d
-			y: -21.0d
-		}
-		{
-			dependencies: ["6D17311DA4F0AB14"]
 			id: "576CCD232699B45B"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -6917,13 +6839,20 @@
 				table_id: 2805430797220875844L
 				type: "random"
 			}]
-			tasks: [{
-				id: "78370E2BC9D96F01"
-				item: "confluence:sun_stone"
-				type: "item"
-			}]
-			x: -30.0d
-			y: -8.5d
+			tasks: [
+				{
+					id: "78370E2BC9D96F01"
+					item: "confluence:sun_stone"
+					type: "item"
+				}
+				{
+					id: "5965D8EF08B8F67E"
+					item: "confluence:moon_stone"
+					type: "item"
+				}
+			]
+			x: -17.0d
+			y: -24.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -6955,13 +6884,20 @@
 				table_id: 2805430797220875844L
 				type: "random"
 			}]
-			tasks: [{
-				id: "2A9728A68DE2B2E1"
-				item: "moonstone:plague_book"
-				type: "item"
-			}]
-			x: 8.0d
-			y: -19.5d
+			tasks: [
+				{
+					id: "2A9728A68DE2B2E1"
+					item: "moonstone:plague_book"
+					type: "item"
+				}
+				{
+					id: "4A470535BF3DB590"
+					item: "moonstone:tumour"
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: -18.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -7075,8 +7011,8 @@
 				item: "moonstone:badgeofthedead"
 				type: "item"
 			}]
-			x: -18.0d
-			y: -21.0d
+			x: -17.5d
+			y: -19.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -7092,8 +7028,8 @@
 				item: "moonstone:mbattery"
 				type: "item"
 			}]
-			x: 7.0d
-			y: -21.0d
+			x: 11.5d
+			y: -24.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -7109,8 +7045,8 @@
 				item: "moonstone:mblock"
 				type: "item"
 			}]
-			x: 18.5d
-			y: -32.0d
+			x: 27.5d
+			y: -30.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -7143,7 +7079,7 @@
 				item: "moonstone:mbox"
 				type: "item"
 			}]
-			x: -33.0d
+			x: -32.0d
 			y: -8.5d
 		}
 		{
@@ -7228,7 +7164,7 @@
 				item: "moonstone:magiceye"
 				type: "item"
 			}]
-			x: 24.5d
+			x: 24.0d
 			y: -3.5d
 		}
 		{
@@ -7245,8 +7181,8 @@
 				item: "moonstone:magicstone"
 				type: "item"
 			}]
-			x: -15.0d
-			y: -19.5d
+			x: -17.0d
+			y: -18.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -7296,8 +7232,8 @@
 				item: "moonstone:malice_die"
 				type: "item"
 			}]
-			x: 9.0d
-			y: -21.0d
+			x: 13.5d
+			y: -24.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -7319,8 +7255,8 @@
 				}
 				type: "item"
 			}]
-			x: 6.0d
-			y: -21.0d
+			x: 10.5d
+			y: -24.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -7362,8 +7298,8 @@
 				}
 				type: "item"
 			}]
-			x: -17.0d
-			y: -21.0d
+			x: -16.5d
+			y: -19.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -7471,7 +7407,7 @@
 				item: "celestial_artifacts:gold_ring"
 				type: "item"
 			}]
-			x: 19.5d
+			x: 20.0d
 			y: -5.0d
 		}
 		{
@@ -7489,8 +7425,8 @@
 				item: "celestial_artifacts:amethyst_ring"
 				type: "item"
 			}]
-			x: 13.0d
-			y: -19.5d
+			x: 10.0d
+			y: -18.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -7518,8 +7454,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: -22.5d
+			x: 9.5d
+			y: -19.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -7535,7 +7471,7 @@
 				item: "celestial_artifacts:ring_of_life"
 				type: "item"
 			}]
-			x: 20.5d
+			x: 21.0d
 			y: -5.0d
 		}
 		{
@@ -7594,7 +7530,7 @@
 				item: "celestial_artifacts:war_dead_badge"
 				type: "item"
 			}]
-			x: 13.0d
+			x: 13.5d
 			y: -15.0d
 		}
 		{
@@ -7646,8 +7582,8 @@
 				item: "celestial_artifacts:origin_etching"
 				type: "item"
 			}]
-			x: 12.0d
-			y: -21.0d
+			x: 11.5d
+			y: -19.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -7750,8 +7686,8 @@
 				item: "celestial_artifacts:destroyer_badge"
 				type: "item"
 			}]
-			x: -18.0d
-			y: -16.5d
+			x: -19.5d
+			y: -15.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -7788,8 +7724,8 @@
 				item: "celestial_artifacts:corrupt_badge"
 				type: "item"
 			}]
-			x: 10.0d
-			y: -16.5d
+			x: 10.5d
+			y: -22.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -7809,7 +7745,7 @@
 				item: "celestial_artifacts:cursed_talisman"
 				type: "item"
 			}]
-			x: 7.0d
+			x: 8.5d
 			y: -15.0d
 		}
 		{
@@ -7861,7 +7797,7 @@
 				item: "celestial_artifacts:holy_talisman"
 				type: "item"
 			}]
-			x: -30.0d
+			x: -29.5d
 			y: -19.5d
 		}
 		{
@@ -7878,7 +7814,7 @@
 				item: "celestial_artifacts:angel_pearl"
 				type: "item"
 			}]
-			x: -25.0d
+			x: -26.0d
 			y: -8.5d
 		}
 		{
@@ -7895,7 +7831,7 @@
 				item: "celestial_artifacts:demon_curse"
 				type: "item"
 			}]
-			x: 10.0d
+			x: 14.0d
 			y: -18.0d
 		}
 		{
@@ -7930,7 +7866,7 @@
 				item: "celestial_artifacts:solar_magnet"
 				type: "item"
 			}]
-			x: -19.0d
+			x: -12.5d
 			y: -19.5d
 		}
 		{
@@ -8009,7 +7945,7 @@
 				item: "celestial_artifacts:abyss_will_badge"
 				type: "item"
 			}]
-			x: -20.0d
+			x: -12.5d
 			y: -15.0d
 		}
 		{
@@ -8026,8 +7962,8 @@
 				item: "celestial_artifacts:sands_talisman"
 				type: "item"
 			}]
-			x: -18.0d
-			y: -19.5d
+			x: -20.0d
+			y: -18.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -8084,7 +8020,7 @@
 				}
 				type: "item"
 			}]
-			x: 8.0d
+			x: 9.5d
 			y: -15.0d
 		}
 		{
@@ -8101,7 +8037,7 @@
 				item: "celestial_artifacts:greedy_heart"
 				type: "item"
 			}]
-			x: 19.5d
+			x: 19.0d
 			y: -3.5d
 		}
 		{
@@ -8119,8 +8055,8 @@
 				item: "celestial_artifacts:demon_heart"
 				type: "item"
 			}]
-			x: -19.0d
-			y: -18.0d
+			x: -20.0d
+			y: -16.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -8138,24 +8074,6 @@
 			}]
 			x: 25.5d
 			y: -9.5d
-		}
-		{
-			dependencies: ["6D17311DA4F0AB14"]
-			description: ["提供独立近战乘区加成。"]
-			id: "72F86D0E0AD8F1E4"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "363280841CB1340C"
-				table_id: 2805430797220875844L
-				type: "random"
-			}]
-			tasks: [{
-				id: "1E0DBE1817ADD978"
-				item: "confluence:fire_gauntlet"
-				type: "item"
-			}]
-			x: 7.0d
-			y: -18.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -8187,8 +8105,8 @@
 				item: "moonstone:ectoplasmstar"
 				type: "item"
 			}]
-			x: 13.0d
-			y: -18.0d
+			x: 8.5d
+			y: -22.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -8204,7 +8122,7 @@
 				item: "celestial_artifacts:knight_shelter"
 				type: "item"
 			}]
-			x: -31.0d
+			x: -30.0d
 			y: -8.5d
 		}
 		{
@@ -8238,7 +8156,7 @@
 				item: "celestial_artifacts:twisted_scroll"
 				type: "item"
 			}]
-			x: 22.5d
+			x: 22.0d
 			y: -3.5d
 		}
 		{
@@ -8273,7 +8191,7 @@
 				item: "celestial_artifacts:hidden_bracelet"
 				type: "item"
 			}]
-			x: 26.5d
+			x: 26.0d
 			y: -3.5d
 		}
 		{
@@ -8290,7 +8208,7 @@
 				item: "celestial_artifacts:scarlet_bracelet"
 				type: "item"
 			}]
-			x: 26.5d
+			x: 25.0d
 			y: -5.0d
 		}
 		{
@@ -8324,7 +8242,7 @@
 				item: "celestial_artifacts:chaotic_pendant"
 				type: "item"
 			}]
-			x: 24.5d
+			x: 23.0d
 			y: -5.0d
 		}
 		{
@@ -8342,7 +8260,7 @@
 				type: "item"
 			}]
 			x: -14.0d
-			y: -22.5d
+			y: -21.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -8359,7 +8277,7 @@
 				type: "item"
 			}]
 			x: -16.0d
-			y: -22.5d
+			y: -21.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -8375,8 +8293,8 @@
 				item: "celestial_artifacts:cross_necklace"
 				type: "item"
 			}]
-			x: 26.5d
-			y: -33.5d
+			x: -33.5d
+			y: -19.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -8393,7 +8311,7 @@
 				type: "item"
 			}]
 			x: -15.0d
-			y: -22.5d
+			y: -21.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -8409,8 +8327,8 @@
 				item: "moonstone:twistedstone"
 				type: "item"
 			}]
-			x: 12.0d
-			y: -18.0d
+			x: 9.0d
+			y: -16.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -8426,8 +8344,8 @@
 				item: "celestial_artifacts:precious_necklace"
 				type: "item"
 			}]
-			x: 11.0d
-			y: -22.5d
+			x: 8.5d
+			y: -19.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -8455,13 +8373,20 @@
 				table_id: 2805430797220875844L
 				type: "random"
 			}]
-			tasks: [{
-				id: "442DDFD226872417"
-				item: "moonstone:whiteorb"
-				type: "item"
-			}]
-			x: 14.0d
-			y: -22.5d
+			tasks: [
+				{
+					id: "442DDFD226872417"
+					item: "moonstone:whiteorb"
+					type: "item"
+				}
+				{
+					id: "05DBC7209DE72AB0"
+					item: "moonstone:blackeorb"
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: -24.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -8537,8 +8462,8 @@
 				item: "celestial_artifacts:lock_of_abyss"
 				type: "item"
 			}]
-			x: -17.0d
-			y: -15.0d
+			x: -17.5d
+			y: -13.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -8580,8 +8505,8 @@
 					type: "item"
 				}
 			]
-			x: 11.0d
-			y: -19.5d
+			x: 8.0d
+			y: -18.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -8648,7 +8573,7 @@
 				item: "celestial_artifacts:abyss_core"
 				type: "item"
 			}]
-			x: 25.5d
+			x: 26.0d
 			y: -33.5d
 		}
 		{
@@ -8686,8 +8611,8 @@
 				item: "celestial_artifacts:sakura_hairpin"
 				type: "item"
 			}]
-			x: 11.0d
-			y: -18.0d
+			x: 8.0d
+			y: -16.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -8703,7 +8628,7 @@
 				item: "celestial_artifacts:yellow_duck"
 				type: "item"
 			}]
-			x: 23.5d
+			x: 22.0d
 			y: -5.0d
 		}
 		{
@@ -8776,8 +8701,8 @@
 				item: "celestial_artifacts:iron_scabbard"
 				type: "item"
 			}]
-			x: 10.0d
-			y: -22.5d
+			x: 7.5d
+			y: -19.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -8811,24 +8736,7 @@
 				item: "celestial_artifacts:leech_scabbard"
 				type: "item"
 			}]
-			x: 14.0d
-			y: -19.5d
-		}
-		{
-			dependencies: ["6D17311DA4F0AB14"]
-			id: "4DD519CC91D491F8"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "3766769E1D857FEC"
-				table_id: 2805430797220875844L
-				type: "random"
-			}]
-			tasks: [{
-				id: "6FA0CC467E786821"
-				item: "celestial_artifacts:titan_scabbard"
-				type: "item"
-			}]
-			x: 9.0d
+			x: 11.0d
 			y: -18.0d
 		}
 		{
@@ -8846,42 +8754,8 @@
 				item: "celestial_artifacts:twisted_scabbard"
 				type: "item"
 			}]
-			x: 14.0d
-			y: -16.5d
-		}
-		{
-			dependencies: ["6D17311DA4F0AB14"]
-			id: "0D327A175338A050"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "115FFB6A456ED184"
-				table_id: 2805430797220875844L
-				type: "random"
-			}]
-			tasks: [{
-				id: "30B8164451B831F0"
-				item: "celestial_artifacts:repent_mirror"
-				type: "item"
-			}]
-			x: 21.5d
-			y: -5.0d
-		}
-		{
-			dependencies: ["6D17311DA4F0AB14"]
-			id: "0D4D74979E7347CC"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "1192F35346A00F57"
-				table_id: 2805430797220875844L
-				type: "random"
-			}]
-			tasks: [{
-				id: "3C701D947B3A7860"
-				item: "celestial_artifacts:backtrack_mirror"
-				type: "item"
-			}]
-			x: 22.5d
-			y: -5.0d
+			x: 12.5d
+			y: -22.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -8927,13 +8801,20 @@
 				table_id: 2805430797220875844L
 				type: "random"
 			}]
-			tasks: [{
-				id: "475D8156697F20CD"
-				item: "enigmaticaddons:adventure_charm"
-				type: "item"
-			}]
-			x: 8.0d
-			y: -22.5d
+			tasks: [
+				{
+					id: "475D8156697F20CD"
+					item: "enigmaticaddons:adventure_charm"
+					type: "item"
+				}
+				{
+					id: "0E499F5951EE0CCA"
+					item: "enigmaticaddons:despair_insignia"
+					type: "item"
+				}
+			]
+			x: 8.5d
+			y: -24.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -8950,7 +8831,7 @@
 				item: "enigmaticaddons:antique_bag"
 				type: "item"
 			}]
-			x: -19.0d
+			x: -12.0d
 			y: -16.5d
 		}
 		{
@@ -8991,7 +8872,7 @@
 				item: "enigmaticaddons:lost_engine"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 11.0d
 			y: -16.5d
 		}
 		{
@@ -9064,7 +8945,7 @@
 				}
 				type: "item"
 			}]
-			x: -20.0d
+			x: -12.0d
 			y: -18.0d
 		}
 		{
@@ -9081,7 +8962,7 @@
 				item: "enigmaticaddons:night_scroll"
 				type: "item"
 			}]
-			x: 9.0d
+			x: 13.0d
 			y: -16.5d
 		}
 		{
@@ -9098,8 +8979,8 @@
 				item: "enigmaticaddons:thunder_scroll"
 				type: "item"
 			}]
-			x: -16.0d
-			y: -15.0d
+			x: -16.5d
+			y: -13.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -9120,8 +9001,8 @@
 				item: "enigmaticaddons:hell_blade_charm"
 				type: "item"
 			}]
-			x: -14.0d
-			y: -15.0d
+			x: -14.5d
+			y: -13.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -9291,7 +9172,7 @@
 				item: "moonstone:the_heart"
 				type: "item"
 			}]
-			x: 21.5d
+			x: 21.0d
 			y: -3.5d
 		}
 		{
@@ -9336,7 +9217,7 @@
 				item: "goety_revelation:dimensional_will"
 				type: "item"
 			}]
-			x: -33.0d
+			x: -32.5d
 			y: -19.5d
 		}
 		{
@@ -9411,27 +9292,6 @@
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
-			description: [
-				"可通过使用神圣宝石与猪灵交易获得，神圣宝石获取方式："
-				"{ \"text\": \"神圣宝石\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2A27E9A0A5EA2649\" } }"
-			]
-			id: "2B6DFC41DF7106B0"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "559DA9119AED5319"
-				table_id: 2805430797220875844L
-				type: "random"
-			}]
-			tasks: [{
-				id: "3C5B4CBFCD1EF7DD"
-				item: "moonstone:tumour"
-				type: "item"
-			}]
-			x: 10.0d
-			y: -19.5d
-		}
-		{
-			dependencies: ["6D17311DA4F0AB14"]
 			id: "1C24B088EE2EF433"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -9468,8 +9328,8 @@
 				}
 				type: "item"
 			}]
-			x: 9.0d
-			y: -15.0d
+			x: 13.5d
+			y: -22.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -9493,8 +9353,8 @@
 					type: "item"
 				}
 			]
-			x: -16.0d
-			y: -19.5d
+			x: -18.0d
+			y: -18.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -9510,8 +9370,8 @@
 				item: "moonstone:twelve_sword"
 				type: "item"
 			}]
-			x: -16.0d
-			y: -16.5d
+			x: -17.5d
+			y: -15.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -9605,7 +9465,7 @@
 				item: "embers:nonbeliever_amulet"
 				type: "item"
 			}]
-			x: -31.0d
+			x: -30.5d
 			y: -19.5d
 		}
 		{
@@ -9622,8 +9482,8 @@
 				item: "ancient_aether:strength_stone"
 				type: "item"
 			}]
-			x: 12.0d
-			y: -19.5d
+			x: 9.0d
+			y: -18.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -9695,7 +9555,7 @@
 				item: "moonstone:rage_crystal_max"
 				type: "item"
 			}]
-			x: 11.0d
+			x: 14.0d
 			y: -16.5d
 		}
 		{
@@ -9707,13 +9567,20 @@
 				table_id: 2805430797220875844L
 				type: "random"
 			}]
-			tasks: [{
-				id: "05212B67BDB9E15C"
-				item: "moonstone:belt"
-				type: "item"
-			}]
-			x: 10.0d
-			y: -21.0d
+			tasks: [
+				{
+					id: "05212B67BDB9E15C"
+					item: "moonstone:belt"
+					type: "item"
+				}
+				{
+					id: "3669A9D9E12F0357"
+					item: "moonstone:mayhemcrystal"
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -19.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -9769,8 +9636,8 @@
 				}
 				type: "item"
 			}]
-			x: -17.0d
-			y: -19.5d
+			x: -19.0d
+			y: -18.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -9786,7 +9653,7 @@
 				item: "moonstone:cell_dna_suppression"
 				type: "item"
 			}]
-			x: 12.0d
+			x: 12.5d
 			y: -15.0d
 		}
 		{
@@ -9803,8 +9670,8 @@
 				item: "moonstone:rage_lock"
 				type: "item"
 			}]
-			x: -17.0d
-			y: -18.0d
+			x: -18.0d
+			y: -16.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -9821,7 +9688,7 @@
 				item: "moonstone:nightmare_base_stone_virus"
 				type: "item"
 			}]
-			x: 11.0d
+			x: 11.5d
 			y: -15.0d
 		}
 		{
@@ -9838,8 +9705,8 @@
 				item: "moonstone:cell_off_on"
 				type: "item"
 			}]
-			x: 12.0d
-			y: -16.5d
+			x: 6.5d
+			y: -15.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -9855,7 +9722,7 @@
 				item: "moonstone:nightmare_base_insight_drug"
 				type: "item"
 			}]
-			x: 8.0d
+			x: 12.0d
 			y: -18.0d
 		}
 		{
@@ -9873,7 +9740,7 @@
 				type: "item"
 			}]
 			x: -18.0d
-			y: -22.5d
+			y: -21.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -9885,13 +9752,20 @@
 				table_id: 2805430797220875844L
 				type: "random"
 			}]
-			tasks: [{
-				id: "78909D80B5B8AEE1"
-				item: "confluence:mechanical_glove"
-				type: "item"
-			}]
-			x: 6.0d
-			y: -18.0d
+			tasks: [
+				{
+					id: "78909D80B5B8AEE1"
+					item: "confluence:mechanical_glove"
+					type: "item"
+				}
+				{
+					id: "45C6836BF0A73DC1"
+					item: "confluence:fire_gauntlet"
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -22.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -9907,8 +9781,8 @@
 				item: "moonstone:cell_synthesis"
 				type: "item"
 			}]
-			x: 13.0d
-			y: -16.5d
+			x: 11.5d
+			y: -22.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -9925,7 +9799,7 @@
 				type: "item"
 			}]
 			x: -13.0d
-			y: -22.5d
+			y: -21.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -10281,8 +10155,8 @@
 				item: "moonstone:universe"
 				type: "item"
 			}]
-			x: -20.0d
-			y: -21.0d
+			x: -18.5d
+			y: -19.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -10315,8 +10189,8 @@
 				item: "eidolon:glass_hand"
 				type: "item"
 			}]
-			x: -19.0d
-			y: -15.0d
+			x: -19.5d
+			y: -13.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -10339,8 +10213,8 @@
 				item: "meetyourfight:slicers_dice"
 				type: "item"
 			}]
-			x: -15.0d
-			y: -18.0d
+			x: -17.0d
+			y: -16.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -10383,8 +10257,8 @@
 				item: "meetyourfight:wilted_ideals"
 				type: "item"
 			}]
-			x: -13.0d
-			y: -16.5d
+			x: -14.5d
+			y: -15.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -10418,7 +10292,7 @@
 				item: "meetyourfight:spectres_eye"
 				type: "item"
 			}]
-			x: 25.5d
+			x: 25.0d
 			y: -32.0d
 		}
 		{
@@ -10429,7 +10303,7 @@
 				item: "meetyourfight:spectres_grasp"
 				type: "item"
 			}]
-			x: 26.5d
+			x: 26.0d
 			y: -32.0d
 		}
 		{
@@ -10446,7 +10320,7 @@
 				item: "meetyourfight:tomb_planter"
 				type: "item"
 			}]
-			x: 27.5d
+			x: 27.0d
 			y: -32.0d
 		}
 		{
@@ -10507,7 +10381,7 @@
 				}
 				type: "item"
 			}]
-			x: 6.0d
+			x: 7.5d
 			y: -15.0d
 		}
 		{
@@ -11200,8 +11074,8 @@
 				}
 				type: "item"
 			}]
-			x: -14.0d
-			y: -21.0d
+			x: -15.5d
+			y: -19.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -11237,7 +11111,7 @@
 				}
 			]
 			x: -17.0d
-			y: -22.5d
+			y: -21.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -11387,8 +11261,8 @@
 				}
 				type: "item"
 			}]
-			x: -13.0d
-			y: -15.0d
+			x: -13.5d
+			y: -13.5d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -11404,8 +11278,8 @@
 				item: "confluence:recon_scope"
 				type: "item"
 			}]
-			x: -20.0d
-			y: -19.5d
+			x: -14.0d
+			y: -24.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -11420,8 +11294,8 @@
 				item: "celestial_artifacts:heart_of_revenge"
 				type: "item"
 			}]
-			x: -14.0d
-			y: -19.5d
+			x: -16.0d
+			y: -18.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -11437,8 +11311,8 @@
 				item: "confluence:sniper_scope"
 				type: "item"
 			}]
-			x: -16.0d
-			y: -18.0d
+			x: -13.0d
+			y: -24.0d
 		}
 		{
 			can_repeat: true
@@ -11730,7 +11604,7 @@
 				item: "moonstone:nightmare_base_stone_brain"
 				type: "item"
 			}]
-			x: -28.0d
+			x: -27.5d
 			y: -19.5d
 		}
 		{
@@ -11747,7 +11621,7 @@
 				item: "goety_revelation:ascension_halo"
 				type: "item"
 			}]
-			x: -27.0d
+			x: -26.5d
 			y: -19.5d
 		}
 		{
@@ -11764,7 +11638,7 @@
 				item: "goety_revelation:halo_of_the_end"
 				type: "item"
 			}]
-			x: -25.0d
+			x: -24.5d
 			y: -19.5d
 		}
 		{
@@ -11788,7 +11662,7 @@
 				}
 				type: "item"
 			}]
-			x: -26.0d
+			x: -25.5d
 			y: -19.5d
 		}
 		{
@@ -12059,8 +11933,8 @@
 				item: "confluence:shield_of_cthulhu"
 				type: "item"
 			}]
-			x: -28.0d
-			y: -8.5d
+			x: -18.0d
+			y: -24.0d
 		}
 		{
 			dependencies: ["6D17311DA4F0AB14"]
@@ -12170,6 +12044,277 @@
 			}]
 			x: -28.0d
 			y: -13.5d
+		}
+		{
+			dependencies: ["6D17311DA4F0AB14"]
+			id: "3E02C60710B955E0"
+			rewards: [{
+				id: "52CB82AF8FCB1846"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "106D0C9F2C5C55A8"
+				item: "enigmaticaddons:forgotten_ice"
+				type: "item"
+			}]
+			x: -14.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["6D17311DA4F0AB14"]
+			description: [
+				"◆形任务框为重要性饰品，推荐获取。"
+				""
+				"&c列出饰品仅为常用饰品，更多模组饰品可在JEI内自行搜索查询。"
+			]
+			icon: "goety_revelation:curios_storage_crystal"
+			id: "155A906F36E158A8"
+			rewards: [{
+				id: "78B99EB6F2ADDDAC"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "54C1910FBFBAEFBE"
+				type: "checkmark"
+			}]
+			title: "全伤害类"
+			x: -16.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["6D17311DA4F0AB14"]
+			description: [
+				"◆形任务框为重要性饰品，推荐获取。"
+				""
+				"&c列出饰品仅为常用饰品，更多模组饰品可在JEI内自行搜索查询。"
+			]
+			icon: "goety_revelation:curios_storage_crystal"
+			id: "529419105120B3EA"
+			rewards: [{
+				id: "3C044CE6C10AEFD3"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "068BDFBBF1FD08B3"
+				type: "checkmark"
+			}]
+			title: "神化暴击类"
+			x: -16.0d
+			y: -25.5d
+		}
+		{
+			dependencies: ["6D17311DA4F0AB14"]
+			description: [
+				"◆形任务框为重要性饰品，推荐获取。"
+				""
+				"&c列出饰品仅为常用饰品，更多模组饰品可在JEI内自行搜索查询。"
+			]
+			icon: "goety_revelation:curios_storage_crystal"
+			id: "114996B673CC2C50"
+			rewards: [{
+				id: "1734B69DD65660C8"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "08424C84AD1CEF3B"
+				type: "checkmark"
+			}]
+			title: "幸运值类"
+			x: -3.0d
+			y: -19.5d
+		}
+		{
+			dependencies: ["6D17311DA4F0AB14"]
+			description: [
+				"◆形任务框为重要性饰品，推荐获取。"
+				""
+				"&c列出饰品仅为常用饰品，更多模组饰品可在JEI内自行搜索查询。"
+			]
+			icon: "goety_revelation:curios_storage_crystal"
+			id: "0CDB7EE42A3B9A8A"
+			rewards: [{
+				id: "1130AA9A04F7149D"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "49B2417037801B58"
+				type: "checkmark"
+			}]
+			title: "箭术类"
+			x: -3.0d
+			y: -24.0d
+		}
+		{
+			dependencies: ["6D17311DA4F0AB14"]
+			id: "415427DFCA867093"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "48C2854E7583626D"
+				table_id: 2805430797220875844L
+				type: "random"
+			}]
+			tasks: [{
+				id: "769BC24374CFBD97"
+				item: "moonstone:nightmare_base_start_egg"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -16.5d
+		}
+		{
+			dependencies: ["6D17311DA4F0AB14"]
+			description: [
+				"◆形任务框为重要性饰品，推荐获取。"
+				""
+				"&c列出饰品仅为常用饰品，更多模组饰品可在JEI内自行搜索查询。"
+			]
+			icon: "goety_revelation:curios_storage_crystal"
+			id: "00B6817FB24E274A"
+			rewards: [{
+				id: "00203F94384444C5"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "7AA102B9933AC1D5"
+				type: "checkmark"
+			}]
+			title: "近战速度及近战伤害类"
+			x: 10.0d
+			y: -25.5d
+		}
+		{
+			dependencies: ["6D17311DA4F0AB14"]
+			id: "0767EF36D9988644"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1A0BCBEDA75A537A"
+				table_id: 2805430797220875844L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "0BC413F3C91326A8"
+					item: "ancient_aether:ancient_ring"
+					type: "item"
+				}
+				{
+					id: "17A780AF02826651"
+					item: "ancient_aether:ancient_pendant"
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: -24.0d
+		}
+		{
+			dependencies: ["6D17311DA4F0AB14"]
+			description: ["佩戴后会限制自身回满血。"]
+			id: "63FCED62DC0C65B3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "297B6AB5DB399A99"
+				table_id: 2805430797220875844L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2749FD6959C635E0"
+				item: "malstone:breaking_the_life"
+				type: "item"
+			}]
+			x: 14.5d
+			y: -24.0d
+		}
+		{
+			dependencies: ["6D17311DA4F0AB14"]
+			id: "7F72295365B34D39"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "50C8523DF7578FC3"
+				table_id: 2805430797220875844L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "448F6E5AAB7094F3"
+					item: "confluence:sun_stone"
+					type: "item"
+				}
+				{
+					id: "374718AA2BBAC3DD"
+					item: "confluence:moon_stone"
+					type: "item"
+				}
+			]
+			x: -29.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["6D17311DA4F0AB14"]
+			description: [
+				"◆形任务框为重要性饰品，推荐获取。"
+				""
+				"&c列出饰品仅为常用饰品，更多模组饰品可在JEI内自行搜索查询。"
+			]
+			icon: "goety_revelation:curios_storage_crystal"
+			id: "7967BE095457C146"
+			rewards: [{
+				id: "01E4F9686A9AED89"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "758202310DDC1D7B"
+				type: "checkmark"
+			}]
+			title: "纯近战伤害类"
+			x: 10.0d
+			y: -21.0d
+		}
+		{
+			dependencies: ["6D17311DA4F0AB14"]
+			id: "16081245D7BFB71F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "072A6F46E0918FCC"
+				table_id: 2805430797220875844L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5905AA68DB3CBBF9"
+				item: "cthulhufishing:emerald_gold_ring"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -16.5d
+		}
+		{
+			dependencies: ["6D17311DA4F0AB14"]
+			id: "69DCAE6F76A9AC73"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5150C99A4602A127"
+				table_id: 2805430797220875844L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0B672E871C6992AC"
+				item: "celestial_artifacts:titan_scabbard"
+				type: "item"
+			}]
+			x: 13.0d
+			y: -18.0d
 		}
 	]
 	subtitle: ["&9『饰品』"]

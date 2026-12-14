@@ -87,13 +87,13 @@
 		soulBoltCoolDown = 120
 		#How much base damage Necro Bolts deals, Default: 12.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		necroBoltDamage = 4525.0
+		necroBoltDamage = 8000.0
 		#Time to cast Soul Bolt Spell, Default: 0
 		#Range: 0 ~ 72000
 		soulBoltTime = 0
 		#How much base damage Soul Bolts deals, Default: 4.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		soulBoltDamage = 3525.0
+		soulBoltDamage = 4000.0
 
 	[Spells."Magma Bomb Spell"]
 		#Magma Bomb Spell Cost, Default: 16
@@ -118,7 +118,7 @@
 		lightningCost = 4
 		#How much base damage Lightning from the spell deals, Default: 5.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		lightningDamage = 285.0
+		lightningDamage = 350.0
 
 	[Spells."Feasting Spell"]
 		#How many ticks the Feasting Spell much charge before casting, Default: 0
@@ -137,10 +137,10 @@
 		frostNovaCost = 5
 		#How much base minimum damage Frost Nova Spell deals, Default: 5.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		frostNovaMinDamage = 925.0
+		frostNovaMinDamage = 1100.0
 		#How much base maximum damage Frost Nova Spell deals, Default: 10.0
 		#Range: 2.0 ~ 1.7976931348623157E308
-		frostNovaMaxDamage = 1025.0
+		frostNovaMaxDamage = 1200.0
 		#Frost Nova Spell Cooldown, Default: 100
 		#Range: > 0
 		frostNovaCoolDown = 50
@@ -160,7 +160,7 @@
 		bouncyBubbleTime = 20
 		#How much base damage Bouncy Bubble from the spell deals, Default: 4.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		bouncyBubbleDamage = 9250.0
+		bouncyBubbleDamage = 50000.0
 
 	[Spells."Sonic Boom Spell"]
 		#Time to cast Sonic Boom Spell, Default: 60
@@ -168,7 +168,7 @@
 		sonicBoomTime = 0
 		#How much base damage Sonic Boom Spell deals, Default: 10.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		sonicBoomDamage = 3525.0
+		sonicBoomDamage = 4000.0
 		#Sonic Boom Spell Cooldown, Default: 40
 		#Range: > 0
 		sonicBoomCoolDown = 120
@@ -202,7 +202,7 @@
 		poisonDartTime = 0
 		#How much base damage Poison Quills deals, Default: 2.5
 		#Range: 1.0 ~ 1.7976931348623157E308
-		poisonDartDamage = 2525.0
+		poisonDartDamage = 25000.0
 		#Poison Dart Spell Cost, Default: 8
 		#Range: > 0
 		poisonDartCost = 10
@@ -210,7 +210,7 @@
 	[Spells."Shocking Spell"]
 		#How much base damage Shocking Sparks deals, Default: 2.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		shockingDamage = 385.0
+		shockingDamage = 400.0
 		#How long the Shocking Spell can be casted, setting it to 0 will allow the spell to be cast indefinitely, Default: 100
 		#Range: 0 ~ 72000
 		shockingTime = 100
@@ -289,7 +289,7 @@
 		prismaBeamCost = 5
 		#How much base damage the spell deals, Default: 6.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		prismaBeamDamage = 850.0
+		prismaBeamDamage = 3000.0
 
 	[Spells."Guardian Spell"]
 		#Time to cast Guardian Spell, Default: 20
@@ -319,7 +319,7 @@
 		fireballCoolDown = 120
 		#How much base damage Fireballs deal when directly hitting a mob, Default: 5.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		fireballDamage = 225.0
+		fireballDamage = 3500.0
 		#Time to cast Fireball Spell, Default: 0
 		#Range: 0 ~ 72000
 		fireballTime = 0
@@ -336,7 +336,7 @@
 		steamingCost = 50
 		#How much base damage Steam Missiles deals, Default: 4.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		steamingDamage = 9250.0
+		steamingDamage = 50000.0
 
 	[Spells."Lava Bomb Spell"]
 		#Time to cast Lava Bomb Spell, Default: 40
@@ -344,7 +344,7 @@
 		lavaBombTime = 10
 		#How much base damage Lavaballs deal when directly hitting a mob, Default: 6.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		lavaballDamage = 300.0
+		lavaballDamage = 450.0
 		#Lava Bomb Spell Cooldown, Default: 40
 		#Range: > 0
 		lavaBombCoolDown = 30
@@ -357,7 +357,7 @@
 	[Spells."Charge Spell"]
 		#How much base damage Charge deals after gaining 2 Levels, Default: 4.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		chargeDamage = 450.0
+		chargeDamage = 650.0
 		#Charge Spell Cooldown, Default: 20
 		#Range: > 0
 		chargeCoolDown = 20
@@ -421,10 +421,10 @@
 	[Spells."Shockwave Spell"]
 		#How much base maximum damage Shockwave Spell deals, Default: 24.0
 		#Range: 2.0 ~ 1.7976931348623157E308
-		shockwaveMaxDamage = 1025.0
+		shockwaveMaxDamage = 1200.0
 		#How much base minimum damage Shockwave Spell deals, Default: 5.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		shockwaveMinDamage = 925.0
+		shockwaveMinDamage = 1100.0
 		#Time to cast Shockwave Spell, Default: 0
 		#Range: 0 ~ 72000
 		shockwaveTime = 0
@@ -466,7 +466,7 @@
 		fangCost = 10
 		#How much base damage Magic Fangs deals, Default: 6.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		fangDamage = 3525.0
+		fangDamage = 4000.0
 		#Amount of Soul Energy Magic Fangs gives when hitting mob(s), Default: 1
 		#Range: > 0
 		fangGainSouls = 5
@@ -497,7 +497,7 @@
 	[Spells."Electro Orb Spell"]
 		#How much base damage Electro Orbs deals, Default: 4.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		electroOrbDamage = 3525.0
+		electroOrbDamage = 4000.0
 		#Time to cast Electro Orb Spell, Default: 0
 		#Range: 0 ~ 72000
 		electroOrbTime = 0
@@ -611,7 +611,7 @@
 		tridentStormCoolDown = 0
 		#How much base damage Trident Storm from the spell deals, Default: 16.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		tridentStormDamage = 50000.0
+		tridentStormDamage = 400000.0
 		#Trident Storm Spell Cost, Default: 48
 		#Range: > 0
 		tridentStormCost = 100
@@ -844,7 +844,7 @@
 		hailCoolDown = 80
 		#How much base damage Hail deals, Default: 1.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		hailDamage = 1535.0
+		hailDamage = 1800.0
 		#Hail Spell Cost, Default: 8
 		#Range: > 0
 		hailCost = 35
@@ -989,7 +989,7 @@
 	[Spells."Thunderbolt Spell"]
 		#How much base damage Thunderbolts deals, Default: 5.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		thunderboltDamage = 925.0
+		thunderboltDamage = 1100.0
 		#Time to cast Thunderbolt Spell, Default: 40
 		#Range: 0 ~ 72000
 		thunderboltTime = 0
@@ -1173,7 +1173,7 @@
 	[Spells."Skull Spell"]
 		#Number of Haunted Skulls that can a player can have, Default: 8
 		#Range: > 1
-		skullLimit = 8
+		skullLimit = 24
 		#How much base damage Haunted Skulls deal when directly hitting a mob, Default: 5.0
 		#Range: 1.0 ~ 1.7976931348623157E308
 		hauntedSkullDamage = 250.0
@@ -1195,10 +1195,10 @@
 	[Spells."Rupture Spell"]
 		#Rupture Spell Cooldown, Default: 6000
 		#Range: > 0
-		ruptureCoolDown = 1720
+		ruptureCoolDown = 4800
 		#How much base damage the Void Rift deals, Default: 2.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		ruptureDamage = 25000.0
+		ruptureDamage = 100000.0
 		#Time to cast Rupture Spell, Default: 120
 		#Range: 0 ~ 72000
 		ruptureTime = 200
@@ -1371,7 +1371,7 @@
 	[Spells."Iceology Spell"]
 		#How much base damage Iceology deals, Default: 8.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		iceChunkDamage = 3525.0
+		iceChunkDamage = 4000.0
 		#Iceology Spell Cost, Default: 16
 		#Range: > 0
 		iceChunkCost = 10
@@ -1419,13 +1419,13 @@
 		dischargeCost = 5
 		#How much base maximum damage Discharge Spell deals, Default: 12.0
 		#Range: 2.0 ~ 1.7976931348623157E308
-		dischargeMaxDamage = 1025.0
+		dischargeMaxDamage = 1200.0
 		#Discharge Spell Cooldown, Default: 100
 		#Range: > 0
 		dischargeCoolDown = 50
 		#How much base minimum damage Discharge Spell deals, Default: 6.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		dischargeMinDamage = 925.0
+		dischargeMinDamage = 1100.0
 
 	[Spells."Slimy Spell"]
 		#Slimy Spell Cooldown, Default: 200
@@ -1456,12 +1456,12 @@
 		blossomCoolDown = 20
 		#How much base damage Blossoming Balls and Thorns deals, Default: 6.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		blossomDamage = 2100.0
+		blossomDamage = 4000.0
 
 	[Spells."Bubble Stream Spell"]
 		#How much base damage Bubble Stream deals, Default: 1.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		bubbleStreamDamage = 635.0
+		bubbleStreamDamage = 750.0
 		#Bubble Stream Spell Cost per second, Default: 2
 		#Range: > 0
 		bubbleStreamCost = 1
@@ -1495,7 +1495,7 @@
 	[Spells."Ice Spike Spell"]
 		#How much base damage Ice Spike deals, Default: 3.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		iceSpikeDamage = 750.0
+		iceSpikeDamage = 4500.0
 		#Ice Spike Spell Cooldown, Default: 20
 		#Range: > 0
 		iceSpikeCoolDown = 120
@@ -1529,7 +1529,7 @@
 		witherSkullCost = 10
 		#How much base damage Wither Skulls deal when directly hitting a mob, Default: 8.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		witherSkullDamage = 2525.0
+		witherSkullDamage = 4500.0
 		#Wither Skull Spell Cooldown, Default: 0
 		#Range: > 0
 		witherSkullCoolDown = 120
@@ -1598,7 +1598,7 @@
 	[Spells."Tidal Spell"]
 		#How much base damage the spell deals, Default: 1.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		tidalBaseDamage = 525.0
+		tidalBaseDamage = 1800.0
 		#Tidal Spell Cost, Default: 24
 		#Range: > 0
 		tidalCost = 5

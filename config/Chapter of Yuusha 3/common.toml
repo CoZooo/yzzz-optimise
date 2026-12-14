@@ -3,28 +3,28 @@
 [goetySettings]
 	#绝对零度聚晶非霜冻类型魔杖光环基础伤害
 	#Range: 0.0 ~ 3.4028234663852886E38
-	nonFrostWandAuraBaseDamage = 1000.0
+	nonFrostWandAuraBaseDamage = 10000.0
 	#绝对零度聚晶非霜冻类型魔杖光环强效加成
 	#Range: 0.0 ~ 3.4028234663852886E38
-	nonFrostWandAuraPotencyBonus = 500.0
+	nonFrostWandAuraPotencyBonus = 10000.0
 	#绝对零度聚晶霜冻类型魔杖光环基础伤害
 	#Range: 0.0 ~ 3.4028234663852886E38
-	frostWandAuraBaseDamage = 1000.0
+	frostWandAuraBaseDamage = 25000.0
 	#绝对零度聚晶霜冻类型魔杖光环强效加成
 	#Range: 0.0 ~ 3.4028234663852886E38
-	frostWandAuraPotencyBonus = 500.0
+	frostWandAuraPotencyBonus = 25000.0
 	#绝对零度聚晶非霜冻类型魔杖冰刺基础伤害
 	#Range: 0.0 ~ 3.4028234663852886E38
-	nonFrostWandIcicleBaseDamage = 3000.0
+	nonFrostWandIcicleBaseDamage = 10000.0
 	#绝对零度聚晶非霜冻类型魔杖冰刺强效加成
 	#Range: 0.0 ~ 3.4028234663852886E38
-	nonFrostWandIciclePotencyBonus = 500.0
+	nonFrostWandIciclePotencyBonus = 10000.0
 	#绝对零度聚晶霜冻类型魔杖冰刺基础伤害
 	#Range: 0.0 ~ 3.4028234663852886E38
-	frostWandIcicleBaseDamage = 3000.0
+	frostWandIcicleBaseDamage = 25000.0
 	#绝对零度聚晶霜冻类型魔杖冰刺强效加成
 	#Range: 0.0 ~ 3.4028234663852886E38
-	frostWandIciclePotencyBonus = 500.0
+	frostWandIciclePotencyBonus = 25000.0
 	#弱化聚晶侵蚀默认等级
 	#Range: 0 ~ 255
 	weakeningSappedDefault = 2

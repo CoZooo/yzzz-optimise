@@ -27,7 +27,7 @@
 		abyssalBeamCoolDown = 40
 		#Abyssal Beam Spell Damage, Default: 10.0
 		#Range: 0.0 ~ 1.7976931348623157E308
-		abyssalBeamDamage = 4025.0
+		abyssalBeamDamage = 4200.0
 		#Abyssal Beam Spell HP percentage Damage, Default: 0.1
 		#Range: 0.0 ~ 1.7976931348623157E308
 		abyssalBeamHPDamage = 0.01
@@ -63,7 +63,7 @@
 		amethystClusterCoolDown = 40
 		#Amethyst Cluster Spell Damage, Default: 12.0
 		#Range: 0.0 ~ 1.7976931348623157E308
-		amethystClusterDamage = 250.0
+		amethystClusterDamage = 500.0
 
 	[Spells."Ashen Breath Spell"]
 		#Ashen Breath Spell Cost, Default: 16
@@ -142,7 +142,7 @@
 		desertCrushCoolDown = 40
 		#Desert Crush Spell Damage, Default: 18.0
 		#Range: 0.0 ~ 1.7976931348623157E308
-		desertCrushDamage = 3200.0
+		desertCrushDamage = 15000.0
 
 	[Spells."Sunken Swell Spell"]
 		#Sunken Swell Spell Cost, Default: 24
@@ -258,7 +258,7 @@
 		flareBombCoolDown = 280
 		#Flare Bomb Spell Damage, Default: 7.0
 		#Range: 0.0 ~ 1.7976931348623157E308
-		flareBombDamage = 35000.0
+		flareBombDamage = 250000.0
 
 	[Spells."Desert Raid Spell"]
 		#Desert Raid Spell Cost, Default: 16
@@ -289,10 +289,10 @@
 		lightningSpearCoolDown = 20
 		#Lightning Spear Spell Damage, Default: 14.0
 		#Range: 0.0 ~ 1.7976931348623157E308
-		lightningSpearDamage = 550.0
+		lightningSpearDamage = 600.0
 		#How much damage Lightning Spear's storm cloud deals, Default: 4.0
 		#Range: 0.0 ~ 1.7976931348623157E308
-		lightningSpearAreaDamage = 150.0
+		lightningSpearAreaDamage = 200.0
 		#How much Hp percentage damage Storm Staff fired Lightning Spear's storm cloud deals, Default: 0.04
 		#Range: 0.0 ~ 1.0
 		lightningSpearHPDamage = 0.0
@@ -376,7 +376,7 @@
 		voidRuneCoolDown = 20
 		#Void Rune Spell Damage, Default: 7.0
 		#Range: 0.0 ~ 1.7976931348623157E308
-		voidRuneDamage = 8000.0
+		voidRuneDamage = 20000.0
 
 	[Spells."Void Vortex Spell"]
 		#Void Vortex Spell Cost, Default: 64
@@ -404,7 +404,7 @@
 		waterSpearCoolDown = 10
 		#Water Spear Spell Damage, Default: 8.0
 		#Range: 0.0 ~ 1.7976931348623157E308
-		waterSpearDamage = 350.0
+		waterSpearDamage = 750.0
 
 	[Spells."Servant Limits"]
 		#Number of Ancient Remnants that an individual player can have, Default: 1

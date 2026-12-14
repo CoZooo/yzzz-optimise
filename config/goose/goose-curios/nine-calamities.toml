@@ -14,13 +14,13 @@
 	min_wand_bonus_percent = 5.0
 	#施法加成持续时间（tick），范围：1-72000
 	#Range: 1 ~ 72000
-	cast_bonus_duration_ticks = 180
+	cast_bonus_duration_ticks = 200
 	#主手魔杖伤害倍率，范围：0.0-10.0
 	#Range: 0.0 ~ 10.0
 	primary_damage_multiplier = 1.0
 	#悬浮副魔杖一同释放时的伤害倍率，范围：0.0-10.0
 	#Range: 0.0 ~ 10.0
-	secondary_damage_multiplier = 0.5
+	secondary_damage_multiplier = 1.0
 	#悬浮副魔杖一同释放时的灵魂能量消耗倍率，范围：0.0-5.0
 	#Range: 0.0 ~ 5.0
 	secondary_soul_cost_multiplier = 1.0

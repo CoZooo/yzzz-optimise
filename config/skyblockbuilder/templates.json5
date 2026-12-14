@@ -33,6 +33,14 @@
         [ 9, 2, 11 ]
       ],
       "west": []
+    },
+    "flesh": {
+      "east": [],
+	  "south": [
+		[ 3, 3, 2 ]
+	  ],
+      "north": [],
+      "west": []
     }
   },
   
@@ -81,7 +89,7 @@
     {
       "name": "flesh",
       "file": "flesh.nbt",
-      "spawns": "default",
+      "spawns": "flesh",
       "surroundingBlocks": "default",
       "spreads": "default"
     }

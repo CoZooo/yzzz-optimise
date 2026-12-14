@@ -34,8 +34,8 @@
 	#Play the custom first-join Skyblock intro cutscene when entering a Skyblock world.
 	#首次进入空岛世界时播放自定义入场动画。
 	enabled = true
-	#Allow holding Space or ESC to skip the Skyblock intro cutscene.
-	#允许长按 Space 或 ESC 跳过空岛入场动画。
+	#Allow holding Space to skip the Skyblock intro cutscene.
+	#允许长按 Space 跳过空岛入场动画。
 	allow_skip = true
 	#Volume multiplier for custom Skyblock intro sound cues (0.0 - 2.0).
 	#空岛入场动画自定义音效音量倍率（0.0 ~ 2.0）。

@@ -332,6 +332,10 @@ craftingTable.addShaped("celestial_artifacts.solar_magnet", <item:celestial_arti
 craftingTable.remove(<item:celestial_artifacts:gluttony_badge>);
 craftingTable.addShaped("celestial_artifacts.gluttony_badge", <item:celestial_artifacts:gluttony_badge>, [[<item:yuusha:stewed_maggot>, <item:call_of_drowner:coral_ingot>, <item:yuusha:stewed_maggot>], [<item:call_of_drowner:coral_ingot>, <item:meetyourfight:phantoplasm>, <item:call_of_drowner:coral_ingot>], [<item:yuusha:stewed_maggot>, <item:call_of_drowner:coral_ingot>, <item:yuusha:stewed_maggot>]]);
 
+//泰坦剑鞘
+craftingTable.remove(<item:celestial_artifacts:titan_scabbard>);
+craftingTable.addShaped("celestial_artifacts.titan_scabbard", <item:celestial_artifacts:titan_scabbard>, [[<item:minecraft:air>, <item:call_of_yucutan:ancient_gold_ingot>, <item:celestial_core:light_fragment>], [<item:cataclysm:essence_of_the_storm>, <item:celestial_artifacts:leech_scabbard>, <item:call_of_yucutan:ancient_gold_ingot>], [<item:minecraft:experience_bottle>, <item:cataclysm:essence_of_the_storm>, <item:minecraft:air>]]);
+
 //深渊意志
 craftingTable.remove(<item:celestial_artifacts:abyss_will_badge>);
 craftingTable.addShaped("celestial_artifacts.abyss_will_badge", <item:celestial_artifacts:abyss_will_badge>, [[<item:celestial_artifacts:nebula_cube>, <item:celestial_artifacts:chaotic_etching>.anyDamage(), <item:celestial_artifacts:nebula_cube>], [<item:goety:withered_manuscript>, <item:cataclysm:cursed_eye>, <item:goety:withered_manuscript>], [<item:celestial_artifacts:nebula_cube>, <item:celestial_artifacts:nihility_etching>.anyDamage(), <item:celestial_artifacts:nebula_cube>]]);

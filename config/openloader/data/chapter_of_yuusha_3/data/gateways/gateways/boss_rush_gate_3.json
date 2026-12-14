@@ -31,7 +31,7 @@
 				{
 					"attribute": "obscure_api:dodge",
 					"operation": "ADDITION",
-					"value": 0.5
+					"value": 0.25
 				},
 				{
                     "attribute": "generic.attack_damage",
@@ -42,7 +42,7 @@
 					"type": "gateways:mob_effect",
 					"effect": {
 						"effect": "endless_slash_curse:damage_resist",
-						"amplifier": 79
+						"amplifier": 69
 					}
 				}
             ],
@@ -95,7 +95,7 @@
 					"type": "gateways:mob_effect",
 					"effect": {
 						"effect": "endless_slash_curse:damage_resist",
-						"amplifier": 79
+						"amplifier": 74
 					}
 				}
             ],
@@ -178,7 +178,7 @@
 					"type": "gateways:mob_effect",
 					"effect": {
 						"effect": "endless_slash_curse:damage_resist",
-						"amplifier": 79
+						"amplifier": 74
 					}
 				}
             ],

@@ -35,9 +35,9 @@ import mods.jeitweaker.Jei;
 <item:goety_cataclysm:ashen_breath_focus>.addTooltip("\u00A7c该聚晶为无属性魔法类型伤害");
 <item:goety_cataclysm:ashen_breath_focus>.addTooltip("\u00A73可通过制作获得");
 
-<item:goety_cataclysm:desert_crush_focus>.addTooltip("\u00A72· 3200 基础伤害");
+<item:goety_cataclysm:desert_crush_focus>.addTooltip("\u00A72· 15000 基础伤害");
 <item:goety_cataclysm:desert_crush_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导1秒后释放，冷却时间2秒，需放入魔杖施法");
-<item:goety_cataclysm:desert_crush_focus>.addTooltip("\u00A7c该聚晶为无属性魔法物理伤害");
+<item:goety_cataclysm:desert_crush_focus>.addTooltip("\u00A7c该聚晶为无属性物理伤害");
 <item:goety_cataclysm:desert_crush_focus>.addTooltip("\u00A73可通过制作获得");
 
 <item:goety_cataclysm:sandstorm_focus>.addTooltip("\u00A72· 825 基础伤害");
@@ -48,12 +48,12 @@ import mods.jeitweaker.Jei;
 <item:goety_cataclysm:void_vortex_focus>.addTooltip("\u00A76需按住右键引导2秒后释放，冷却时间2秒，需放入魔杖施法");
 <item:goety_cataclysm:void_vortex_focus>.addTooltip("\u00A73可通过制作获得");
 
-<item:goety_cataclysm:abyssal_beam_focus>.addTooltip("\u00A72· 4025+目标血量1% 非玩家伤害/段");
+<item:goety_cataclysm:abyssal_beam_focus>.addTooltip("\u00A72· 4200+目标血量1% 非玩家伤害/段");
 <item:goety_cataclysm:abyssal_beam_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导2秒后释放，冷却时间2秒，需放入魔杖施法");
 <item:goety_cataclysm:abyssal_beam_focus>.addTooltip("\u00A7e用深渊魔杖施法会有所加强");
 <item:goety_cataclysm:abyssal_beam_focus>.addTooltip("\u00A73可通过制作获得");
 
-<item:goety_cataclysm:lightning_spear_focus>.addTooltip("\u00A72· 550 基础伤害");
+<item:goety_cataclysm:lightning_spear_focus>.addTooltip("\u00A72· 600 基础伤害");
 <item:goety_cataclysm:lightning_spear_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导1秒后释放，冷却时间1秒，需放入魔杖施法");
 <item:goety_cataclysm:lightning_spear_focus>.addTooltip("\u00A7c该聚晶为雷属性魔法类型伤害");
 <item:goety_cataclysm:lightning_spear_focus>.addTooltip("\u00A7e用风暴魔杖施法会有两道雷槊");
@@ -62,33 +62,33 @@ import mods.jeitweaker.Jei;
 <item:goety_cataclysm:thunder_rage_focus>.addTooltip("\u00A72· 550 基础伤害/段");
 <item:goety_cataclysm:thunder_rage_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导7.5秒后释放，冷却时间2.5秒，需放入魔杖施法");
 <item:goety_cataclysm:thunder_rage_focus>.addTooltip("\u00A7c该聚晶为雷属性魔法类型伤害，女仆无法使用此聚晶");
-<item:goety_cataclysm:thunder_rage_focus>.addTooltip("\u00A7e用风暴魔杖施法会有所加强");
+<item:goety_cataclysm:thunder_rage_focus>.addTooltip("\u00A7e用风暴魔杖施法会有所加强，施法时间无法被缩短");
 <item:goety_cataclysm:thunder_rage_focus>.addTooltip("\u00A73可通过制作获得");
 
-<item:goety_cataclysm:amethyst_cluster_focus>.addTooltip("\u00A72· 250 基础伤害/段");
+<item:goety_cataclysm:amethyst_cluster_focus>.addTooltip("\u00A72· 500 基础伤害/段");
 <item:goety_cataclysm:amethyst_cluster_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导2秒后释放，冷却时间2秒，需放入魔杖施法");
 <item:goety_cataclysm:amethyst_cluster_focus>.addTooltip("\u00A7e用地卜魔杖施法会有所加强");
-<item:goety_cataclysm:amethyst_cluster_focus>.addTooltip("\u00A7c该聚晶为无属性魔法物理伤害");
+<item:goety_cataclysm:amethyst_cluster_focus>.addTooltip("\u00A7c该聚晶为无属性物理伤害");
 <item:goety_cataclysm:amethyst_cluster_focus>.addTooltip("\u00A73可通过制作获得");
 
-<item:goety_cataclysm:water_spear_focus>.addTooltip("\u00A72· 350 基础伤害");
+<item:goety_cataclysm:water_spear_focus>.addTooltip("\u00A72· 750 基础伤害");
 <item:goety_cataclysm:water_spear_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导0.5秒后释放，冷却时间0.5秒，需放入魔杖施法");
-<item:goety_cataclysm:water_spear_focus>.addTooltip("\u00A7e在接触墙面后会发生反射");
-<item:goety_cataclysm:water_spear_focus>.addTooltip("\u00A7c该聚晶为无属性魔法物理伤害");
+<item:goety_cataclysm:water_spear_focus>.addTooltip("\u00A7e在接触墙面后会发生反射，享受精灵花冠饰品加成");
+<item:goety_cataclysm:water_spear_focus>.addTooltip("\u00A7c该聚晶为无属性物理伤害");
 <item:goety_cataclysm:water_spear_focus>.addTooltip("\u00A73可通过制作获得");
 
 <item:goety_cataclysm:storm_serpent_focus>.addTooltip("\u00A72· 2100 基础伤害");
 <item:goety_cataclysm:storm_serpent_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导3.75秒后释放，冷却时间0.5秒，需放入魔杖施法");
 <item:goety_cataclysm:storm_serpent_focus>.addTooltip("\u00A7c该聚晶为无属性魔法类型伤害，女仆无法使用此聚晶");
-<item:goety_cataclysm:storm_serpent_focus>.addTooltip("\u00A7e具有较长的施法时间和极高的单次伤害");
+<item:goety_cataclysm:storm_serpent_focus>.addTooltip("\u00A7e具有较长且无法缩短的施法时间和极高的单次伤害");
 <item:goety_cataclysm:storm_serpent_focus>.addTooltip("\u00A73可通过制作获得");
 
-<item:goety_cataclysm:void_rune_focus>.addTooltip("\u00A72· 8000 基础伤害/段");
+<item:goety_cataclysm:void_rune_focus>.addTooltip("\u00A72· 20000 基础伤害/段");
 <item:goety_cataclysm:void_rune_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导1秒后释放，冷却时间1秒，需放入魔杖施法");
 <item:goety_cataclysm:void_rune_focus>.addTooltip("\u00A7c可放入虚空魔杖内增大作用范围");
 <item:goety_cataclysm:void_rune_focus>.addTooltip("\u00A73可通过制作获得");
 
-<item:goety_cataclysm:flare_bomb_focus>.addTooltip("\u00A72· 35000 基础伤害/段");
+<item:goety_cataclysm:flare_bomb_focus>.addTooltip("\u00A72· 250000 基础伤害/段");
 <item:goety_cataclysm:flare_bomb_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导8秒后释放，冷却时间8秒，需放入魔杖施法");
 <item:goety_cataclysm:flare_bomb_focus>.addTooltip("\u00A7c可放入下界魔杖内增大投掷数量");
 <item:goety_cataclysm:flare_bomb_focus>.addTooltip("\u00A75该聚晶可享受“击中目标造成星裂效果”神化词条");

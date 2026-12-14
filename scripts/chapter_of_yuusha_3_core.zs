@@ -33,7 +33,12 @@ import crafttweaker.api.item.property.Rarity;
 <tag:items:curios:ring>.remove(<item:goose_curios:iaijutsu_ironclad>);
 <tag:items:curios:time>.add(<item:goose_curios:iaijutsu_ironclad>);
 <tag:items:curios:ring>.remove(<item:goose_curios:bookburner_tongue_stud>);
-<tag:items:curios:time>.add(<item:goose_curios:bookburner_tongue_stud>);
+<tag:items:curios:burning_secret>.add(<item:goose_curios:bookburner_tongue_stud>);
+<tag:items:curios:ring>.remove(<item:goose_curios:aphasia_punctuation>);
+<tag:items:curios:charm>.remove(<item:goose_curios:aphasia_punctuation>);
+<tag:items:curios:burning_secret>.add(<item:goose_curios:aphasia_punctuation>);
+<tag:items:curios:charm>.remove(<item:goose_curios:thousand_masks_playbook>);
+<tag:items:curios:burning_secret>.add(<item:goose_curios:thousand_masks_playbook>);
 
 //
 craftingTable.remove(<item:goose_hardtack:goose_hardtack>);

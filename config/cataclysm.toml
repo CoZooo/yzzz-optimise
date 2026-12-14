@@ -216,13 +216,13 @@
 	#Range: 0.0 ~ 1000000.0
 	MonstrosityDamageCap = 1000000.0
 	#Monstrosity's bodyBlocking verdict
-	NetheritemonstrosityBodyBloking = true
+	NetheritemonstrosityBodyBloking = false
 	#Monstrosity's attack Hp Damage
 	#Range: 0.0 ~ 1.0
 	"Monstrosity's attack Hp Damage" = 0.4
 	#Monstrosity's Immune to Long distance attack range.
 	#Range: 1.0 ~ 1000000.0
-	"Monstrosity's prevent attacks from far away Range" = 12.0
+	"Monstrosity's prevent attacks from far away Range" = 16.0
 	#Lava Bomb of Monstrosity's Duration
 	#Range: 1 ~ 10000
 	LavaBombDuration = 350
@@ -233,7 +233,7 @@
 	#Range: 0 ~ 100
 	MonstrosityDamageTime = 10
 	#Monstrosity's block breaking ignore the MobGriefing
-	monstrosityBlockBreaking = true
+	monstrosityBlockBreaking = false
 
 ["Ender Golem"]
 	#Ender Golem's block breaking ignore the MobGriefing
@@ -268,7 +268,7 @@
 	#Range: 0.0 ~ 1000000.0
 	IgnisDamageCap = 1000000.0
 	#Ignis's cracked block breaking ignore the MobGriefing
-	IgnisBlockBreaking = true
+	IgnisBlockBreaking = false
 	#Ignis's DamageTime
 	#Range: 0 ~ 100
 	IgnisDamageTime = 10
@@ -352,7 +352,7 @@
 	#Range: 0.0 ~ 1000000.0
 	LeviathanDamageCap = 1000000.0
 	#Leviathan's block breaking ignore the MobGriefing
-	LeviathanBlockBreaking = true
+	LeviathanBlockBreaking = false
 	#Leviathan Immune Out of Water
 	LeviathanImmuneOutofWater = false
 	#Leviathan's DamageTime

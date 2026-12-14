@@ -1,7 +1,7 @@
 {
 	"type": "apotheosis:attribute",
 	"attribute": "attributeslib:healing_received",
-	"operation": "MULTIPLY_TOTAL",
+	"operation": "MULTIPLY_BASE",
 	"values": {
 		"rare": {
 			"min": 0.10,
@@ -25,6 +25,6 @@
 		}
 	},
 	"types": [
-		"chestplate", "leggings"
+		"helmet", "chestplate", "leggings", "boots"
 	]
 }

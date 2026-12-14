@@ -58,7 +58,7 @@
   "tooltip.cthulhufishing.sculk_ring": "§7当你钓上幽匿鱼类时给予你额外的揭示值（从2点变为4点）",
 
   "tooltip.cthulhufishing.emerald_gold_ring.name": "§b至尊晶戒",
-  "tooltip.cthulhufishing.emerald_gold_ring": "§7快速消耗你的经验，并你每级经验都会增加1%伤害，最高增加125%伤害",
+  "tooltip.cthulhufishing.emerald_gold_ring": "§7快速消耗经验，每级经验增加1%近战伤害，最高增加125%",
 
   "tooltip.cthulhufishing.cthulhu_grimoire.name": "§b克苏鲁咒书",
   "tooltip.cthulhufishing.cthulhu_grimoire": "§7右键召唤触手，触手会将周围生物抛至空中，造成基于生物数量和最大生命值的伤害，揭示值高于3时会召唤更多触手",

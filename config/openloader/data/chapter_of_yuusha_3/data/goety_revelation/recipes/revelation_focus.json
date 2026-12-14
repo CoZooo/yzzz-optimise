@@ -2,7 +2,7 @@
   "type": "goety:ritual",
   "ritual_type": "goety:craft",
   "activation_item": {
-    "item": "goety_revelation:revelation"
+    "item": "cataclysm:flame_eye"
   },
   "craftType": "expert_nether",
   "soulCost": 80000,
@@ -20,6 +20,18 @@
     },
     {
       "item": "goety:ignite_focus"
+    },
+    {
+      "item": "yuusha:blood_star"
+    },
+    {
+      "item": "yuusha:blood_star"
+    },
+    {
+      "item": "yuusha:blood_star"
+    },
+    {
+      "item": "yuusha:blood_star"
     }
   ],
   "result": {

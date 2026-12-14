@@ -72,8 +72,23 @@
 
 "block.sons_of_sins.soul_steel_block": "§e罪魂钢块",
 "block.sons_of_sins.soul_steel_tiles": "§e罪魂钢砖块",
-"block.sons_of_sins.soul_steel_slab": "§e罪魂钢砖楼梯",
-"block.sons_of_sins.soul_steel_stairs": "§e罪魂钢砖台阶",
+"block.sons_of_sins.soul_steel_slab": "§e罪魂钢楼梯",
+"block.sons_of_sins.soul_steel_stairs": "§e罪魂钢台阶",
+"block.sons_of_sins.soul_steel_trapdoor": "§e罪魂钢活板门",
+"block.sons_of_sins.soul_steel_door": "§e罪魂钢门",
+"block.sons_of_sins.soul_steel_slab.description_0": "§5§o非凡的抗性",
+"block.sons_of_sins.soul_steel_trapdoor.description_0": "§5§o非凡的抗性",
+"block.sons_of_sins.soul_steel_stairs.description_0": "§5§o非凡的抗性",
+"block.sons_of_sins.soul_steel_block.description_0": "§5§o非凡的抗性",
+"block.sons_of_sins.soul_steel_tiles.description_0": "§5§o非凡的抗性",
+"block.sons_of_sins.soul_steel_door.description_0": "§5§o非凡的抗性",
+"block.sons_of_sins.ether_lantern": "§e空魂灯笼",
+"block.sons_of_sins.soul_steel_chain": "§e罪魂钢锁链",
+
+"item.sons_of_sins.sinful_shovel.description_0": "§5§o一件来自坟墓之外、坚不可摧的工具",
+"item.sons_of_sins.sinful_axe.description_0": "§5§o一件来自坟墓之外、坚不可摧的工具",
+"item.sons_of_sins.sinful_pickaxe.description_0": "§5§o一件来自坟墓之外、坚不可摧的工具",
+"item.sons_of_sins.sinful_hoe.description_0": "§5§o一件来自坟墓之外、坚不可摧的工具",
 
 "item.sons_of_sins.sickle_of_struggle": "§e困兽镰",
 

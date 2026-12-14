@@ -6,6 +6,7 @@
 		{ item: "goose_curios:iaijutsu_ironclad" }
 		{ item: "goose_curios:bookburner_tongue_stud" }
 		{ item: "goose_curios:thousand_masks_playbook" }
+		{ item: "goose_curios:aphasia_punctuation" }
 	]
 	title: "测试饰品"
 }

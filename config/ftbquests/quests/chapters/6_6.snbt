@@ -384,6 +384,7 @@
 		}
 		{
 			dependencies: ["415CA5A2A9FD668F"]
+			description: ["可享受燃起来效果的加成。"]
 			id: "372B77F63C58FC1D"
 			rewards: [{
 				id: "3364BD30A6B91C22"
@@ -404,6 +405,8 @@
 				"强大，无需多言。也许只有聚晶法术需要用到。"
 				""
 				"&6可上强效、持久附魔，从而提高侵蚀效果和时长。"
+				""
+				"&c月华和阳炎宝石可附加伤害。"
 			]
 			id: "3720A8AABB079DAA"
 			rewards: [{
@@ -444,6 +447,10 @@
 				"&e法术强度只会加强铁之咒语模组的法术，而不会增加聚晶伤害。"
 				""
 				"&6基本只要发展全伤类和神化暴击类的饰品。"
+				""
+				"&c大天使之视对部分聚晶有大幅度加成。"
+				""
+				"&3燃起来效果可让玩家伤害无视目标的无敌帧，但不能破适应。"
 				"{@pagebreak}"
 			]
 			id: "2A7DA3FEBD16800D"
@@ -466,6 +473,20 @@
 				{
 					id: "266D19808E866BE0"
 					item: "goety_revelation:gold_feather"
+					type: "item"
+				}
+				{
+					id: "2E8A0471D662EDE2"
+					item: {
+						Count: 1
+						id: "eidolon:angels_sight"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "1FFE3553168070CB"
+					item: "immortalers_delight:torchflower_mustard"
 					type: "item"
 				}
 			]
@@ -1002,6 +1023,8 @@
 				"腐化聚晶：可配合疾行项链等饰品使用。"
 				""
 				"&e紫晶簇聚晶：可配合大天使之视。"
+				""
+				"&6箭雨聚晶：可搭配精灵系列饰品等增加箭术和投射物伤害的饰品。可突破滑行魔石的防御。"
 			]
 			id: "297D7A45691FFF24"
 			rewards: [{
@@ -1023,6 +1046,11 @@
 				{
 					id: "396A0088043338F9"
 					item: "goety_cataclysm:amethyst_cluster_focus"
+					type: "item"
+				}
+				{
+					id: "074E57A8CBAF7C68"
+					item: "goety:arrow_rain_focus"
 					type: "item"
 				}
 			]
@@ -1100,23 +1128,18 @@
 			}]
 			tasks: [
 				{
-					id: "73561E49C5FDDC41"
-					item: "goety:prisma_beam_focus"
+					id: "46370B9FB8050F5D"
+					item: "goety:tidal_focus"
 					type: "item"
 				}
 				{
-					id: "38D991ADB0A73910"
+					id: "69ADE42EDBF9D458"
 					item: "goety_cataclysm:abyssal_mine_focus"
 					type: "item"
 				}
 				{
-					id: "2D8FB75580DE8D3F"
+					id: "60ECE586A1E4DAFB"
 					item: "goety_cataclysm:abyssal_orb_focus"
-					type: "item"
-				}
-				{
-					id: "46370B9FB8050F5D"
-					item: "goety:tidal_focus"
 					type: "item"
 				}
 			]
@@ -1124,12 +1147,8 @@
 			y: 4.0d
 		}
 		{
-			dependencies: ["0D56F246A16DFF78"]
-			description: [
-				"震撼聚晶：属于近距离攻击，能无视武神女王等天境生物的非近战防护。"
-				""
-				"&6爆发聚晶：可能有用。可配合大天使之视。无法突破部分生物的远程免疫。"
-			]
+			dependencies: ["40E06F248DE97FA1"]
+			description: ["爆发聚晶：可能有用。可配合大天使之视。无法突破部分生物的远程免疫。"]
 			id: "7D7508695402AABD"
 			rewards: [{
 				id: "3B254F80283BAD1D"
@@ -1138,18 +1157,13 @@
 			}]
 			tasks: [
 				{
-					id: "00C349F85B759E24"
-					item: "goety:shocking_focus"
-					type: "item"
-				}
-				{
 					id: "6023A6435CACAA95"
-					item: "goety_cataclysm:sandstorm_focus"
+					item: "goety_cataclysm:desert_crush_focus"
 					type: "item"
 				}
 				{
 					id: "2C2DB76D78438899"
-					item: "goety_cataclysm:desert_crush_focus"
+					item: "goety_cataclysm:sandstorm_focus"
 					type: "item"
 				}
 				{
@@ -1162,7 +1176,7 @@
 			y: 4.0d
 		}
 		{
-			dependencies: ["7D7508695402AABD"]
+			dependencies: ["40E06F248DE97FA1"]
 			description: ["多个黑暗魔杖配合不同的聚晶，可以轮流施法。"]
 			id: "11EC194D760EF755"
 			rewards: [{
@@ -1202,6 +1216,7 @@
 		}
 		{
 			dependencies: ["3AB68645E8EDDDD3"]
+			description: ["该聚晶无法矢量突破，对部分弹射物免疫的生物无法造成伤害。"]
 			id: "70BAEF1C29BC8DE8"
 			rewards: [{
 				id: "1ADA91B1831E179F"
@@ -1218,7 +1233,11 @@
 		}
 		{
 			dependencies: ["3AB68645E8EDDDD3"]
-			description: ["可能有用。尤其是对付较大体型的生物。"]
+			description: [
+				"可能有用。尤其是对付较大体型的生物。"
+				""
+				"&c请勿用来打下界合金巨兽，会导致卡顿。"
+			]
 			id: "1BCDBA868AE44F5C"
 			rewards: [{
 				id: "04E18AAD1C12C2B9"
@@ -1259,6 +1278,7 @@
 		}
 		{
 			dependencies: ["3720A8AABB079DAA"]
+			description: ["低频高单次伤害。"]
 			id: "7C6E3EDDBADB522A"
 			rewards: [{
 				id: "696AA06034D08228"
@@ -1292,17 +1312,41 @@
 		}
 		{
 			dependencies: ["415CA5A2A9FD668F"]
+			description: [
+				"寒寂之花能大幅度提升伤害。"
+				""
+				"&6强效附魔也能大幅提升伤害，可配合神化之书。"
+				""
+				"&c终末之环可以让聚晶无冷却。"
+			]
 			id: "553E6FC86287D9E3"
 			rewards: [{
 				id: "5B9988816F94484F"
 				type: "xp"
 				xp: 100
 			}]
-			tasks: [{
-				id: "04ADDDDDA6AB9104"
-				item: "goety_revelation:ice_focus"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "04ADDDDDA6AB9104"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								Items: [ ]
+								Size: 1
+								slot: 0
+							}
+						}
+						id: "goety_revelation:frostbloom_staff"
+					}
+					type: "item"
+				}
+				{
+					id: "5A58C9CE645060B0"
+					item: "goety_revelation:ice_focus"
+					type: "item"
+				}
+			]
 			x: 11.0d
 			y: 2.5d
 		}
@@ -1325,42 +1369,27 @@
 		}
 		{
 			dependencies: ["512841FB2B5DD63D"]
+			description: ["也许有用。"]
 			id: "1C9125155A648202"
 			rewards: [{
 				id: "1553972CC111CDD4"
 				type: "xp"
 				xp: 100
 			}]
-			tasks: [{
-				id: "522D25BE02BDB304"
-				item: "goety_revelation:frostbloom_staff"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "155445E546A2DA82"
+					item: "goety_revelation:wither_quietus_focus"
+					type: "item"
+				}
+				{
+					id: "173D1CBD477FC010"
+					item: "goety_revelation:revelation_focus"
+					type: "item"
+				}
+			]
 			x: 9.5d
 			y: 5.5d
-		}
-		{
-			dependencies: ["415CA5A2A9FD668F"]
-			description: [
-				"箭雨聚晶：可搭配精灵系列饰品等增加箭术和投射物伤害的饰品。可突破滑行魔石的防御。"
-				""
-				"&eJEI搜索“箭术 ”和“投射物”可查看相关内容。"
-				""
-				"&6远古遗魂在当前阶段可能较为难打。"
-			]
-			id: "0D56F246A16DFF78"
-			rewards: [{
-				id: "1CDF4F4F54383CD8"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "093849F945603761"
-				item: "goety:arrow_rain_focus"
-				type: "item"
-			}]
-			x: 3.5d
-			y: 2.5d
 		}
 		{
 			dependencies: ["372B77F63C58FC1D"]
@@ -1427,7 +1456,9 @@
 			description: [
 				"闪电聚晶：配合寻位眼镜能够锁定目标，可对付部分飞行、水生目标等。"
 				""
-				"&6雷霆之怒聚晶：可配合大天使之视。"
+				"&6雷霆之怒聚晶：可能会把科尼丽亚船长幽灵大幅度击退。后续可配合大天使之视。"
+				""
+				"&e卫射聚晶：同时造成物理和魔法伤害。"
 			]
 			id: "22EBAB151725F6DA"
 			rewards: [{
@@ -1449,6 +1480,11 @@
 				{
 					id: "46EF413A2FB98BED"
 					item: "goety_cataclysm:storm_serpent_focus"
+					type: "item"
+				}
+				{
+					id: "044D1BFBF63CAD81"
+					item: "goety:prisma_beam_focus"
 					type: "item"
 				}
 			]
@@ -1541,7 +1577,11 @@
 		}
 		{
 			dependencies: ["372B77F63C58FC1D"]
-			description: ["击杀特定首领可获得毒镖、火球、凋零、冰刺聚晶。也可通过制作获得。"]
+			description: [
+				"击杀特定首领可获得毒镖、火球、凋零、冰刺聚晶。也可通过制作获得。"
+				""
+				"&6轰击聚晶：需配合下界魔杖和下界长袍。"
+			]
 			id: "01A0974AFB6128B2"
 			rewards: [{
 				id: "570939AD6BA266BF"
@@ -1597,21 +1637,239 @@
 			}]
 			tasks: [
 				{
-					id: "676C69E2F5AF35D5"
-					item: "goety:cursed_ingot"
+					id: "7A836F8D7A0BE561"
+					item: {
+						Count: 1
+						id: "goety:black_iron_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
-					id: "287AC57960958A88"
-					item: "yuusha:ink_heart"
+					id: "04BFB490AA2894F4"
+					item: {
+						Count: 1
+						id: "goety:black_iron_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
-					id: "1BD4EAF2DA673A27"
-					item: "yuusha:ignitium_star"
+					id: "7F99CEB096250383"
+					item: {
+						Count: 1
+						id: "goety:black_iron_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "51FCB7B100B3632C"
+					item: {
+						Count: 1
+						id: "goety:black_iron_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "67C5F74C4B3655DC"
+					item: {
+						Count: 1
+						id: "goety_revelation:spectre_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0FACEAAAE9A572FE"
+					item: {
+						Count: 1
+						id: "goety_revelation:spectre_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "584D0D7C362585EC"
+					item: {
+						Count: 1
+						id: "goety_revelation:spectre_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "56527A4836850D1D"
+					item: {
+						Count: 1
+						id: "goety_revelation:spectre_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "50F1C84238B70EEC"
+					item: {
+						Count: 1
+						id: "goety_revelation:spider_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "66C5CE56CDB842FD"
+					item: {
+						Count: 1
+						id: "goety_revelation:spider_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6B1DECBC8C6C3943"
+					item: {
+						Count: 1
+						id: "goety_revelation:spider_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1D06A37D0E68ECD0"
+					item: {
+						Count: 1
+						id: "goety_revelation:spider_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "251A94B124618CE8"
+					item: {
+						Count: 1
+						id: "goety_revelation:spectre_darkmage_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "68DEF26AA91E3CB6"
+					item: {
+						Count: 1
+						id: "goety_revelation:spectre_darkmage_chestplate"
+						tag: {
+							Damage: 0
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "481FD01052B0E634"
+					item: {
+						Count: 1
+						id: "goety_revelation:spectre_darkmage_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6DE39E495A4DA1DC"
+					item: {
+						Count: 1
+						id: "goety_revelation:spectre_darkmage_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "059ADD1AFE8C70E3"
+					item: {
+						Count: 1
+						id: "goety_revelation:spider_darkmage_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1700784EE4B2137D"
+					item: {
+						Count: 1
+						id: "goety_revelation:spider_darkmage_chestplate"
+						tag: {
+							Damage: 0
+							ISB_Spells: {
+								data: [ ]
+								maxSpells: 1
+								mustEquip: 1b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0F44184816062594"
+					item: {
+						Count: 1
+						id: "goety_revelation:spider_darkmage_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2D292CB1664F6DBD"
+					item: {
+						Count: 1
+						id: "goety_revelation:spider_darkmage_boots"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 			]
+			title: "诡厄巫法聚晶套装"
 			x: -4.0d
 			y: 4.0d
 		}
@@ -1748,8 +2006,48 @@
 					type: "item"
 				}
 				{
-					id: "1414DBEA5EE2686E"
-					item: "goety:nameless_staff"
+					id: "1B3AAD7172B37A26"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								Items: [ ]
+								Size: 1
+								slot: 0
+							}
+						}
+						id: "goety:geo_staff"
+					}
+					type: "item"
+				}
+				{
+					id: "5D2F4C2CC10AE79D"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								Items: [ ]
+								Size: 1
+								slot: 0
+							}
+						}
+						id: "goety:void_staff"
+					}
+					type: "item"
+				}
+				{
+					id: "16A720A39FBE3127"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								Items: [ ]
+								Size: 1
+								slot: 0
+							}
+						}
+						id: "goety:nameless_staff"
+					}
 					type: "item"
 				}
 			]
@@ -2497,6 +2795,27 @@
 			]
 			x: 3.5d
 			y: -2.0d
+		}
+		{
+			dependencies: ["415CA5A2A9FD668F"]
+			description: [
+				"震撼聚晶：属于近距离攻击，能无视武神女王等天境生物的非近战防护。"
+				""
+				"&6远古遗魂在当前阶段可能较为难打。"
+			]
+			id: "40E06F248DE97FA1"
+			rewards: [{
+				id: "25F888D69B63F6D9"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "2751CEB7989A59CD"
+				item: "goety:shocking_focus"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.5d
 		}
 	]
 	subtitle: [

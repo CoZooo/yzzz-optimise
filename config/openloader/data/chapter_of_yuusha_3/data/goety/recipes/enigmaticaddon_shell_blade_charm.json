@@ -1,0 +1,33 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "celestial_artifacts:demon_curse"
+  },
+  "craftType": "forge",
+  "soulCost": 80000,
+  "duration": 10,
+  "ingredients": [
+    {
+      "item": "yuusha:emper_core"
+    },
+    {
+      "item": "yuusha:chaos_star"
+    },
+    {
+      "item": "stalwart_dungeons:ancient_fire"
+    },
+    {
+      "item": "stalwart_dungeons:awful_crystal"
+    },
+    {
+      "item": "cataclysm:ignitium_ingot"
+    },
+    {
+      "item": "cataclysm:monstrous_horn"
+    }
+  ],
+  "result": {
+    "item": "enigmaticaddons:hell_blade_charm"
+  }
+}
