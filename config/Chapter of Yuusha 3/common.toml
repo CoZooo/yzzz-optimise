@@ -3,28 +3,28 @@
 [goetySettings]
 	#绝对零度聚晶非霜冻类型魔杖光环基础伤害
 	#Range: 0.0 ~ 3.4028234663852886E38
-	nonFrostWandAuraBaseDamage = 30.0
+	nonFrostWandAuraBaseDamage = 1000.0
 	#绝对零度聚晶非霜冻类型魔杖光环强效加成
 	#Range: 0.0 ~ 3.4028234663852886E38
-	nonFrostWandAuraPotencyBonus = 10.0
+	nonFrostWandAuraPotencyBonus = 500.0
 	#绝对零度聚晶霜冻类型魔杖光环基础伤害
 	#Range: 0.0 ~ 3.4028234663852886E38
-	frostWandAuraBaseDamage = 750.0
+	frostWandAuraBaseDamage = 1000.0
 	#绝对零度聚晶霜冻类型魔杖光环强效加成
 	#Range: 0.0 ~ 3.4028234663852886E38
-	frostWandAuraPotencyBonus = 250.0
+	frostWandAuraPotencyBonus = 500.0
 	#绝对零度聚晶非霜冻类型魔杖冰刺基础伤害
 	#Range: 0.0 ~ 3.4028234663852886E38
-	nonFrostWandIcicleBaseDamage = 30.0
+	nonFrostWandIcicleBaseDamage = 3000.0
 	#绝对零度聚晶非霜冻类型魔杖冰刺强效加成
 	#Range: 0.0 ~ 3.4028234663852886E38
-	nonFrostWandIciclePotencyBonus = 10.0
+	nonFrostWandIciclePotencyBonus = 500.0
 	#绝对零度聚晶霜冻类型魔杖冰刺基础伤害
 	#Range: 0.0 ~ 3.4028234663852886E38
-	frostWandIcicleBaseDamage = 2250.0
+	frostWandIcicleBaseDamage = 3000.0
 	#绝对零度聚晶霜冻类型魔杖冰刺强效加成
 	#Range: 0.0 ~ 3.4028234663852886E38
-	frostWandIciclePotencyBonus = 250.0
+	frostWandIciclePotencyBonus = 500.0
 	#弱化聚晶侵蚀默认等级
 	#Range: 0 ~ 255
 	weakeningSappedDefault = 2
@@ -52,7 +52,7 @@
 	configSyncEnabled = false
 	#限制玩家连续使用物品的间隔
 	#Range: > 0
-	useCooldown = 2
+	useCooldown = 1
 
 	#自动装备饰品配置
 	[coreSettings.autoEquipCurioSettings]

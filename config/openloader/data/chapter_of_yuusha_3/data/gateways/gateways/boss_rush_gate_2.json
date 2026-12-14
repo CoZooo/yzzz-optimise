@@ -475,13 +475,13 @@
 				{
 					"attribute": "obscure_api:dodge",
 					"operation": "ADDITION",
-					"value": 0.5
+					"value": 0.25
 				},
 				{
 					"type": "gateways:mob_effect",
 					"effect": {
 						"effect": "endless_slash_curse:damage_resist",
-						"amplifier": 49
+						"amplifier": 24
 					}
 				}
             ],

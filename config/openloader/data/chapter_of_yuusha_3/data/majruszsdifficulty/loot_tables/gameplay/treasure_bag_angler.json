@@ -54,7 +54,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:fishing_rod",
-          "weight": 70,
+          "weight": 40,
           "quality": 0,
           "functions": [
             {
@@ -72,20 +72,20 @@
         {
           "type": "minecraft:item",
           "name": "rsinfinitybooster:infinity_card",
-          "weight": 10,
-          "quality": 1
+          "weight": 20,
+          "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "rsinfinitybooster:dimension_card",
-          "weight": 5,
-          "quality": 1
+          "weight": 10,
+          "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "yuusha:qb",
-          "weight": 15,
-          "quality": 1,
+          "weight": 30,
+          "quality": 0,
           "functions": [
             {
               "function": "minecraft:set_count",

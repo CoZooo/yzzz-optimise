@@ -1,27 +1,35 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "pattern": [
-    "abc",
-    "bdb",
-    "cba"
+  "type": "embers:alchemy",
+  "aspects": [
+    {
+      "tag": "embers:aspectus/dawnstone"
+    }
   ],
-  "key": {
-    "a": {
-      "item": "yuusha:moon_core"
-    },
-    "b": {
-      "item": "irons_spellbooks:arcane_salvage"
-    },
-    "c": {
+  "inputs": [
+    {
       "item": "reliquary:phoenix_down"
     },
-    "d": {
-      "item": "irons_spellbooks:keeper_flamberge"
+    {
+      "item": "irons_spellbooks:arcane_salvage"
+    },
+    {
+      "item": "yuusha:moon_core"
+    },
+    {
+      "item": "reliquary:phoenix_down"
+    },
+    {
+      "item": "irons_spellbooks:arcane_salvage"
+    },
+    {
+      "item": "yuusha:moon_core"
     }
-  },
-  "result": {
+  ],
+  "output": {
     "item": "lost_aether_content:phoenix_sword",
-    "count": 1
+	"count": 1
+  },
+  "tablet": {
+    "item": "irons_spellbooks:keeper_flamberge"
   }
 }

@@ -9,7 +9,8 @@
 		"minecraft:the_nether",
 		"minecraft:the_end"
 	],
-	"bonuses": [{
+	"bonuses": [
+		{
 			"type": "apotheosis:attribute",
 			"gem_class": {
 				"key": "ranged_weapon",

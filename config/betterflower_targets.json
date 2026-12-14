@@ -1,0 +1,14 @@
+{
+  "provide_effect": [
+    "minecraft:poison"
+  ],
+  "immunity_effect": [
+    "goety:explosive",
+    "gunsmithlib:crossfire",
+    "infinite_abyss:ethereal_resistance",
+    "minecraft:absorption"
+  ],
+  "attribute": [
+    "obscure_api:critical_hit"
+  ]
+}

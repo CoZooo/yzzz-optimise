@@ -1,16 +1,16 @@
 
 [performance]
-	#Maximum foods consumed per server tick while eating hardtack. Set to -1 for no limit, or a positive integer >= 1 (0 is not allowed).
+	#Maximum foods consumed per server tick (-1 = no limit, or >= 1).
 	foodsPerTick = -1
-	#How hardtack use duration is calculated. Allowed values: cumulative, fixed. cumulative sums all stored food use times; fixed uses a single configured duration.
+	#How hardtack use duration is calculated: cumulative or fixed.
 	eatTimeMode = "cumulative"
 	#Use duration in ticks when eatTimeMode is fixed.
 	#Range: > 1
 	fixedEatTimeTicks = 32
-	#Maximum uneaten edible food entries queried per Refined Storage collect action (uses O(1) indexed lookup by food item). Set to -1 for no limit. Max: 100000.
+	#Maximum uneaten edible food entries queried per RS collect (-1 = no limit).
 	#Range: -1 ~ 100000
 	maxRsScanEntries = 5000
-	#Maximum foods collected from Refined Storage per collect action. Set to -1 for storage limit (8192). Max: 8192.
+	#Maximum foods collected from RS (-1 = storage limit 8192).
 	#Range: -1 ~ 8192
 	maxRsCollectedFoods = 8192
 

@@ -146,12 +146,13 @@
 <item:yuusha:focus_5_none>.addTooltip("\u00A7c在「无赎」章节提交任务后才可开启后续任务");
 <item:yuusha:focus_6_sword>.addTooltip("\u00A77据说这是来自神秘时代的失落之物");
 <item:yuusha:focus_6_sword>.addTooltip("\u00A7c在「星落」章节提交任务后才可开启后续任务");
-<item:yuusha:focus_6_sword>.addTooltip("\u00A7e在「魔爆」章节有另外的隐藏路线可选");
+<item:yuusha:focus_6_sword>.addTooltip("\u00A7e在「魔爆」章节有另外的路线可选");
 <item:yuusha:focus_7>.addTooltip("\u00A77据说这是来自神秘时代的失落之物");
 <item:yuusha:focus_8>.addTooltip("\u00A77据说这是来自神秘时代的失落之物");
+<item:yuusha:focus_8>.addTooltip("\u00A76在「领航员」章节可选隐藏的仅供测试的路线");
 <item:yuusha:focus_9>.addTooltip("\u00A77据说这是来自神秘时代的失落之物");
 <item:yuusha:focus_9>.addTooltip("\u00A7c在「唤灵」章节提交任务后才可开启后续任务");
-<item:yuusha:focus_9>.addTooltip("\u00A7e在「领航员」章节有另外的隐藏路线可选");
+<item:yuusha:focus_9>.addTooltip("\u00A7e在「领航员」章节有另外的路线可选");
 
 <item:yuusha:fake_knowledge_book>.addTooltip("\u00A77据说这是来自神秘时代的失落之物");
 <item:yuusha:fake_knowledge_book>.addTooltip("\u00A7c只能通过任务奖励获取");
@@ -293,7 +294,7 @@ craftingTable.addShaped("yuusha.fake_box.3", <item:yuusha:fake_box>, [[<item:emb
 craftingTable.addShaped("yuusha.fake_box.4", <item:yuusha:fake_box>, [[<item:embers:isolated_materia>, <item:nethersdelight:propelpearl>, <item:embers:isolated_materia>], [<item:forbidden_arcanus:arcane_crystal_dust>, <item:tacz:ammo_box>.withTag({Level: 2}), <item:forbidden_arcanus:arcane_crystal_dust>], [<item:embers:isolated_materia>, <item:nethersdelight:propelpearl>, <item:embers:isolated_materia>]]);
 
 //剑坯
-craftingTable.addShaped("yuusha.awakened_ichorium_sword", <item:yuusha:awakened_ichorium_sword>.withTag({Unbreakable: 1 as int}), [[<item:minecraft:air>, <item:avaritia:endest_pearl>, <item:minecraft:air>], [<item:avaritia:neutron_ingot>, <item:callfromthedepth_:soul_blade>.withTag({Unbreakable: 1 as int}), <item:avaritia:neutron_ingot>], [<item:minecraft:air>, <item:avaritia:endest_pearl>, <item:minecraft:air>]]);
+craftingTable.addShaped("yuusha.awakened_ichorium_sword", <item:yuusha:awakened_ichorium_sword>.withTag({Unbreakable: 1 as int}), [[<item:minecraft:air>, <item:avaritia:endest_pearl>, <item:minecraft:air>], [<item:avaritia:neutron_ingot>, <item:minecraft:netherite_sword>.withTag({Unbreakable: 1 as int}), <item:avaritia:neutron_ingot>], [<item:minecraft:air>, <item:avaritia:endest_pearl>, <item:minecraft:air>]]);
 
 //帝具核心
 craftingTable.addShaped("yuusha.emper_core", <item:yuusha:emper_core>, [[<item:yuusha:orichalcum>, <item:enigmaticlegacy:unholy_grail>, <item:yuusha:orichalcum>], [<item:locusazzurro_icaruswings:golden_apple_growth_infused_mead>, <item:angelcraft_bosses:recompensa_boss>, <item:locusazzurro_icaruswings:golden_apple_growth_infused_mead>], [<item:yuusha:orichalcum>, <item:yuusha:light_guardian_heart>, <item:yuusha:orichalcum>]]);

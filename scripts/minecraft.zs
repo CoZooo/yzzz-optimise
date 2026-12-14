@@ -140,7 +140,8 @@ import crafttweaker.api.recipe.Brewing;
 <item:minecraft:trident>.anyDamage().addTooltip("\u00A7e在海底神庙可找到，海底神庙详见天顶巨兽章节远古守卫者任务");
 
 <item:minecraft:cobweb>.addTooltip("\u00A76在下界、阿比斯之渊、死寂之海维度放置时会转化为蜘蛛之母巢穴");
-<item:minecraft:cobweb>.addTooltip("\u00A7e破坏蜘蛛之母巢穴会召唤出育母蜘蛛");
+<item:minecraft:cobweb>.addTooltip("\u00A7c破坏蜘蛛之母巢穴会召唤出育母蜘蛛");
+<item:minecraft:cobweb>.addTooltip("\u00A7e蜘蛛网右击沙子可转变为有矿物的可疑沙子");
 
 <item:minecraft:beehive>.addTooltip("\u00A7c用玻璃瓶可右击抓蜜蜂");
 <item:minecraft:sweet_berries>.addTooltip("\u00A76甜浆果丛自然生成于所有针叶林生物群系变种");

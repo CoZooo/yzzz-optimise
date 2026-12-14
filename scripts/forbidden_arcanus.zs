@@ -198,6 +198,9 @@ craftingTable.addShapeless("forbidden_arcanus.dark_rune.2", <item:forbidden_arca
 //腐烂皮革
 <tag:items:forge:leather>.remove(<item:forbidden_arcanus:rotten_leather>);
 
+//
+<tag:items:chapter_of_yuusha_3_core:wand>.add(<item:forbidden_arcanus:draco_arcanus_scepter>);
+
 //暗黑下界之星
 <tag:items:forge:nether_stars>.remove(<item:forbidden_arcanus:dark_nether_star>);
 
@@ -301,7 +304,7 @@ craftingTable.remove(<item:forbidden_arcanus:draco_arcanus_scepter>);
 
 //神秘天龙剑
 craftingTable.remove(<item:forbidden_arcanus:draco_arcanus_sword>);
-craftingTable.addShaped("forbidden_arcanus.draco_arcanus_sword", <item:forbidden_arcanus:draco_arcanus_sword>, [[<item:minecraft:air>, <item:enigmaticlegacy:astral_dust>, <item:enigmaticlegacy:astral_dust>], [<item:minecraft:dragon_breath>, <item:graveyard:white_bone_staff>, <item:enigmaticlegacy:astral_dust>], [<item:forbidden_arcanus:draco_arcanus_staff>, <item:minecraft:dragon_breath>, <item:minecraft:air>]]);
+//craftingTable.addShaped("forbidden_arcanus.draco_arcanus_sword", <item:forbidden_arcanus:draco_arcanus_sword>, [[<item:minecraft:air>, <item:enigmaticlegacy:astral_dust>, <item:enigmaticlegacy:astral_dust>], [<item:minecraft:dragon_breath>, <item:graveyard:white_bone_staff>, <item:enigmaticlegacy:astral_dust>], [<item:forbidden_arcanus:draco_arcanus_staff>, <item:minecraft:dragon_breath>, <item:minecraft:air>]]);
 
 //
 recipes.addJsonRecipe("forbidden_arcanus.dark_nether_star.prot",{

@@ -1,0 +1,26 @@
+{
+  "type": "aetherworks:tool_station",
+  "inputs": [
+    {
+      "item": "enigmaticlegacy:astral_dust"
+    },
+    {
+      "item": "apotheosis:infused_breath"
+    },
+    {
+      "item": "graveyard:white_bone_staff"
+    },
+    {
+      "item": "apotheosis:infused_breath"
+    },
+    {
+      "item": "enigmaticlegacy:astral_dust"
+    }
+  ],
+  "output": {
+    "item": "forbidden_arcanus:draco_arcanus_sword",
+    "count": 1
+  },
+  "temperature": 2800,
+  "temperature_rate": 12.0
+}

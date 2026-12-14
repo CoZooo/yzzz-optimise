@@ -142,9 +142,6 @@ Jei.hideIngredient(<item:sons_of_sins:osseous_hoe>);
 craftingTable.remove(<item:sons_of_sins:osseous_sword>);
 craftingTable.addShaped("sons_of_sins.osseous_sword", <item:sons_of_sins:osseous_sword>, [[<item:minecraft:air>, <item:minecraft:air>, <item:mutantmonsters:mutant_skeleton_limb>], [<item:minecraft:air>, <item:mutantmonsters:mutant_skeleton_limb>, <item:minecraft:air>], [<item:wizards_reborn:arcane_wood_branch>, <item:minecraft:air>, <item:minecraft:air>]]);
 
-//替换
-//craftingTable.addShapeless("sons_of_sins.touch_of_greed", <item:sons_of_sins:touch_of_greed>, [<item:sons_of_sins:cursed_head>.anyDamage()]);
-
 //飘浮药水
 stoneCutter.addRecipe("apotheosis.levitation.blazing_heart", <item:minecraft:splash_potion>.withTag({CustomPotionEffects: [{"forge:id": "minecraft:levitation", Ambient: 0, CurativeItems: [{id: "minecraft:milk_bucket", Count: 1}], ShowIcon: 1, ShowParticles: 1, Duration: 3600, Id: 117, Amplifier: 0}], brewXpAwarded: 1, display: {Name: "{\"translate\":\"majruszsaccessories.bonuses.potion_name\",\"italic\":false}"}}) * 4, <item:sons_of_sins:blazing_heart>);
 stoneCutter.addRecipe("apotheosis.levitation.spider_heart", <item:minecraft:splash_potion>.withTag({CustomPotionEffects: [{"forge:id": "minecraft:levitation", Ambient: 0, CurativeItems: [{id: "minecraft:milk_bucket", Count: 1}], ShowIcon: 1, ShowParticles: 1, Duration: 3600, Id: 117, Amplifier: 0}], brewXpAwarded: 1, display: {Name: "{\"translate\":\"majruszsaccessories.bonuses.potion_name\",\"italic\":false}"}}) * 4, <item:sons_of_sins:spider_heart>);

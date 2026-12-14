@@ -26,11 +26,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "immortalers_delight:zea_pancake_slice",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
           "name": "immortalers_delight:peatic_musa_salad",
           "weight": 1
         },
@@ -52,11 +47,6 @@
         {
           "type": "minecraft:item",
           "name": "immortalers_delight:pearlipearl_tart",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "immortalers_delight:bowl_of_millenian_bamboo",
           "weight": 1
         },
         {

@@ -203,7 +203,7 @@
 			apostleToughness = 100.0
 			#The maximum amount of damage an Apostle can attain per hit, Default: 20.0
 			#Range: 1.0 ~ 1.7976931348623157E308
-			apostleDamageCap = 500.0
+			apostleDamageCap = 1000.0
 
 		[Attributes.Bosses.Vizier]
 			#How much Max Health Viziers have, Default: 300.0
@@ -211,7 +211,7 @@
 			vizierHealth = 555000.0
 			#The maximum amount of damage a Vizier can attain per hit, Default: 20.0
 			#Range: 1.0 ~ 1.7976931348623157E308
-			vizierDamageCap = 1000000.0
+			vizierDamageCap = 1.0E10
 
 	[Attributes."Summoned Mobs"]
 
@@ -781,7 +781,7 @@
 			redstoneCubeDamage = 7500.0
 			#The maximum amount of damage an Redstone Monstrosities can attain per hit, Default: 25.0
 			#Range: 1.0 ~ 1.7976931348623157E308
-			redstoneMonstrosityDamageCap = 1000000.0
+			redstoneMonstrosityDamageCap = 1.0E10
 			#How much following/detection range Redstone Cubes have, Default: 16.0
 			#Range: 1.0 ~ 2048.0
 			redstoneCubeFollowRange = 16.0

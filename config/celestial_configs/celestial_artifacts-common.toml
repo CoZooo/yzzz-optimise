@@ -334,7 +334,7 @@
 	sacrificialObjectHeritage = 1.0
 	#Sacrificial Object :death sacrifice chance
 	#Range: 0.01 ~ 1.0
-	sacrificialObjectSacrifice = 0.65
+	sacrificialObjectSacrifice = 0.75
 	#Soul Box: chance to inflict shatter effect
 	#Range: 0.01 ~ 1.0
 	soulBoxShatterChance = 0.5

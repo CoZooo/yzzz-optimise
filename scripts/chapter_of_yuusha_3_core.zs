@@ -30,6 +30,11 @@ import crafttweaker.api.item.property.Rarity;
 <tag:items:curios:ring>.remove(<item:goose_curios:cyber_psychosis>);
 <tag:items:curios:burning_secret>.add(<item:goose_curios:cyber_psychosis>);
 
+<tag:items:curios:ring>.remove(<item:goose_curios:iaijutsu_ironclad>);
+<tag:items:curios:time>.add(<item:goose_curios:iaijutsu_ironclad>);
+<tag:items:curios:ring>.remove(<item:goose_curios:bookburner_tongue_stud>);
+<tag:items:curios:time>.add(<item:goose_curios:bookburner_tongue_stud>);
+
 //
 craftingTable.remove(<item:goose_hardtack:goose_hardtack>);
 craftingTable.addShapeless("goose_hardtack.goose_hardtack", <item:goose_hardtack:goose_hardtack>, [<item:farmersdelight:wheat_dough>, <item:youkaishomecoming:bowl_of_cream>, <item:crockpot:syrup>]);

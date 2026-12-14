@@ -6,7 +6,7 @@
 <item:endrem:cold_eye>.addTooltip("\u00A76相关内容详见末路之地章节");
 <item:endrem:corrupted_eye>.addTooltip("\u00A7c在掠夺者前哨站等灾厄建筑的宝箱中必定能找到");
 <item:endrem:corrupted_eye>.addTooltip("\u00A76相关内容详见末路之地章节");
-<item:endrem:corrupted_eye>.addTooltip("\u00A7e新增击杀灾厄叛乱者有几率获得");
+<item:endrem:corrupted_eye>.addTooltip("\u00A7e新增击杀灾厄蜘蛛有几率获得");
 <item:endrem:lost_eye>.addTooltip("\u00A7c在废弃矿洞、要塞的宝箱中必定能找到");
 <item:endrem:lost_eye>.addTooltip("\u00A76相关内容详见末路之地章节");
 <item:endrem:nether_eye>.addTooltip("\u00A7c在下界要塞的宝箱中有大几率找到");

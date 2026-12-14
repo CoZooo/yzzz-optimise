@@ -21,7 +21,30 @@
     "默认三段都是空列表（不启用任何归墟掉落）；把生物条目写进对应列表即可启用。",
     "修改后需重启游戏（服务器）生效。"
   ],
-  "zhongsheng_blood_pill": [],
-  "dragon_scale_fruit": [],
-  "divine_demon_blood": []
+  "zhongsheng_blood_pill": [
+    {
+      "id": "minecraft:zombie",
+      "percent": 1.0,
+      "max_dry": 2,
+      "min_kill": 1,
+      "max_drops": 5,
+      "max_kill": 4
+    }
+  ],
+  "dragon_scale_fruit": [
+    {
+      "id": "minecraft:stray",
+      "percent": 1.0,
+      "max_dry": 2,
+      "min_kill": 1,
+      "max_drops": 5,
+      "max_kill": 100
+    }
+  ],
+  "divine_demon_blood": [
+    {
+      "id": "minecraft:skeleton",
+      "percent": 100.0
+    }
+  ]
 }

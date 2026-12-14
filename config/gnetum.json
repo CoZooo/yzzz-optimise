@@ -9,10 +9,22 @@
     "value": "OFF"
   },
   "numberOfPasses": 3,
-  "maxFps": 20,
+  "maxFps": 90,
   "screenMaxFps": 20,
   "mapVanillaElements": {
     "minecraft:record_overlay": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "goety:static_overlay": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "aether:aether_portal_overlay": {
       "enabled": {
         "value": "AUTO"
       },
@@ -24,13 +36,331 @@
       },
       "pass": 1
     },
+    "l2itemselector:tool_select": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
     "minecraft:jump_bar": {
       "enabled": {
         "value": "AUTO"
       },
       "pass": 2
     },
+    "embers:shifting_scales_particles": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "aetherworks:aw_overlay": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
     "minecraft:fps_graph": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "armorpointspp:debug": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "irons_spellbooks:spell_bar": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 2
+    },
+    "patchouli:multiblock_progress": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "tacz:tac_interact_key_overlay": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "structure_gel:building_tool_overlay": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "rough_blade:skill_bar": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 2
+    },
+    "relics:active_abilities": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 1
+    },
+    "aether:remedy_vignette": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "goose_universalcapsule:capsule_hud": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "majruszlibrary:bleeding": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 1
+    },
+    "goety:current_focus_hud": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 2
+    },
+    "embers:embers_ingame_overlay": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "aether:moa_jumps": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "armorpointspp:health_text": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "tacz:tac_gun_hud_overlay": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "forbidden_arcanus:obsidian_skull": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 2
+    },
+    "elaris:debug_hud": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "minecraft:hotbar": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 1
+    },
+    "rs_integration:lithum_altar_hud": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "youkaishomecoming:info_tile": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "minecraft:potion_icons": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "forbidden_arcanus:flight_timer": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 2
+    },
+    "artifacts:artifact_cooldowns": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 1
+    },
+    "forbidden_arcanus:sanity_meter": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 2
+    },
+    "inventoryhud:armor": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "pmmo:tutorial": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "gnetum:minecraft_hand": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 1
+    },
+    "aether:inebriation_vignette": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "illageandspillage:jumpscare": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 1
+    },
+    "inventoryhud:potion": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "minecraft:item_name": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "yes_steve_model:ysm_loading_state": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "goety:ravager_roar_hud": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 1
+    },
+    "minecraft:experience_bar": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 2
+    },
+    "minecraft:scoreboard": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "rs_integration:anvil_hud": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "touhou_little_maid:tlm_broom_tips": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "champions:champions_health_overlay": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "rough_blade:sakura_value": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 2
+    },
+    "minecraft:subtitles": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "youkaishomecoming:cuisine_hint": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "minecraft:chat_panel": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "embers:winding_gears_spring_top": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 2
+    },
+    "aether:hammer_cooldown": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "power_of_the_void:battery": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "irons_spellbooks:mana_overlay": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 2
+    },
+    "tacz:tac_kill_amount_overlay": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "illageandspillage:webbed": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 1
+    },
+    "lost_aether_content:moa_speed_modifier": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 2
+    },
+    "patchouli:book_right_click": {
       "enabled": {
         "value": "AUTO"
       },
@@ -48,7 +378,49 @@
       },
       "pass": 2
     },
+    "rough_blade:power_overlay": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 2
+    },
     "yes_steve_model:ysm_extra_player": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "reliquary:reliquary_hud": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 1
+    },
+    "pmmo:overlay_icons": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "youkaishomecoming:power_info": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "irons_spellbooks:screen_effects": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "touhou_little_maid:tlm_maid_tips": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "armorpointspp:armor_text": {
       "enabled": {
         "value": "AUTO"
       },
@@ -60,7 +432,25 @@
       },
       "pass": 3
     },
+    "elementalcombat:elemental_combat_player_data": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "scannable:scanner_results": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
     "minecraft:title_text": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "malum:touch_of_darkness": {
       "enabled": {
         "value": "AUTO"
       },
@@ -72,19 +462,37 @@
       },
       "pass": 3
     },
-    "elaris:debug_hud": {
-      "enabled": {
-        "value": "AUTO"
-      },
-      "pass": 3
-    },
-    "minecraft:hotbar": {
+    "irons_spellbooks:cast_bar": {
       "enabled": {
         "value": "AUTO"
       },
       "pass": 1
     },
-    "minecraft:potion_icons": {
+    "irons_spellbooks:spell_wheel": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "armorpointspp:toughness_text": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "eidolon:mana_bar": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "pmmo:stats_overlay": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "confluence:info_hud": {
       "enabled": {
         "value": "AUTO"
       },
@@ -102,31 +510,43 @@
       },
       "pass": 2
     },
-    "gnetum:minecraft_hand": {
+    "relics:researching_hint": {
       "enabled": {
         "value": "AUTO"
       },
       "pass": 1
     },
-    "minecraft:item_name": {
-      "enabled": {
-        "value": "AUTO"
-      },
-      "pass": 3
-    },
-    "yes_steve_model:ysm_loading_state": {
-      "enabled": {
-        "value": "AUTO"
-      },
-      "pass": 3
-    },
-    "minecraft:experience_bar": {
+    "eidolon:raven_charge": {
       "enabled": {
         "value": "AUTO"
       },
       "pass": 2
     },
-    "minecraft:scoreboard": {
+    "malum:hidden_blade_cooldown": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "aether_redux:adrenaline_vignette": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "goety:soul_energy_hud": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 1
+    },
+    "aether:shield_of_repulsion_vignette": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "inventoryhud:inventory": {
       "enabled": {
         "value": "AUTO"
       },
@@ -137,12 +557,6 @@
         "value": "AUTO"
       },
       "pass": 1
-    },
-    "minecraft:subtitles": {
-      "enabled": {
-        "value": "AUTO"
-      },
-      "pass": 3
     },
     "minecraft:helmet": {
       "enabled": {
@@ -156,15 +570,33 @@
       },
       "pass": 3
     },
-    "minecraft:chat_panel": {
+    "irons_spellbooks:recast_bar": {
       "enabled": {
         "value": "AUTO"
       },
-      "pass": 3
+      "pass": 2
     }
   },
   "mapModdedElementsPre": {
+    "theinkarena": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 1
+    },
+    "infinite_abyss": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 1
+    },
     "embeddiumplus": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 1
+    },
+    "goose_curios": {
       "enabled": {
         "value": "AUTO"
       },
@@ -181,10 +613,70 @@
         "value": "AUTO"
       },
       "pass": 1
+    },
+    "rough_blade": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 1
+    },
+    "rustic_engineer": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 1
+    },
+    "cthulhufishing": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 1
+    },
+    "distant_worlds": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 1
+    },
+    "rs_integration": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 1
     }
   },
   "mapModdedElementsPost": {
     "apricityui": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "bettercombat": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "enigmaticlegacy": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "goose_curios": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "rough_blade": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "brute_force_culling_revived": {
       "enabled": {
         "value": "AUTO"
       },
@@ -197,6 +689,18 @@
       "pass": 3
     },
     "embeddium_extra": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "slashblade_useful_addon": {
+      "enabled": {
+        "value": "AUTO"
+      },
+      "pass": 3
+    },
+    "rs_integration": {
       "enabled": {
         "value": "AUTO"
       },

@@ -1,0 +1,48 @@
+{
+  "_comment_zh": [
+    "右键动画缩放 | Right-click animation scale",
+    "",
+    "对应属性：body_tempering:right_click_animation_scale（玩家属性，0~1）",
+    "显示：模式1 = 0.0%~100.0%；模式2 = 0.0~10.0 级。",
+    "",
+    "模式 1（线性，默认）：",
+    "  时间 × (2 - (1 + v)) = 时间 × (1 - v)",
+    "  v 为属性小数比例（0~1）。v=0 不改变；v=1（100%）时动画时间为 0，瞬间完成。",
+    "  属性上限 100%。",
+    "模式 2（对数）：",
+    "  时间 ÷ 2^等级，等级 = v × mode_2_max_level（默认 10）。",
+    "  v=0 不改变；v=1（显示 10 级）时时间 ÷ 1024。属性显示上限 10 级。",
+    "",
+    "疑似“剩余时间判断”的动画（弓/弩/三叉戟/盾等 use duration 很长的物品）：",
+    "  只缩放有意义的窗口 A，新总时长 = (D - A) + A × 时间系数。",
+    "  弓：D=72000、A=20 → 71980 + 20 × 时间系数（满蓄力从 20 tick 变为 20×系数）。",
+    "  窗口优先级：windows[物品ID] > animation_windows[动画类型] > 整个 use duration。",
+    "  未知长按物品不做兜底猜测；若某个物品出问题，在 windows 里写它的真实前摇 tick 数。",
+    "  windows 值：>0 = 指定窗口；0 = 整个时长；<0 = 该物品禁用缩放。",
+    "  animation_windows 键：bow / crossbow / spear / block（UseAnim 枚举名小写）。",
+    "",
+    "修改后执行 /temper reload 或重启游戏生效。",
+    "服务端会把本文件的有效设置同步给客户端（专用服务器客户端配置不一致时以服务端为准）。"
+  ],
+  "config_version": 2,
+  "enabled": true,
+  "mode": 1,
+  "mode_1_cap_percent": 100.0,
+  "mode_2_max_level": 10.0,
+  "windows": {
+    "_comment": "物品ID -> 有意义窗口(tick)。>0 指定窗口；0 整个时长；<0 该物品禁用缩放。",
+    "minecraft:bow": 20,
+    "minecraft:crossbow": 25,
+    "minecraft:trident": 10,
+    "minecraft:shield": 5,
+    "minecraft:spyglass": 0,
+    "minecraft:goat_horn": 0
+  },
+  "animation_windows": {
+    "_comment": "使用动画类型(UseAnim 小写) -> 窗口(tick)；0/缺省 = 不按动画类型设置窗口。",
+    "bow": 20,
+    "crossbow": 25,
+    "spear": 10,
+    "block": 5
+  }
+}

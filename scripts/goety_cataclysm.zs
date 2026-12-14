@@ -83,12 +83,12 @@ import mods.jeitweaker.Jei;
 <item:goety_cataclysm:storm_serpent_focus>.addTooltip("\u00A7e具有较长的施法时间和极高的单次伤害");
 <item:goety_cataclysm:storm_serpent_focus>.addTooltip("\u00A73可通过制作获得");
 
-<item:goety_cataclysm:void_rune_focus>.addTooltip("\u00A72· 4500 基础伤害/段");
+<item:goety_cataclysm:void_rune_focus>.addTooltip("\u00A72· 8000 基础伤害/段");
 <item:goety_cataclysm:void_rune_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导1秒后释放，冷却时间1秒，需放入魔杖施法");
 <item:goety_cataclysm:void_rune_focus>.addTooltip("\u00A7c可放入虚空魔杖内增大作用范围");
 <item:goety_cataclysm:void_rune_focus>.addTooltip("\u00A73可通过制作获得");
 
-<item:goety_cataclysm:flare_bomb_focus>.addTooltip("\u00A72· 28500 基础伤害/段");
+<item:goety_cataclysm:flare_bomb_focus>.addTooltip("\u00A72· 35000 基础伤害/段");
 <item:goety_cataclysm:flare_bomb_focus>.addTooltip("\u00A76伤害已大幅提升，需按住右键引导8秒后释放，冷却时间8秒，需放入魔杖施法");
 <item:goety_cataclysm:flare_bomb_focus>.addTooltip("\u00A7c可放入下界魔杖内增大投掷数量");
 <item:goety_cataclysm:flare_bomb_focus>.addTooltip("\u00A75该聚晶可享受“击中目标造成星裂效果”神化词条");

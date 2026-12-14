@@ -5,7 +5,7 @@
 		"module": "spawner"
 	}],
 	"mainhand": {
-		"item": "infernalexp:infernal_painting"
+		"item": "malum:block_of_blazing_quartz"
 	},
 	"stat_changes": [{
 		"id": "spawn_range",

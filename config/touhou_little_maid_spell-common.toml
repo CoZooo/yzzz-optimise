@@ -30,12 +30,12 @@
 	#近战法术任务攻击间隔（单位：tick，默认: 8）
 	#Melee spell task attack interval (in ticks, default: 8)
 	#Range: 1 ~ 100
-	meleeAttackInterval = 12
+	meleeAttackInterval = 10
 	#
 	#远程法术任务攻击间隔（单位：tick，默认: 5）
 	#Far spell task attack interval (in ticks, default: 5)
 	#Range: 1 ~ 100
-	farAttackInterval = 8
+	farAttackInterval = 5
 	#
 	#法术黑名单，女仆不会施放这些法术
 	#Spell blacklist, maids will not cast these spells

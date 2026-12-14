@@ -9,26 +9,7 @@
 		"minecraft:the_end"
 	],
 	"unique": true,
-	"bonuses": [{
-			"type": "apotheosis:attribute",
-			"gem_class": {
-				"key": "light_weapon",
-				"types": [
-					"sword",
-					"trident"
-				]
-			},
-			"attribute": "attributeslib:fire_damage",
-			"operation": "ADDITION",
-			"values": {
-				"common": 1000,
-				"uncommon": 2000,
-				"rare": 3000,
-				"epic": 4000,
-				"mythic": 5000,
-				"ancient": 10000
-			}
-		},
+	"bonuses": [
 		{
 			"type": "apotheosis:attribute",
 			"gem_class": {

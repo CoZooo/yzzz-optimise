@@ -1,0 +1,26 @@
+{
+  "type": "aetherworks:tool_station",
+  "inputs": [
+    {
+      "item": "cataclysm:ignitium_ingot"
+    },
+    {
+      "item": "locusazzurro_icaruswings:synapse_alloy_ingot"
+    },
+    {
+      "item": "bosses_of_mass_destruction:blazing_eye"
+    },
+    {
+      "item": "enigmaticlegacy:ender_rod"
+    },
+    {
+      "item": "cataclysm:ignitium_ingot"
+    }
+  ],
+  "output": {
+    "item": "depthcrawler:redtenebris",
+    "count": 1
+  },
+  "temperature": 2800,
+  "temperature_rate": 12.0
+}

@@ -1012,6 +1012,11 @@
 		}
 		{
 			dependencies: ["79AAC7E0B94BBF31"]
+			description: [
+				"属性书可在铁砧上改变饰品的星月词缀。"
+				""
+				"&6物品栏内存在丘比娃娃时，Shift+右击饰品也可改变星月词缀。"
+			]
 			id: "0412504E34CEE0F1"
 			rewards: [{
 				exclude_from_claim_all: true

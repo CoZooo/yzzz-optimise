@@ -1,0 +1,11 @@
+{
+	id: "2B9F565C52462178"
+	loot_size: 1
+	order_index: 10
+	rewards: [
+		{ item: "goose_curios:iaijutsu_ironclad" }
+		{ item: "goose_curios:bookburner_tongue_stud" }
+		{ item: "goose_curios:thousand_masks_playbook" }
+	]
+	title: "测试饰品"
+}

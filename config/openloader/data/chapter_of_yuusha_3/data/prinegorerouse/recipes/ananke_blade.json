@@ -8,10 +8,6 @@
       "item": "slashblade:slashblade",
       "request": {
         "name": "shizuku:yeying",
-        "sword_type": [
-          "broken",
-          "sealed"
-        ],
         "proud_soul": 80000,
         "refine": 8
       }

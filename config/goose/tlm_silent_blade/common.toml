@@ -1,0 +1,537 @@
+
+[combat]
+	#Allow maids wearing Yorihime relics to repair broken/damaged SlashBlades using maid XP, P-points, or ProudSoul.
+	enable_auto_repair = true
+	#Base maid XP cost per repair tick (reduced by maid favorability level).
+	#Range: 1 ~ 50
+	repair_exp_cost_base = 2
+	#Horizontal target search & chase radius in blocks for Silent Blade maids.
+	#Range: 8.0 ~ 48.0
+	default_chase_radius = 18.0
+	#Vertical target search radius (± blocks) for Silent Blade maids.
+	#Range: 4.0 ~ 32.0
+	vertical_search_radius = 10.0
+	#Check cliffs, void, lava, and hazards before Rapid Slash, AirTrick, or Aerial Cleave.
+	enable_terrain_safety = true
+	#Allow AI to adapt to Champions Shielding/Reflective, frontal-immune bosses, and zero-damage states.
+	enable_dynamic_dr_adaptation = true
+	#Entity registry ID substrings against which multi-summoned-sword SAs are suppressed to avoid CY3 crashes (Sons of Sins).
+	dangerous_sa_entity_keywords = ["sons_of_sins:gulber", "sons_of_sins:grub", "sons_of_sins:devourer", "sons_of_sins:nibbler", "sons_of_sins:guzzler", "sons_of_sins:betrayed_guzzler"]
+	#Emit subtle server-side combat particles (SA charge aura, Mikiri parry/guard sparks, TNT defuse smoke).
+	enable_combat_particles = true
+
+[targeting]
+	#Ticks without reducing distance or dealing damage outside melee reach before circuit-breaking.
+	#Range: 20 ~ 200
+	stuck_target_timeout_ticks = 55
+	#Ticks to temporarily blacklist an unreachable target after circuit breaker triggers.
+	#Range: 20 ~ 200
+	stuck_blacklist_ticks = 60
+	#Interval in ticks between periodic threat-weighted target re-evaluations.
+	#Range: 2 ~ 40
+	reevaluate_interval_ticks = 10
+	#Respect Iron's Spellbooks / CY3 True Invisibility outside detect radius.
+	respect_true_invisibility = true
+	#Detection radius in blocks within which maids still detect True Invisibility targets.
+	#Range: 0.0 ~ 32.0
+	true_invisibility_detect_radius = 6.0
+	#Target score penalty for Champions with active invulnerable Shielding.
+	#Range: 0.0 ~ 100.0
+	shielded_target_score_penalty = 38.0
+	#Target priority bonus for an actively swelling Creeper within 9 blocks.
+	#Range: 0.0 ~ 100.0
+	creeper_swelling_score_bonus = 24.0
+
+[physical_ai]
+	#Cooldown in ticks for gap-close Lock-On Summoned-Sword AirTrick.
+	#Range: 4 ~ 60
+	air_trick_cooldown_ticks = 12
+	#Cooldown in ticks for tactical backstab/flank AirTrick repositioning.
+	#Range: 6 ~ 80
+	backstab_reposition_cooldown_ticks = 18
+	#Base close-engage distance beyond which the maid gap-closes via Lock-On Rapid Slash.
+	#Range: 2.0 ~ 6.5
+	rapid_slash_min_gap_dist = 3.8
+	#Max flat gap-close distance for Rapid Slash before prioritizing AirTrick.
+	#Range: 5.0 ~ 16.0
+	rapid_slash_max_gap_dist = 8.0
+	#Max horizontal distance while preserving an active A1..B7 Combo B chain.
+	#Range: 3.0 ~ 8.0
+	combo_b_stick_dist = 5.0
+	#Combo B interruptions before switching to Infinite Lock-On Rapid Slash.
+	#Range: 1 ~ 6
+	combo_interrupt_switch_threshold = 2
+	#Ticks of uninterrupted combat before Combo B interruption counter resets.
+	#Range: 40 ~ 400
+	combo_interrupt_decay_ticks = 140
+	#Initial duration in ticks of Infinite Lock-On Rapid Slash Stance.
+	#Range: 40 ~ 300
+	rapid_stance_duration_ticks = 100
+	#Extension duration in ticks when staying in Infinite Rapid Slash Stance.
+	#Range: 20 ~ 200
+	rapid_stance_extend_ticks = 60
+	#Lock-On Rapid Slash passes woven after each completed Combo B7 against a single Boss.
+	#Range: 0 ~ 6
+	boss_weave_rapid_count = 2
+	#Max health threshold classifying an enemy as a Boss-like bruiser.
+	#Range: 50.0 ~ 100000.0
+	boss_hp_threshold = 300.0
+	#Incoming damage threshold classified as a heavy blow.
+	#Range: 1.0 ~ 10000.0
+	heavy_hit_damage_threshold = 12.0
+	#Allow AirTricking behind a Boss/interrupting enemy before opening Combo B.
+	enable_backstab_before_combo_b = true
+	#Use SlashBlade Aerial Rave (A1->A2->A3) mid-air against flying bosses.
+	enable_aerial_rave_for_flying = true
+	#Minimum height above ground for an airborne target to use Aerial Rave.
+	#Range: 0.8 ~ 6.0
+	flying_target_min_height = 1.6
+	#Consecutive ineffective close swings before triggering backstab/shield adaptation.
+	#Range: 2 ~ 12
+	zero_damage_hit_threshold = 4
+	#Maid HP ratio below which attack cadence throttles against Reflective champions.
+	#Range: 0.1 ~ 0.9
+	reflective_low_hp_ratio = 0.45
+	#Pause ticks between attacks when low-HP against a Reflective target.
+	#Range: 4 ~ 40
+	reflective_throttle_ticks = 14
+	#Tsuba innate bonus crit rate on Rapid Slash / Combo B / Aerial Cleave / Aerial Rave.
+	#Range: 0.0 ~ 1.0
+	tsuba_bonus_crit_rate = 0.25
+	#Ticks after which any stalled non-aerial combo state is reset to NONE.
+	#Range: 20 ~ 120
+	stuck_state_watchdog_ticks = 40
+
+[magic_ai]
+	#Minimum comfortable range for ranged SAs before kiting/blinking back.
+	#Range: 2.5 ~ 12.0
+	ranged_min_kite_dist = 6.0
+	#Preferred kiting standoff distance for ranged SAs.
+	#Range: 4.0 ~ 14.0
+	ranged_ideal_dist = 8.2
+	#Maximum kiting distance for ranged SAs before closing back in.
+	#Range: 6.0 ~ 20.0
+	ranged_max_kite_dist = 11.5
+	#Tightened max distance against Champions Grudge targets.
+	#Range: 4.0 ~ 12.0
+	grudge_max_dist = 7.2
+	#Lateral MoveControl.strafe speed while orbiting targets in Magic Stream.
+	#Range: 0.25 ~ 1.25
+	strafe_speed = 0.72
+	#Backpedal MoveControl.strafe speed when widening distance.
+	#Range: 0.25 ~ 1.3
+	backpedal_speed = 0.82
+	#Distance threshold triggering proactive 360-degree retreat AirTrick.
+	#Range: 2.0 ~ 9.0
+	urgent_blink_dist = 4.8
+	#Minimum engagement distance for lunge/self-teleport SAs.
+	#Range: 1.5 ~ 8.0
+	lunge_min_dist = 3.5
+	#Standard max launch distance for forward-lunge SAs.
+	#Range: 4.0 ~ 15.0
+	lunge_max_dist = 7.5
+	#Safe minimum off-angle distance while pre-charging Melee-burst SAs.
+	#Range: 2.0 ~ 10.0
+	melee_sa_precharge_min_dist = 4.8
+	#Maximum off-angle distance while pre-charging Melee-burst SAs.
+	#Range: 3.5 ~ 14.0
+	melee_sa_precharge_max_dist = 7.8
+	#Maximum target distance at Melee-burst SA release before backstab blink.
+	#Range: 2.0 ~ 7.0
+	melee_sa_release_range = 4.0
+	#Blink behind the target with 10t Untouchable i-frames when Melee-burst SA finishes charging.
+	melee_sa_backstab_delivery = true
+	#Automatically disengage after a Melee-burst SA finishes.
+	melee_sa_post_disengage = true
+	#Cooldown in ticks for Magic Stream AirTrick.
+	#Range: 6 ~ 100
+	magic_trick_cooldown_ticks = 16
+	#Sheath-charge ticks required for SA 1.0.
+	#Range: 5 ~ 30
+	sa_tier1_charge_ticks = 11
+	#Sheath-charge ticks required for SA 1.5.
+	#Range: 12 ~ 45
+	sa_tier2_charge_ticks = 23
+	#Sheath-charge ticks required for SA 2.0.
+	#Range: 15 ~ 50
+	sa_tier3_charge_ticks = 25
+	#Delay in ticks between Wave 1 and Wave 2 for SA 1.5.
+	#Range: 1 ~ 15
+	sa_wave2_delay_tier2_ticks = 4
+	#Delay in ticks between Wave 1 and Wave 2 for SA 2.0.
+	#Range: 1 ~ 15
+	sa_wave2_delay_tier3_ticks = 5
+	#Release fully charged SA 1.0/1.5/2.0 with ArtsType.Jackpot.
+	sa_jackpot_on_full_charge = true
+	#Maximum consecutive casts in one zero-charge sheath-flash Perfect SA chain.
+	#Range: 1 ~ 8
+	perfect_sa_max_chain = 4
+	#Maximum consecutive Perfect SA casts against Champions Reflective.
+	#Range: 1 ~ 8
+	reflective_max_perfect_chain = 1
+	#Favorability Lv.0 base probability to chain another Perfect SA.
+	#Range: 0.0 ~ 1.0
+	perfect_sa_chain_base_chance = 0.35
+	#Additional Perfect SA chain probability per TLM favorability level.
+	#Range: 0.0 ~ 0.5
+	perfect_sa_chain_favor_bonus = 0.18
+	#Probability decay applied per extra consecutive sheath-flash follow-up.
+	#Range: 0.0 ~ 0.5
+	perfect_sa_chain_step_decay = 0.12
+	#Allow SSS-Rank Magic Stream maids to unleash ArtsType.Super (JUDGEMENT_CUT_END).
+	enable_super_sa_finisher = true
+	#Cooldown in ticks between SSS-Rank JUDGEMENT_CUT_END finishers.
+	#Range: 40 ~ 1200
+	super_sa_cooldown_ticks = 180
+	#Favorability Lv.0 base probability for SSS-Rank JUDGEMENT_CUT_END.
+	#Range: 0.0 ~ 1.0
+	super_sa_base_chance = 0.4
+	#Additional SSS-Rank JUDGEMENT_CUT_END probability per favorability level.
+	#Range: 0.0 ~ 0.5
+	super_sa_favor_bonus = 0.2
+	#Target HP threshold above which Magic Stream prioritizes SA 2.0.
+	#Range: 30.0 ~ 100000.0
+	sa_boss_hp_threshold = 200.0
+	#Target remaining HP threshold below which Magic Stream switches to fast SA 1.0.
+	#Range: 5.0 ~ 200.0
+	sa_execute_hp_threshold = 28.0
+	#Max ticks to hold a charged SA waiting for Champions Shielding to drop.
+	#Range: 0 ~ 120
+	sa_shield_hold_max_ticks = 45
+	#Fractional damage reduction while a Tassel maid is sheath-charging an SA.
+	#Range: 0.0 ~ 0.8
+	tassel_charge_damage_reduction = 0.35
+	#Allow Magic Stream maids to weave Mirage Blade arrays alongside SA casting.
+	enable_mirage_blade_weaving = true
+	#Cooldown in ticks after summoning Spiral Swords.
+	#Range: 20 ~ 240
+	mirage_spiral_cooldown_ticks = 80
+	#Cooldown in ticks after summoning Heavy Rain Swords.
+	#Range: 20 ~ 240
+	mirage_rain_cooldown_ticks = 95
+	#Cooldown in ticks after summoning Storm Swords.
+	#Range: 20 ~ 240
+	mirage_storm_cooldown_ticks = 75
+	#Cooldown in ticks after summoning Blistering Swords.
+	#Range: 15 ~ 200
+	mirage_blistering_cooldown_ticks = 65
+	#Cooldown in ticks after firing a single Mirage Blade poke.
+	#Range: 6 ~ 100
+	mirage_single_cooldown_ticks = 22
+	#Custom SlashArt IDs forced into LOCKON_RANGED category.
+	lockon_ranged_sa_overrides = []
+	#Custom SlashArt IDs forced into PROJECTILE_RANGED category.
+	projectile_ranged_sa_overrides = []
+	#Custom SlashArt IDs forced into LUNGE_GAPCLOSE category.
+	lunge_sa_overrides = []
+	#Custom SlashArt IDs forced into MELEE_BURST category.
+	melee_burst_sa_overrides = []
+
+[ranged_guard]
+	#Enable proactive native SlashBlade Guard (Thorns Just-Guard) & ArrowReflector.
+	enable_native_ranged_guard = true
+	#Allow active sword slashes/dashes to deflect incoming hostile projectiles.
+	enable_active_slash_deflect = true
+	#Allow high-priority LivingAttackEvent ArrowReflector fallback.
+	enable_reactive_projectile_reflect = true
+	#Detection radius in blocks for incoming hostile projectile radar.
+	#Range: 4.0 ~ 24.0
+	projectile_radar_radius = 12.0
+	#Ticks to hold native SNEAK Guard when intercepting a projectile with Thorns.
+	#Range: 2 ~ 15
+	thorns_guard_hold_ticks = 5
+	#Cooldown in ticks between proactive Thorns Just-Guard intercepts.
+	#Range: 2 ~ 60
+	thorns_guard_cooldown_ticks = 10
+	#Cooldown in ticks between proactive ArrowReflector deflect stances.
+	#Range: 2 ~ 60
+	reflect_stance_cooldown_ticks = 4
+	#Consecutive projectile volley grace window in ticks after a deflection.
+	#Range: 0 ~ 20
+	reflect_volley_grace_ticks = 8
+	#Launch velocity for reflected projectiles.
+	#Range: 1.5 ~ 6.0
+	reflect_projectile_speed = 3.2
+	#Allow non-Scabbard maids with Thorns blades to trigger native melee Just-Guard.
+	enable_native_melee_thorns_guard = true
+	#Favorability Lv.0 base probability for native Thorns melee Just-Guard.
+	#Range: 0.0 ~ 1.0
+	native_melee_guard_base_chance = 0.48
+	#Additional native Thorns melee Just-Guard probability per favorability level.
+	#Range: 0.0 ~ 0.4
+	native_melee_guard_favor_bonus = 0.11
+	#Independent cooldown in ticks for native Thorns melee Just-Guard.
+	#Range: 6 ~ 120
+	native_melee_guard_cooldown_ticks = 22
+
+[hazard_avoidance]
+	#Detect and evade hostile/harmful AreaEffectClouds.
+	enable_cloud_hazard_avoidance = true
+	#Cooldown in ticks between forced hazard-cloud escape dashes/blinks.
+	#Range: 4 ~ 60
+	cloud_escape_cooldown_ticks = 12
+	#Extra safety margin outside harmful AreaEffectCloud radii.
+	#Range: 0.2 ~ 3.0
+	cloud_safety_margin = 0.85
+
+[trick_dodge]
+	#Enable universal AirTrick damage-dodging with native SlashBlade Untouchable/WitchTime.
+	enable_trick_dodge = true
+	#Native SlashBlade Untouchable i-frame duration in ticks after Trick Dodge.
+	#Range: 2 ~ 20
+	untouchable_ticks = 10
+	#Enable proactive threat radar against explosions, ground hazards, and melee windups.
+	proactive_enabled = true
+	#Enable favorability-scaled reactive Trick Dodge on incoming hits.
+	reactive_enabled = true
+	#Creeper swelling ratio at which maids proactively AirTrick away.
+	#Range: 0.15 ~ 0.95
+	creeper_swell_threshold = 0.45
+	#Detection radius in blocks for swelling Creepers and PrimedTnt.
+	#Range: 3.0 ~ 12.0
+	explosion_scan_radius = 6.0
+	#Target escape standoff distance when AirTricking away from an explosion.
+	#Range: 4.5 ~ 12.0
+	explosion_escape_dist = 7.2
+	#Allow proactive AirTrick behind/side of enemies mid-swing/lunge.
+	melee_windup_enabled = true
+	#Favorability Lv.0 base probability for proactive telegraph Trick Dodge.
+	#Range: 0.0 ~ 1.0
+	melee_windup_base_chance = 0.38
+	#Additional proactive telegraph dodge probability per favorability level.
+	#Range: 0.0 ~ 0.4
+	melee_windup_favor_bonus = 0.15
+	#Minimum incoming damage required to trigger reactive Trick Dodge.
+	#Range: 0.5 ~ 50.0
+	reactive_min_damage = 2.5
+	#Favorability Lv.0 base probability for reactive fallback Trick Dodge.
+	#Range: 0.0 ~ 1.0
+	reactive_base_chance = 0.35
+	#Additional reactive Trick Dodge probability per favorability level.
+	#Range: 0.0 ~ 0.4
+	reactive_favor_bonus = 0.13
+	#Chance multiplier applied to Trick Dodge when wearing Sword Talisman.
+	#Range: 0.0 ~ 1.0
+	talisman_chance_multiplier = 0.6
+	#Base Trick Dodge cooldown in ticks for Physical Stream (Tsuba).
+	#Range: 10 ~ 200
+	tsuba_base_cooldown_ticks = 24
+	#Minimum Trick Dodge cooldown in ticks for Physical Stream (Tsuba).
+	#Range: 8 ~ 120
+	tsuba_min_cooldown_ticks = 14
+	#Base Trick Dodge cooldown in ticks for Magic Stream (Tassel).
+	#Range: 10 ~ 200
+	tassel_base_cooldown_ticks = 26
+	#Minimum Trick Dodge cooldown in ticks for Magic Stream (Tassel).
+	#Range: 8 ~ 120
+	tassel_min_cooldown_ticks = 16
+	#Emergency Trick Dodge cooldown in ticks for Scabbard while VULNERABLE.
+	#Range: 10 ~ 200
+	scabbard_vulnerable_cooldown_ticks = 28
+	#Survival Trick Dodge cooldown in ticks for Sword Talisman.
+	#Range: 20 ~ 300
+	talisman_cooldown_ticks = 36
+	#Cooldown ticks reduced per TLM favorability level on Trick Dodge.
+	#Range: 0 ~ 30
+	favor_cooldown_reduction = 6
+	#Maid HP ratio below which survival Trick Dodge & spacing protect food eating.
+	#Range: 0.0 ~ 0.8
+	low_hp_eat_ratio = 0.3
+	#Defensive spacing ticks held after a low-HP emergency Trick Dodge.
+	#Range: 0 ~ 80
+	low_hp_space_ticks = 16
+
+[offhand_skills]
+	#Enable cast-and-forget off-hand SlashBlade sword skills weaving across archetypes.
+	enable_offhand_skills = true
+	#Allow weaving single Summoned Sword pokes.
+	enable_single_sword = true
+	#Allow weaving orbiting Spiral Swords ring.
+	enable_spiral_swords = true
+	#Allow 2nd-stage 360-degree radial Spiral Swords detonation.
+	enable_spiral_burst = true
+	#Allow weaving sequential Blistering Swords fan arrays.
+	enable_blistering_swords = true
+	#Allow weaving Storm Swords.
+	enable_storm_swords = true
+	#Allow weaving staggered Heavy Rain Swords waves.
+	enable_heavy_rain_swords = true
+	#Allow native SlashBlade TNTExtinguisher to defuse nearby PrimedTnt.
+	enable_tnt_extinguisher = true
+	#Radius in blocks within which maids defuse PrimedTnt.
+	#Range: 1.5 ~ 8.0
+	tnt_extinguish_radius = 3.8
+	#Cooldown in ticks between TNTExtinguisher checks.
+	#Range: 4 ~ 100
+	tnt_extinguish_cooldown_ticks = 16
+	#Minimum favorability level to weave Spiral Swords.
+	#Range: 0 ~ 3
+	spiral_unlock_favor = 1
+	#Minimum favorability level to weave Blistering Swords.
+	#Range: 0 ~ 3
+	blistering_unlock_favor = 1
+	#Minimum favorability level to weave Storm Swords.
+	#Range: 0 ~ 3
+	storm_unlock_favor = 2
+	#Minimum favorability level to trigger Spiral Swords burst.
+	#Range: 0 ~ 3
+	spiral_burst_unlock_favor = 2
+	#Minimum favorability level to weave Heavy Rain Swords.
+	#Range: 0 ~ 3
+	heavy_rain_unlock_favor = 3
+	#Nearby hostiles within 4.2m to trigger Spiral Swords burst.
+	#Range: 2 ~ 10
+	spiral_burst_surround_count = 3
+	#Off-hand sword skill cooldown multiplier for Physical Stream (Tsuba).
+	#Range: 0.5 ~ 4.0
+	tsuba_cooldown_multiplier = 1.35
+	#Single Summoned Sword poke cooldown in ticks for Sword Talisman.
+	#Range: 12 ~ 200
+	talisman_single_cooldown_ticks = 48
+	#Sword count scale for Physical Stream (Tsuba) off-hand arrays.
+	#Range: 0.25 ~ 1.5
+	tsuba_sword_count_scale = 0.75
+	#HP ratio below which multi-hit summoned swords are suppressed vs Reflective.
+	#Range: 0.0 ~ 1.0
+	reflective_suppress_hp_ratio = 0.55
+
+[scabbard_ai]
+	#Detection radius in blocks for proactive projectile pre-guard (GUARD_DOWN).
+	#Range: 4.0 ~ 24.0
+	projectile_radar_radius = 11.0
+	#Detection radius in blocks for anticipating enemy melee windups.
+	#Range: 2.5 ~ 12.0
+	melee_radar_radius = 5.2
+	#Preferred frontline duel distance while sheathed and waiting to parry.
+	#Range: 1.8 ~ 7.5
+	duel_standoff_dist = 2.4
+	#Ticks without enemy swings before stepping in to bait an attack.
+	#Range: 8 ~ 200
+	stalemate_bait_ticks = 20
+	#Favorability Lv.0 proactive guard anticipation sharpness.
+	#Range: 0.1 ~ 1.0
+	guard_reaction_base_accuracy = 0.62
+	#Additional proactive guard sharpness per favorability level.
+	#Range: 0.0 ~ 0.5
+	guard_reaction_favor_bonus = 0.115
+	#Extra ticks past goose_curios perfectWindowTicks before releasing an empty guard.
+	#Range: 0 ~ 12
+	empty_guard_release_buffer_ticks = 2
+	#Maximum follow-up parries chained during COUNTER_READY before Counter SA.
+	#Range: 0 ~ 10
+	max_ai_parry_chain = 3
+	#Favorability Lv.0 willingness to re-guard during COUNTER_READY.
+	#Range: 0.0 ~ 1.0
+	chain_parry_base_chance = 0.45
+	#Additional chain-parry willingness per favorability level.
+	#Range: 0.0 ~ 0.5
+	chain_parry_favor_bonus = 0.18
+	#Enable curio-compliant LivingAttackEvent reactive Mikiri guard.
+	enable_reactive_parry = true
+	#Favorability Lv.0 base probability for reactive Mikiri guard.
+	#Range: 0.0 ~ 1.0
+	reactive_parry_base_chance = 0.62
+	#Additional reactive Mikiri guard probability per favorability level.
+	#Range: 0.0 ~ 0.5
+	reactive_parry_favor_bonus = 0.115
+	#Accuracy penalty when struck from behind.
+	#Range: 0.0 ~ 0.6
+	reactive_parry_rear_penalty = 0.18
+
+[talisman_ai]
+	#Cooldown in ticks between low-frequency native SA 1.0 finishers.
+	#Range: 40 ~ 400
+	sa_cooldown_ticks = 160
+	#Minimum target HP to trigger a native SA 1.0 finisher.
+	#Range: 1.0 ~ 200.0
+	sa_min_target_hp = 18.0
+	#Maid HP ratio below which Sword Talisman backs away briefly.
+	#Range: 0.0 ~ 0.8
+	low_hp_retreat_ratio = 0.32
+	#Minimum distance to initiate Lock-On Rapid Slash gap-close.
+	#Range: 2.5 ~ 8.0
+	rapid_slash_min_dist = 4.0
+	#Maximum distance to initiate Lock-On Rapid Slash gap-close.
+	#Range: 5.0 ~ 16.0
+	rapid_slash_max_dist = 9.5
+	#Allow Sword Talisman maids to weave full Combo B (A1..B7).
+	enable_combo_b = true
+	#Allow Sword Talisman maids to weave rapid Combo C.
+	enable_combo_c = true
+	#Allow Sword Talisman maids to finish Combo A with COMBO_A4_EX.
+	enable_combo_a4_ex = true
+	#Allow UPPERSLASH_JUMP and RAPID_SLASH -> RISING_STAR air juggle combos.
+	enable_air_juggle_combo = true
+	#Allow authentic SlashBlade EnemyStep air-resets.
+	enable_enemy_step = true
+	#Minimum favorability level to unlock Combo B on Sword Talisman.
+	#Range: 0 ~ 3
+	combo_b_unlock_favor = 1
+	#Minimum favorability level to unlock air juggle combos.
+	#Range: 0 ~ 3
+	air_combo_unlock_favor = 1
+	#Minimum favorability level to unlock EnemyStep & Aerial Rave B3->B4.
+	#Range: 0 ~ 3
+	enemy_step_unlock_favor = 2
+	#Maximum EnemyStep air-reset extensions per airborne sequence.
+	#Range: 1 ~ 4
+	enemy_step_max_chains = 2
+	#Probability to chain RAPID_SLASH directly into RISING_STAR.
+	#Range: 0.0 ~ 1.0
+	rising_star_follow_chance = 0.55
+	#Probability to launch a staggerable target via close UPPERSLASH_JUMP.
+	#Range: 0.0 ~ 1.0
+	upperslash_chance = 0.38
+	#Ticks to prefer short combos after Combo B interruption.
+	#Range: 20 ~ 200
+	combo_interrupt_fallback_ticks = 70
+	#Allow low-frequency SA 1.0 finishers at Rank >= A when blade has native SA.
+	enable_native_sa_weave = true
+	#Forbid fabricating Judgement Cut on no-SA early blades.
+	allow_native_sa_only = true
+	#Enable close-quarters micro-strafe footwork between melee combos.
+	micro_strafe_enabled = true
+
+[cy3_compat]
+	#Proxy SlashBladeEvent.UpdateEvent to MaidSlashProxyPlayer so CY3 addon SEs trigger on maids.
+	enable_update_event_proxy = true
+	#Forward MobEffects and heals applied to MaidSlashProxyPlayer to the real EntityMaid.
+	enable_proxy_effect_and_heal_forwarding = true
+	#Sync ApothicAttributes/L2/Obscure/Moonstone/Lodestone/Eidolon attributes to proxy.
+	enable_apothic_attribute_sync = true
+	#Prevent CY3 RankPointHandlerMixin from locking proxy SA/SE hits at Rank B.
+	bypass_cy3_proxy_rank_cap = true
+
+[maid_movement_speed]
+	#Allow EntityMaid to bypass CY3 AttributeFix generic.movement_speed max=0.35 clamp.
+	enable_maid_speed_cap_override = true
+	#Maid-only minimum generic.movement_speed attribute value.
+	#Range: 0.0 ~ 1.0
+	maid_min_movement_speed = 0.01
+	#Maid-only maximum generic.movement_speed attribute value.
+	#Range: 0.1 ~ 1024.0
+	maid_max_movement_speed = 1.4
+	#Optional final multiplier applied to EntityMaid resolved generic.movement_speed.
+	#Range: 0.1 ~ 3.0
+	maid_movement_speed_multiplier = 1.0
+	#If true, only apply speed cap override to Silent Blade maids.
+	only_silent_blade_maids = false
+
+[toyohime_fan]
+	#Horizontal search radius in blocks when batch-recalling nearby owned maids.
+	#Range: 4.0 ~ 64.0
+	recall_radius = 24.0
+	#Vertical search radius (± blocks) when batch-recalling nearby owned maids.
+	#Range: 2.0 ~ 32.0
+	recall_vertical_radius = 12.0
+	#Cooldown in ticks after opening or closing the fan.
+	#Range: 0 ~ 200
+	cooldown_ticks = 20
+	#Maximum maids deployed or recalled per fan cast.
+	#Range: 1 ~ 64
+	max_maids_per_cast = 10
+	#Skip maids with Home Mode enabled during batch recall.
+	skip_home_mode_maids = true
+	#Skip sitting maids during batch recall.
+	skip_sitting_maids = false
+

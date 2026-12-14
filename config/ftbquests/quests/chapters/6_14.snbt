@@ -1500,8 +1500,6 @@
 				"属性书详细介绍请看专属章节："
 				"{ \"text\": \"属性说明\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2648C534BFBA2D82\" } }"
 				""
-				""
-				""
 				"&o&7也有一些流派会给武器跟护甲重铸属性书上的副词条......&r"
 			]
 			id: "26E9DD2B2543186E"
@@ -4277,6 +4275,99 @@
 			}]
 			x: -5.5d
 			y: 14.0d
+		}
+		{
+			dependencies: ["26E9DD2B2543186E"]
+			description: [
+				"玩家饰品仅供测试，不建议正常游玩。"
+				""
+				"&6具体属性可在JEI查看。"
+				""
+				"&c强度未定。可能会崩档。"
+			]
+			hide_until_deps_complete: true
+			id: "4B4E9513FB52FC17"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6045913506EF2178"
+				table_id: 3143326019445203320L
+				team_reward: true
+				title: "选择测试饰品"
+				type: "choice"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "0866DEDC8971C908"
+				item: "yuusha:focus_8"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"26E9DD2B2543186E"
+				"48011BF55AA862F1"
+			]
+			description: [
+				"女仆饰品仅供测试，不建议正常游玩。需女仆线前置。"
+				""
+				"&e剑符为基础的拔刀女仆饰品，其余为进阶。"
+				""
+				"&6具体属性可在JEI查看。"
+				""
+				"&c强度未定。可能会崩档。"
+			]
+			hide_until_deps_complete: true
+			id: "24CC567421DFEDB7"
+			rewards: [
+				{
+					id: "2E86062E864CF198"
+					item: {
+						Count: 1
+						id: "tlm_silent_blade:toyohime_fan"
+						tag: {
+							FanOpen: 0b
+						}
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					id: "756786C16B657384"
+					item: "yuusha:focus_6_sword"
+					team_reward: true
+					type: "item"
+				}
+				{
+					id: "4BCFF6369B85DE30"
+					item: "tlm_silent_blade:yorihime_talisman"
+					type: "item"
+				}
+				{
+					id: "42622E0AB0C5C6A4"
+					item: "tlm_silent_blade:yorihime_tassel"
+					type: "item"
+				}
+				{
+					id: "27FF12D46F7A1A2A"
+					item: "tlm_silent_blade:yorihime_tsuba"
+					type: "item"
+				}
+				{
+					id: "0C857C920AC17B7C"
+					item: "tlm_silent_blade:yorihime_scabbard"
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				id: "67202BF2ABB3B40C"
+				item: "yuusha:focus_8"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -5.0d
 		}
 	]
 	subtitle: ["&9『异世界龙傲天系统』"]

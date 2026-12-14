@@ -4,7 +4,8 @@ import mods.jeitweaker.Jei;
 craftingTable.addShapeless("farmersdelight.cutting_board.sky", <item:farmersdelight:cutting_board>, [<item:minecraft:stripped_oak_log>, <item:goety:philosophers_stone>.reuse()]);
 craftingTable.addShapeless("minecraft.oak_sapling.sky", <item:minecraft:oak_sapling>, [<item:minecraft:oak_planks>, <item:goety:philosophers_stone>.reuse()]);
 craftingTable.addShapeless("minecraft.glass_bottle.sky", <item:minecraft:glass_bottle>, [<item:minecraft:paper>, <item:goety:philosophers_stone>.reuse()]);
-craftingTable.addShapeless("reliquary.fertile_potion.sky", <item:reliquary:fertile_potion>, [<item:minecraft:stick>, <item:goety:philosophers_stone>.reuse()]);
+craftingTable.addShapeless("reliquary.fertile_potion.sky.1", <item:reliquary:fertile_potion>, [<item:minecraft:stick>, <item:goety:philosophers_stone>.reuse()]);
+craftingTable.addShapeless("reliquary.fertile_potion.sky.2", <item:reliquary:fertile_potion>, [<item:born_in_chaos_v1:corpse_maggot>, <item:goety:philosophers_stone>.reuse()]);
 craftingTable.addShapeless("slashblade_useful_addon.proud_soul_sampling.sky.1", <item:slashblade_useful_addon:proud_soul_sampling>, [<item:malum:runewood_sapling>, <item:goety:philosophers_stone>.reuse(), <item:irons_spellbooks:blood_vial>, <item:irons_spellbooks:blood_vial>]);
 craftingTable.addShapeless("slashblade_useful_addon.proud_soul_sampling.sky.2", <item:slashblade_useful_addon:proud_soul_sampling>, [<item:malum:azure_runewood_sapling>, <item:goety:philosophers_stone>.reuse(), <item:irons_spellbooks:blood_vial>, <item:irons_spellbooks:blood_vial>]);
 craftingTable.addShapeless("minecraft.pointed_dripstone.sky", <item:minecraft:pointed_dripstone>, [<item:minecraft:smooth_stone>, <item:goety:philosophers_stone>.reuse()]);
@@ -25,6 +26,7 @@ craftingTable.addShapeless("aether.quicksoil.sky", <item:aether:quicksoil>, [<it
 craftingTable.addShapeless("aquaculture.box.sky.1", <item:aquaculture:box>, [<item:majruszsaccessories:angler_trophy>.anyDamage(), <item:goety:philosophers_stone>.reuse()]);
 craftingTable.addShapeless("aquaculture.box.sky.2", <item:aquaculture:box>, [<item:majruszsaccessories:unbreakable_fishing_line>.anyDamage(), <item:goety:philosophers_stone>.reuse()]);
 craftingTable.addShapeless("crabbersdelight.can.sky", <item:crabbersdelight:can>, [<tag:items:forge:cooked_fishes>, <item:goety:philosophers_stone>.reuse()]);
+craftingTable.addShapeless("malum.block_of_living_flesh.sky", <item:malum:block_of_living_flesh>*8, [<item:youkaishomecoming:flesh>, <item:goety:philosophers_stone>.reuse()]);
 
 //
 craftingTable.removeByName("goety:psgold");
@@ -33,6 +35,7 @@ craftingTable.removeByName("goety:psgold");
 campfire.addRecipe("minecraft.raw_iron.sky", <item:minecraft:raw_iron>, <item:irons_spellbooks:blood_vial>, 2.0, 600);
 campfire.addRecipe("minecraft.raw_iron.sky.1", <item:minecraft:raw_iron>, <item:crabbersdelight:can>, 2.0, 600);
 campfire.addRecipe("minecraft.raw_iron.sky.2", <item:minecraft:raw_iron>, <item:aquaculture:tin_can>, 2.0, 600);
+campfire.addRecipe("sons_of_sins.flesh_block.sky", <item:sons_of_sins:flesh_block>, <item:malum:block_of_living_flesh>, 2.0, 600);
 
 //滴水石锥
 recipes.addJsonRecipe("minecraft.sand.sky",{ 
@@ -308,6 +311,42 @@ recipes.addJsonRecipe("callfromthedepth_.jawsappleeat.sky",{
 	            state: { level: 0}},
     post:  {  type: "drop_item",  item: "callfromthedepth_:jawsappleeat", count : 1}
 });
+
+//考古
+recipes.addJsonRecipe("graveyard.ore_loot.sky",{ 
+    type:"lychee:block_interacting",
+    item_in: { item: "minecraft:cobweb" },
+    block_in: "minecraft:sand",
+    post:  {  type: "execute",  command: "fill ~ ~ ~ ~ ~ ~ minecraft:suspicious_sand{LootTable:\"graveyard:chests/ore_loot\"} replace minecraft:sand"}
+});
+recipes.addJsonRecipe("treasurebags.nature.sky",{ 
+    type:"lychee:block_interacting",
+    item_in: { item: "yuusha:maggot_7" },
+    block_in: "minecraft:gravel",
+    post:  {  type: "execute",  command: "fill ~ ~ ~ ~ ~ ~ minecraft:suspicious_gravel{LootTable:\"treasurebags:bags/nature\"} replace minecraft:gravel"}
+});
+
+
+/*
+recipes.addJsonRecipe("sons_of_sins.flesh_block.minecraft.dirt.sky",{ 
+    type:"lychee:random_block_ticking",
+    block_in: "sons_of_sins:flesh_block",
+    post:  {  type: "place",  block: "minecraft:dirt"}
+});
+*/
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

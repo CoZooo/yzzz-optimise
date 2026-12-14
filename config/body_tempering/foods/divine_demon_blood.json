@@ -1,36 +1,97 @@
 {
   "_comment_zh": [
-    "巫神血 · 全属性锻体池配置 | foodId = divine_demon_blood",
-    "普通/稀有/完美品质从玩家实际拥有的全部属性中随机抽取；本文件控制本食品的数值、权重与禁用项。",
+    "巫神血 · 全属性锻体池配置 | foodId = divine_demon_blood | config_version = 6",
+    "普通/稀有/完美品质从玩家实际拥有的全部属性中随机抽取；本文件控制本食品的数值、权重、显示类型与禁用项。",
     "本文件缺失时自动生成；首次生成会从旧主配置 body_tempering.json 的 foods 段迁移 weights / extra_draw_chance。",
     "字段说明：",
-    "  rarity_weights: 普通/稀有/完美三档权重（非负，按比例归一化；总和<=0 时回退 0.60/0.30/0.10）。",
+    "  rarity_weights: 普通/稀有/完美三档权重（非负，按比例归一化；总和<=0 时回退本食品的默认权重）。",
     "  extra_draw_chance: 额外再抽一次的概率 0~1（额外抽取不包含红色/仙品）。",
-    "  max_uses: 使用次数上限（4.0.0 新增；-1 = 无限；气血丹/龙鳞果默认 10，巫神血默认 -1）。",
-    "  tribulation_failure_chance: 渡劫失败概率 0~1（4.3.0 新增；默认 0.01 = 1%；失败时本次锻体抽取的属性将转为负面加成）。",
-    "  config_version: 配置结构版本（当前 4；旧版文件会自动按加法语义升级并补全 max_uses / tribulation_failure_chance）。",
-    "  default_operation: 未单独配置的属性的默认运算，3.2.0 起默认 multiply_base（乘法区，百分比）；",
-    "                    addition（加法）/ multiply_base（乘法区）/ multiply_total（独立乘区）三选一。",
-    "  default_values: 三档稀有度的默认数值上限（乘法区时为百分比，如 0.05 = +5%；属性未在 attribute_values 单独配置时使用）。",
-    "  value_fluctuation: 抽取时数值是否在 0~配置值 之间均匀波动（默认 true；配置值是上限，0 是下限）。",
-    "  value_fluctuation_steps: 波动粒度（默认 1000 = 0.1% 步进；0..steps 均匀随机，含 0 与最大值）。",
-    "  attribute_values: 指定属性数值。值可写数字（三档同值）或对象 {normal, rare, perfect, operation}；",
-    "                    缺省的稀有度回退 default_values；旧版文件缺省 operation 视为 addition，新版文件回退 default_operation。",
-    "                    基础值为 0 的属性（暴击率/护甲等）乘法区无效，建议 operation 写 addition。",
-    "                    3.3.0：TACZ 相关属性已迁出食品随机池，改由 body_tempering_tacz 的 /armed「武装」系统获取；",
-    "                    旧版本残留的 body_tempering_tacz:fire_rate / magazine_capacity / headshot_damage 与",
-    "                    tacz:tacz.bullet_resistance 四个键读取时会被跳过并自动从本文件删除。",
+    "  draw_count: 每次锻体抽取提供的候选词条数量（4.7.0 新增；默认 5，范围 1~16；未配置/读取失败时用 5）。",
+    "  max_uses: 使用次数上限（4.0.0；-1 = 无限；气血丹/龙鳞果默认 10，巫神血默认 -1）。",
+    "  tribulation_failure_chance: 渡劫失败概率 0~1（4.3.0；默认 0.01 = 1%；失败时本次锻体抽取的属性将转为负面加成）。",
+    "  default_operation: 属性的默认乘区（旧字段，保留兼容）：addition（加法）/ multiply_base（乘法区）/ multiply_total（独立乘区）。",
+    "                    4.7.0 起新字段 multiplier_type 优先；未单独配置乘区的条目回退本值。",
+    "  default_values: 三档稀有度的默认数值上限（属性未在 attribute_values 单独配置时使用，按 0~上限 均匀波动）。",
+    "  value_fluctuation: 旧版数值波动开关（4.7.0 起仅对 default_values 与旧格式数字生效；公式条目始终按公式随机）。",
+    "  value_fluctuation_steps: 旧版波动粒度（默认 1000）；旧格式数字迁移为公式时用作 roll_max。",
+    "",
+    "=== attribute_values：每个属性的抽取公式与显示定义（4.7.0 新格式）===",
+    "格式（每档 rarity 可写数字 = 旧格式上限，或写成对象公式）：",
+    "  \"modid:attribute\": {",
+    "    \"display_type\": \"percent(min_unit)\",   // 显示类型：number / integer / percent / percent(min_unit) / multiplier（省略：优先内置基线声明，基线没有的属性按乘区推断）",
+    "    \"multiplier_type\": 1,               // 乘区：1=加法 2=乘法 3=独立乘法；也可写 add / multiply / independent_multiplicative",
+    "    \"weight\": 10,                       // 抽取权重（默认 10；越大越容易被抽到，0 = 不抽）",
+    "    \"normal\":  {\"min_value\": 0.05, \"per_step\": 0.05, \"roll_max\": 10},",
+    "    \"rare\":    {\"min_value\": 0.10, \"per_step\": 0.05, \"roll_max\": 10},",
+    "    \"perfect\": {\"min_value\": 0.15, \"per_step\": 0.05, \"roll_max\": 10}",
+    "  }",
+    "公式：实际属性值 = min_value + per_step * randInt(0, roll_max)（含 0 与 roll_max 两端，均匀分布）。",
+    "  缺省字段：min_value 省略 = 0；per_step 省略 = 0；roll_max 省略 = 10。",
+    "  也可以是字符串写法：\"normal\": \"0.05 + 0.05 * 10\"（等价于上面的 normal 对象）。",
+    "  旧格式数字（如 \"normal\": 0.1）表示旧的 0~0.1 均匀波动，读取时自动迁移为等价公式并记录日志；",
+    "  迁移条目会写 legacy_scalar: true（内部标记：value_fluctuation=false 时仍固定取上限），通常无需改动。",
+    "  缺省的稀有度档回退 default_values；缺省 multiplier_type 回退 default_operation。",
+    "",
+    "=== 多乘区（4.8.0）：同一档稀有度可以写多个组件（数组）===",
+    "同一个属性在同一档里可以有多个数值，每个数值各走自己的乘区（加法 / 乘法 / 独立乘法）：",
+    "  \"minecraft:generic.attack_damage\": {",
+    "    \"weight\": 10,",
+    "    \"normal\":  { \"min_value\": 0.1, \"per_step\": 0.05, \"roll_max\": 10, \"multiplier_type\": 1, \"display_type\": \"number\" },",
+    "    \"rare\":    { \"min_value\": 0.02, \"per_step\": 0.01, \"roll_max\": 10, \"multiplier_type\": 2, \"display_type\": \"percent_min_unit\" },",
+    "    \"perfect\": [",
+    "      { \"min_value\": 0.1,  \"per_step\": 0.05, \"roll_max\": 10, \"multiplier_type\": 1, \"display_type\": \"number\" },",
+    "      { \"min_value\": 0.02, \"per_step\": 0.01, \"roll_max\": 10, \"multiplier_type\": 2, \"display_type\": \"percent_min_unit\" }",
+    "    ]",
+    "  }",
+    "  含义：普通档只加固定点数；稀有档只加百分比；完美档同时加固定点数 + 百分比（两个 modifier 一起生效）。",
+    "  数组里每个组件各自抽取一次（互不影响），写回时单组件仍写成对象、多组件写成数组。",
+    "  组件级 multiplier_type / display_type 优先于条目级；两者都省略时按 default_operation / 乘区推断。",
+    "",
+    "出厂内置的多乘区示例（见对应食品文件，近战伤害 = minecraft:generic.attack_damage；数值为上限）：",
+    "  气血丹：普通 上限+1（加法）/ 稀有 上限+4%（乘法）/ 完美 上限+1 且 +4%（加法+乘法）",
+    "  龙鳞果：普通 上限+10%（乘法）/ 稀有 上限+3 且 +10%（加法+乘法）/ 完美 独立乘法 ×1.045~×1.27",
+    "  巫神血：普通 上限+8 且 +25% / 稀有 上限+50% / 完美 上限×1.2（独立乘法，×1.04~×1.2）",
+    "  内置区间的写法：min_value = 上限×0.2、per_step = (上限-min_value)/10、roll_max = 10；",
+    "  想“0~上限”：min_value=0、per_step=上限/10；想固定值：per_step=0。",
+    "",
+    "示例（神化暴击率 attributeslib:crit_chance = {0.05 + 0.05 * 10, 1}）：",
+    "  \"attributeslib:crit_chance\": {",
+    "    \"display_type\": \"percent\", \"multiplier_type\": 1, \"weight\": 10,",
+    "    \"normal\": {\"min_value\": 0.05, \"per_step\": 0.05, \"roll_max\": 10},",
+    "    \"rare\":   {\"min_value\": 0.10, \"per_step\": 0.05, \"roll_max\": 10},",
+    "    \"perfect\":{\"min_value\": 0.15, \"per_step\": 0.05, \"roll_max\": 10}",
+    "  }",
+    "  含义：normal 档 = 0.05 + 0.05 * randInt(0,10) = 5%~55%；乘区 1 = 加法；按百分比显示（0.05 -> 5.0%）。",
+    "  注意：attributeslib:crit_chance 默认在气血丹的 disabled_attributes 中（该丹药池不抽暴击率）；",
+    "        需要在气血丹使用该属性时，从 disabled_attributes 删除对应条目即可（龙鳞果/巫神血未禁用）。",
+    "",
+    "=== 数值显示规则 ===",
+    "显示统一由主配置 body_tempering.json 的 attribute_display 段控制：",
+    "  非百分比最多 2 位小数；百分比默认 1 位小数（内部值 0.005 -> 0.5%；可用主配置 percent_decimals 配 0~6）；",
+    "  0.0% 是否显示、低于阈值显示 0.0% 还是 0.1%、截断还是四舍五入，都在该段配置。",
+    "display_type 语义：",
+    "  number          = 普通数值（最多 2 位小数，去掉末尾 0）",
+    "  integer         = 整数（0 位小数）",
+    "  percent         = 百分比（内部小数比例 ×100 + %；低于阈值时按主配置 below_min_mode 显示 0.0% 或 0.1%）",
+    "  percent(min_unit)= 百分比，且该属性固定按“最小显示单位”显示（默认 0.1%；可写 percent_min_unit）",
+    "  multiplier      = 倍率因子记法（0.05 -> ×1.05）",
     "  disabled_attributes: 本食品额外禁用的属性 ID 列表（全局黑名单在主配置 all_attributes.blacklist）。",
+    "  3.3.0：TACZ 相关属性已迁出食品随机池，改由 body_tempering_tacz 的 /armed「武装」系统获取；",
+    "  旧版本残留的 body_tempering_tacz:fire_rate / magazine_capacity / headshot_damage 与",
+    "  tacz:tacz.bullet_resistance 四个键读取时会被跳过并自动从本文件删除。",
     "属性 ID 查询：config/attributefix.json。",
-    "以 _ 开头的键为注释，读取时忽略；修改后需重启游戏（服务器）生效。"
+    "批量编辑：可用 tools/pool_table.py 把 attribute_values 导出为 CSV/Excel，改完再写回（见 docs/CONFIG-GUIDE.md 3.10）。",
+    "重新生成出厂配置：双击 tools/generate_configs.bat，可把整套配置文件输出到指定文件夹（无需 Python / 不启动游戏）。",
+    "以 _ 开头的键为注释，读取时忽略；修改后需重启游戏（服务器）或执行 /temper reload 生效。"
   ],
-  "config_version": 4,
+  "config_version": 6,
   "rarity_weights": {
     "normal": 0.2,
     "rare": 0.5,
     "perfect": 0.3
   },
   "extra_draw_chance": 0.25,
+  "draw_count": 5,
   "max_uses": -1,
   "tribulation_failure_chance": 0.05,
   "default_operation": "multiply_base",
@@ -43,1018 +104,4059 @@
   "value_fluctuation_steps": 1000,
   "attribute_values": {
     "apotheosis_modern_ragnarok:posture": {
-      "normal": 0.01,
-      "rare": 0.03,
-      "perfect": 0.06,
-      "operation": "addition"
+      "display_type": "percent",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 3.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 6.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "attributeslib:armor_pierce": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "attributeslib:armor_shred": {
-      "normal": 0.01,
-      "rare": 0.04,
-      "perfect": 0.1,
-      "operation": "addition"
+      "display_type": "percent",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 4.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "attributeslib:arrow_damage": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "attributeslib:arrow_velocity": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "attributeslib:cold_damage": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "attributeslib:crit_chance": {
-      "normal": 0.2,
-      "rare": 0.4,
-      "perfect": 0.6,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 4.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 6.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "attributeslib:crit_damage": {
-      "normal": 0.013334,
-      "rare": 0.033334,
-      "perfect": 0.066666,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.3334E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 3.3334E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 6.6666E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "attributeslib:current_hp_damage": {
-      "normal": 0.01,
-      "rare": 0.04,
-      "perfect": 0.1,
-      "operation": "addition"
+      "display_type": "percent",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 4.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "attributeslib:dodge_chance": {
-      "normal": 0.01,
-      "rare": 0.04,
-      "perfect": 0.1,
-      "operation": "addition"
+      "display_type": "percent",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 4.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "attributeslib:draw_speed": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "attributeslib:experience_gained": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "attributeslib:fire_damage": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "attributeslib:ghost_health": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "attributeslib:healing_received": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "attributeslib:life_steal": {
-      "normal": 0.01,
-      "rare": 0.04,
-      "perfect": 0.1,
-      "operation": "addition"
+      "display_type": "percent",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 4.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "attributeslib:mining_speed": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "attributeslib:overheal": {
-      "normal": 0.01,
-      "rare": 0.04,
-      "perfect": 0.1,
-      "operation": "addition"
+      "display_type": "percent",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 4.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "attributeslib:prot_pierce": {
-      "normal": 0.5,
-      "rare": 1.0,
-      "perfect": 2.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 5.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.002,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "attributeslib:prot_shred": {
-      "normal": 0.01,
-      "rare": 0.04,
-      "perfect": 0.1,
-      "operation": "addition"
+      "display_type": "percent",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 4.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "caelus:fall_flying": {
-      "normal": 2.0E-4,
-      "rare": 2.0E-4,
-      "perfect": 2.0E-4,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-7,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 2.0E-7,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 2.0E-7,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "celestial_core:arrow_knock": {
-      "normal": 0.2,
-      "rare": 0.5,
-      "perfect": 1.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "celestial_core:arrow_speed": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "celestial_core:regen_rate": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "chapter_of_yuusha_3_core:excessive_treatment": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "confluence:aggro": {
-      "normal": 0.0,
-      "rare": 0.0,
-      "perfect": 0.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.0,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.0,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.0,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "confluence:armor_pass": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "confluence:crit_chance": {
-      "normal": 0.01,
-      "rare": 0.04,
-      "perfect": 0.1,
-      "operation": "addition"
+      "display_type": "percent",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 4.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "confluence:dodge_chance": {
-      "normal": 0.01,
-      "rare": 0.04,
-      "perfect": 0.1,
-      "operation": "addition"
+      "display_type": "percent",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 4.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "confluence:magic_damage": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "confluence:mining_speed": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "confluence:pickup_range": {
-      "normal": 0.5,
-      "rare": 1.0,
-      "perfect": 2.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 5.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.002,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "confluence:ranged_damage": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "confluence:ranged_velocity": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "cthulhufishing:summon_counter": {
-      "normal": 0.2,
-      "rare": 0.4,
-      "perfect": 0.6,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 4.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 6.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "cthulhufishing:summon_damage": {
-      "normal": 0.2,
-      "rare": 0.4,
-      "perfect": 0.6,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 4.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 6.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "diet:natural_regeneration": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "eeeabsmobs:crit_chance": {
-      "normal": 0.01,
-      "rare": 0.04,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 4.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "eidolon:chanting_speed": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "eidolon:magic_power": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "eidolon:max_soul_hearts": {
-      "normal": 0.016666,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.6666E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "eidolon:persistent_soul_hearts": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "forge:block_reach": {
-      "normal": 0.044444,
-      "rare": 0.111112,
-      "perfect": 0.222222,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 4.4444E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 1.11112E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 2.22222E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "forge:entity_gravity": {
-      "normal": 2.0E-4,
-      "rare": 2.0E-4,
-      "perfect": 2.0E-4,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-7,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 2.0E-7,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 2.0E-7,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "forge:entity_reach": {
-      "normal": 0.033334,
-      "rare": 0.066666,
-      "perfect": 0.166666,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 3.3334E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 6.6666E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.66666E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "forge:nametag_distance": {
-      "normal": 2.0E-4,
-      "rare": 2.0E-4,
-      "perfect": 2.0E-4,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-7,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 2.0E-7,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 2.0E-7,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "forge:step_height_addition": {
-      "normal": 0.2,
-      "rare": 0.5,
-      "perfect": 1.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "forge:swim_speed": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:abyss_power": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:armor_penetration": {
-      "normal": 0.01,
-      "rare": 0.02,
-      "perfect": 0.04,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 4.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:cast_duration": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:enchantment_piercing": {
-      "normal": 0.01,
-      "rare": 0.02,
-      "perfect": 0.04,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 4.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:frost_power": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:geomancy_power": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:ill_power": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:necromancy_power": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:nether_power": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:none_power": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:resistance": {
-      "normal": 0.01,
-      "rare": 0.02,
-      "perfect": 0.04,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 4.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:soul_decrease_reduction": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:soul_increase_efficiency": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:soul_stealing": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:spell_burning_value": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:spell_cooldown": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:spell_duration": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:spell_power": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:spell_power_multiplier": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:spell_radius": {
-      "normal": 0.2,
-      "rare": 0.5,
-      "perfect": 1.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:spell_range": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:spell_velocity": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:storm_power": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:void_power": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:wild_power": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "goety_revelation:wind_power": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "gunsmithlib:bullet_damage": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "gunsmithlib:bullet_speed": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "gunsmithlib:horz_recoil": {
-      "normal": -0.02,
-      "rare": -0.05,
-      "perfect": -0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": -2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": -5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": -1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "gunsmithlib:rpm": {
-      "normal": 0.02,
-      "rare": 0.053334,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.3334E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "gunsmithlib:vert_recoil": {
-      "normal": -0.02,
-      "rare": -0.05,
-      "perfect": -0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": -2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": -5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": -1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:blood_magic_resist": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:blood_spell_power": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:cast_time_reduction": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:cooldown_reduction": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:eldritch_magic_resist": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:eldritch_spell_power": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:ender_magic_resist": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:ender_spell_power": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:evocation_magic_resist": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:evocation_spell_power": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:fire_magic_resist": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:fire_spell_power": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:holy_magic_resist": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:holy_spell_power": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:ice_magic_resist": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:ice_spell_power": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:lightning_magic_resist": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:lightning_spell_power": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:mana_regen": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:max_mana": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:nature_magic_resist": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:nature_spell_power": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:spell_power": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:spell_resist": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "irons_spellbooks:summon_damage": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "l2damagetracker:bow_strength": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "l2damagetracker:crit_damage": {
-      "normal": 0.04,
-      "rare": 0.1,
-      "perfect": 0.2,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 4.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 2.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "l2damagetracker:crit_rate": {
-      "normal": 0.01,
-      "rare": 0.04,
-      "perfect": 0.1,
-      "operation": "addition"
+      "display_type": "percent",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 4.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "l2damagetracker:damage_absorption": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "l2damagetracker:damage_reduction": {
-      "normal": -0.02,
-      "rare": -0.05,
-      "perfect": -0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": -2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": -5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": -1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "l2damagetracker:explosion_damage": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "l2damagetracker:fire_damage": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "l2damagetracker:magic_damage": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "lodestone:magic_damage": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "lodestone:magic_proficiency": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "lodestone:magic_resistance": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "malstone:chaos_erosion": {
-      "normal": 0.01,
-      "rare": 0.04,
-      "perfect": 0.1,
-      "operation": "addition"
+      "display_type": "percent",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 4.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "malstone:damage_res": {
-      "normal": 0.01,
-      "rare": 0.04,
-      "perfect": 0.1,
-      "operation": "addition"
+      "display_type": "percent",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 4.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "malstone:eat_speed": {
-      "normal": -0.02,
-      "rare": -0.05,
-      "perfect": -0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": -2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": -5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": -1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "malstone:magic_res": {
-      "normal": 0.01,
-      "rare": 0.04,
-      "perfect": 0.1,
-      "operation": "addition"
+      "display_type": "percent",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 4.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "malstone:super_malicious": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "malstone:tough_blood": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "malum:arcane_resonance": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "malum:malignant_conversion": {
-      "normal": 0.01,
-      "rare": 0.04,
-      "perfect": 0.1,
-      "operation": "addition"
+      "display_type": "percent",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 4.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "malum:reserve_staff_charges": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "malum:scythe_proficiency": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "malum:soul_ward_capacity": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "malum:soul_ward_integrity": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "malum:soul_ward_recovery_rate": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "malum:spirit_spoils": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "minecraft:generic.armor": {
-      "normal": 1.0,
-      "rare": 2.0,
-      "perfect": 3.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.002,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "minecraft:generic.armor_toughness": {
-      "normal": 0.5,
-      "rare": 1.0,
-      "perfect": 2.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 5.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.002,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "minecraft:generic.attack_damage": {
-      "normal": 0.2,
-      "rare": 0.4,
-      "perfect": 0.6,
-      "operation": "multiply_base"
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 4.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 6.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "minecraft:generic.attack_knockback": {
-      "normal": 0.1,
-      "rare": 0.3,
-      "perfect": 0.5,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 3.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 5.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "minecraft:generic.attack_speed": {
-      "normal": 0.025,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.5E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "minecraft:generic.knockback_resistance": {
-      "normal": 0.01,
-      "rare": 0.04,
-      "perfect": 0.1,
-      "operation": "addition"
+      "display_type": "percent",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 4.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "minecraft:generic.luck": {
-      "normal": 0.2,
-      "rare": 0.5,
-      "perfect": 1.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "minecraft:generic.max_health": {
-      "normal": 0.2,
-      "rare": 0.4,
-      "perfect": 0.6,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 4.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 6.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "minecraft:generic.movement_speed": {
-      "normal": 0.04,
-      "rare": 0.1,
-      "perfect": 0.2,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 4.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 2.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "moonstone:all_attack": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "moonstone:break_speed": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "moonstone:cit": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "moonstone:heal": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "moonstone:hurt": {
-      "normal": -0.02,
-      "rare": -0.05,
-      "perfect": -0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": -2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": -5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": -1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "moonstone:zombie_attack_damage": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "obscure_api:accuracy": {
-      "normal": 1.0,
-      "rare": 4.0,
-      "perfect": 10.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.004,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.01,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "obscure_api:critical_damage": {
-      "normal": 0.01,
-      "rare": 0.025,
-      "perfect": 0.05,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 2.5E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "obscure_api:critical_hit": {
-      "normal": 1.0,
-      "rare": 4.0,
-      "perfect": 10.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.004,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.01,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "obscure_api:dodge": {
-      "normal": 1.0,
-      "rare": 4.0,
-      "perfect": 10.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.004,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.01,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "obscure_api:healing_power": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "obscure_api:magic_damage": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "obscure_api:magic_resistance": {
-      "normal": 1.0,
-      "rare": 4.0,
-      "perfect": 10.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.004,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.01,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "obscure_api:parry": {
-      "normal": 1.0,
-      "rare": 4.0,
-      "perfect": 10.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.004,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.01,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "obscure_api:penetration": {
-      "normal": 1.0,
-      "rare": 4.0,
-      "perfect": 10.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.004,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.01,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "obscure_api:regeneration": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "obscure_api:resilience": {
-      "normal": 1.0,
-      "rare": 4.0,
-      "perfect": 10.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.004,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.01,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "puffish_attributes:player.stamina": {
-      "normal": 0.2,
-      "rare": 0.4,
-      "perfect": 0.6,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 4.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 6.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "rough_blade:max_slash_power": {
-      "normal": 0.01,
-      "rare": 0.025,
-      "perfect": 0.05,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 1.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 2.5E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "rough_blade:slash_power_effect": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "slashblade:slashblade_damage": {
-      "normal": 0.2,
-      "rare": 0.4,
-      "perfect": 0.6,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 4.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 6.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "wizards_reborn:arcane_damage": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "wizards_reborn:magic_armor": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "wizards_reborn:magic_modifier": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "wizards_reborn:wissen_discount": {
-      "normal": 1.0,
-      "rare": 3.0,
-      "perfect": 6.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.003,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.006,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "youkaishomecoming:graze_effectiveness": {
-      "normal": 0.02,
-      "rare": 0.05,
-      "perfect": 0.1,
-      "operation": "multiply_base"
+      "display_type": "percent",
+      "multiplier_type": 2,
+      "operation": "multiply_base",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-5,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 1.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "youkaishomecoming:hit_box": {
-      "normal": 0.0,
-      "rare": 0.0,
-      "perfect": 0.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 0.0,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 0.0,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.0,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "youkaishomecoming:initial_power": {
-      "normal": 0.2,
-      "rare": 0.5,
-      "perfect": 1.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "youkaishomecoming:initial_resource": {
-      "normal": 0.2,
-      "rare": 0.5,
-      "perfect": 1.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "youkaishomecoming:max_power": {
-      "normal": 0.2,
-      "rare": 0.5,
-      "perfect": 1.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     },
     "youkaishomecoming:max_resource": {
-      "normal": 0.2,
-      "rare": 0.5,
-      "perfect": 1.0,
-      "operation": "addition"
+      "display_type": "number",
+      "multiplier_type": 1,
+      "operation": "addition",
+      "weight": 10.0,
+      "normal": {
+        "min_value": 0.0,
+        "per_step": 2.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "rare": {
+        "min_value": 0.0,
+        "per_step": 5.0E-4,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      },
+      "perfect": {
+        "min_value": 0.0,
+        "per_step": 0.001,
+        "roll_max": 1000,
+        "legacy_scalar": true
+      }
     }
   },
   "disabled_attributes": [

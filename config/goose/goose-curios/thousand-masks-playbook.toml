@@ -1,0 +1,99 @@
+
+[theatre_rhythm]
+	#同一流派单幕归并时间窗（tick，20 tick = 1 秒）。窗口内的连射、多段斩击或持续法术视为同一幕。
+	#Range: 4 ~ 200
+	act_window_ticks = 24
+	#切换至不同流派时的最小防抖间隔（tick），避免同帧双伤乱序。
+	#Range: 1 ~ 60
+	min_switch_ticks = 6
+	#触发审美疲劳前允许同一流派连续上演的幕数（默认 2 幕，第 3 幕起进入倦怠减伤）。
+	#Range: 1 ~ 10
+	grace_same_style_acts = 2
+	#脱战多久后开始逐阶回落喝彩阶位（tick）。
+	#Range: 20 ~ 2400
+	decay_idle_ticks = 160
+	#脱战回落阶段每降一阶的间隔（tick）。
+	#Range: 10 ~ 600
+	decay_step_ticks = 40
+	#触发 SSS 终幕谢礼与返场独奏所需的不重复流派数（若环境可用流派不足会自动降级）。
+	#Range: 2 ~ 6
+	finale_required_styles = 4
+	#SSS【返场独奏】持续时间（tick），期间锁定 SSS 增伤并暂时免疫审美疲劳。
+	#Range: 20 ~ 600
+	encore_duration_ticks = 120
+	#是否启用切招无攻击前摇机制：达到最低喝彩阶位起，命中后时间窗内切换至其他流派首招免除攻击/蓄力/拔枪/吟唱前摇。
+	quick_swap_no_windup_enabled = true
+	#激活切招无攻击前摇所需的最低喝彩阶位（默认 A，即至少完成一次切招升至 A 阶起生效；可选 NONE / B / A / S / SS / SSS）。
+	#Allowed Values: NONE, B, A, S, SS, SSS
+	quick_swap_min_tier = "A"
+	#命中后保留【切招无攻击前摇】资格的有效时间窗（tick，20 tick = 1 秒，默认 120 tick = 6 秒）。
+	#Range: 10 ~ 1200
+	quick_swap_window_ticks = 120
+
+[applause_and_fatigue]
+	#各喝彩阶位提供的全流派独立伤害加成（0.40 表示 +40%）。
+	#Range: 0.0 ~ 10.0
+	tier_b_bonus = 0.15
+	#Range: 0.0 ~ 10.0
+	tier_a_bonus = 0.25
+	#Range: 0.0 ~ 10.0
+	tier_s_bonus = 0.4
+	#Range: 0.0 ~ 10.0
+	tier_ss_bonus = 0.7
+	#Range: 0.0 ~ 10.0
+	tier_sss_bonus = 1.0
+	#超出宽限幕后，每多贪一幕同流派扣除的伤害乘数（0.25 表示 -25%）。
+	#Range: 0.05 ~ 0.95
+	fatigue_penalty_per_act = 0.25
+	#审美疲劳状态下最低保留的伤害乘数（0.25 表示最低降至 25%）。
+	#Range: 0.05 ~ 1.0
+	min_fatigue_multiplier = 0.25
+	#S / SS 阶成功切招变奏时赋予的临时移速加成比例与持续时间（tick）。
+	#Range: 0.0 ~ 2.0
+	variation_speed_s_bonus = 0.1
+	#Range: 0.0 ~ 2.0
+	variation_speed_ss_bonus = 0.15
+	#Range: 0 ~ 400
+	variation_speed_ticks = 30
+	#SS 阶及以上切招变奏时按已损失生命值回复的比例（0.03 表示回复 3% 已损生命）。
+	#Range: 0.0 ~ 1.0
+	variation_ss_missing_heal_ratio = 0.03
+
+[spotlight_and_finale]
+	#主力单次最高原始伤害基准的记忆时长（tick）。
+	#Range: 20 ~ 1200
+	peak_damage_memory_ticks = 120
+	#记录原始伤害基准时，单次采样相对受击目标最大生命值的封顶倍率（防止对低血杂兵溢出百倍伤害污染基准）。
+	#Range: 0.1 ~ 100.0
+	peak_sample_overkill_cap_ratio = 2.0
+	#单次【追光回响】或【终幕轰击】对当前受击目标最大生命值的伤害封顶比例（0.25 表示单次不超过目标 25% 最大生命）。
+	#Range: 0.01 ~ 5.0
+	echo_target_max_hp_cap_ratio = 0.25
+	#B / A / S / SS 阶切招变奏时，【追光回响】相对主力原始伤害基准的保底补齐比例。
+	#Range: 0.0 ~ 5.0
+	echo_floor_b = 0.25
+	#Range: 0.0 ~ 5.0
+	echo_floor_a = 0.3
+	#Range: 0.0 ~ 5.0
+	echo_floor_s = 0.4
+	#Range: 0.0 ~ 5.0
+	echo_floor_ss = 0.55
+	#触发 SSS【终幕谢礼】时，聚光轰击相对主力原始伤害基准的倍率。
+	#Range: 0.0 ~ 10.0
+	finale_burst_ratio = 1.2
+	#【终幕谢礼】资源回流与聚光轰击的最小冷却时间（tick）。
+	#Range: 0 ~ 2400
+	finale_cooldown_ticks = 160
+	#【终幕谢礼】收丝时每枚翻面为【铁咒】的面具回复该比例一半的最大法力值（0.25 表示每枚回复 12.5%）。
+	#Range: 0.0 ~ 1.0
+	finale_mana_restore_ratio = 0.25
+	#【终幕谢礼】收丝时每枚翻面为【诡术】的面具回复该点数一半的灵魂能量（250 表示每枚回复 125 点）。
+	#Range: 0 ~ 100000
+	finale_soul_restore_amount = 250
+	#【白刃】流派判定有效主动挥砍所需的最低蓄力比例（0.80 表示 80% 满蓄）。
+	#Range: 0.0 ~ 1.0
+	min_melee_attack_strength = 0.8
+	#【远矢】流派中箭矢判定有效出手所需的最低初速模长（过滤秒松弦废箭）。
+	#Range: 0.0 ~ 5.0
+	min_arrow_speed = 1.2
+

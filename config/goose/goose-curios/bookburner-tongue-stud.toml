@@ -1,0 +1,42 @@
+
+[bookburner_tongue_stud]
+	#【无声渎神】原吟唱时长换算增伤的计价时间单位（秒），范围：0.05-60.0，推荐：1.0 或 0.1
+	#Range: 0.05 ~ 60.0
+	castTimeBonusStepSeconds = 1.0
+	#【无声渎神】原本需要吟唱读条的铁魔法强制变为 0 秒瞬发后，每 1 个计价时间单位转化的额外爆发增伤比例
+	#Range: 0.0 ~ 10.0
+	castTimeBonusPerSecond = 0.45
+	#【无声渎神】原吟唱时长转化爆发增伤的最大上限，范围：0.0-20.0
+	#Range: 0.0 ~ 20.0
+	maxCastTimeBonus = 2.5
+	#【无声渎神】法术吟唱缩减属性逆转为延长计入增伤的吟唱时间的比例，范围：0.0-5.0
+	#Range: 0.0 ~ 5.0
+	castTimeReductionInvertRatio = 1.0
+	#【零距殉爆】达到峰值贴脸爆发的距离阈值（格），范围：0.5-64.0
+	#Range: 0.5 ~ 64.0
+	peakRangeBlocks = 6.0
+	#【零距殉爆】在峰值贴脸距离内额外获得的独立乘区伤害加成比例，范围：0.0-10.0
+	#Range: 0.0 ~ 10.0
+	pointBlankPeakBonus = 0.8
+	#【零距殉爆】铁魔法最大有效射程上限（格），超出该距离法术逸散失效，范围：1.0-128.0
+	#Range: 1.0 ~ 128.0
+	maxEffectiveRangeBlocks = 14.0
+	#【零距殉爆】在最大有效射程边缘处保留的最低距离伤害倍率，范围：0.0-2.0
+	#Range: 0.0 ~ 2.0
+	edgeMinMultiplier = 0.35
+	#【魔力逆流】允许生效的常规冷却缩减属性上限比例，范围：0.0-1.0
+	#Range: 0.0 ~ 1.0
+	maxAllowedCooldownReduction = 0.0
+	#【魔力逆流】强行施放冷却中法术时，剩余冷却换算生命消耗的计价时间单位（秒），范围：0.05-60.0
+	#Range: 0.05 ~ 60.0
+	cooldownBorrowStepSeconds = 1.0
+	#【魔力逆流】强行施放冷却中法术时，每 1 个计价时间单位消耗的自身最大生命值比例，范围：0.0-2.0
+	#Range: 0.0 ~ 2.0
+	hpCostPerCooldownSecond = 0.1
+	#【魔力逆流】所有非吟唱类铁魔法的伤害降低比例，范围：0.0-1.0
+	#Range: 0.0 ~ 1.0
+	nonChantedDamagePenalty = 0.6
+	#【魔力逆流】强行赊法叠加剩余冷却后的单法术最大冷却上限（tick），范围：200-72000
+	#Range: 200 ~ 72000
+	maxStackedCooldownTicks = 12000
+

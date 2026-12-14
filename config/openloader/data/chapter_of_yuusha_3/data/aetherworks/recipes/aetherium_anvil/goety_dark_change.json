@@ -1,0 +1,143 @@
+{
+  "type": "aetherworks:aetherium_anvil",
+  "difficulty": 3,
+  "emberPerHit": 100,
+  "input": {
+    "item": "irons_spellbooks:staff_of_the_nines"
+  },
+  "numberOfHits": 4,
+  "result": [
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:necro_staff"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:wind_staff"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:storm_staff"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:frost_staff"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:wild_staff"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:nether_staff"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:ominous_staff"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:abyss_staff"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:geo_staff"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:void_staff"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:grand_robe"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:necro_cape"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:illusion_robe"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:frost_robe"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:wind_robe"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:wild_robe"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:abyss_robe"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:void_robe"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:nether_robe"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:grand_turban"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:frost_crown"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:wild_crown"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:abyss_crown"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:void_crown"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:nether_crown"
+    },
+    {
+      "chance": 10.0,
+      "count": 1,
+      "item": "goety:necro_crown"
+    }
+  ],
+  "temperatureMax": 2900,
+  "temperatureMin": 2100
+}

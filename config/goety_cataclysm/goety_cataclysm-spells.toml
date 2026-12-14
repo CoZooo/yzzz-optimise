@@ -252,13 +252,13 @@
 		flareBombCost = 50
 		#Time to cast Flare Bomb Spell, Default: 60
 		#Range: 0 ~ 72000
-		flareBombTime = 160
+		flareBombTime = 40
 		#Flare Bomb Spell Cooldown, Default: 120
 		#Range: > 0
-		flareBombCoolDown = 160
+		flareBombCoolDown = 280
 		#Flare Bomb Spell Damage, Default: 7.0
 		#Range: 0.0 ~ 1.7976931348623157E308
-		flareBombDamage = 28500.0
+		flareBombDamage = 35000.0
 
 	[Spells."Desert Raid Spell"]
 		#Desert Raid Spell Cost, Default: 16
@@ -376,7 +376,7 @@
 		voidRuneCoolDown = 20
 		#Void Rune Spell Damage, Default: 7.0
 		#Range: 0.0 ~ 1.7976931348623157E308
-		voidRuneDamage = 4500.0
+		voidRuneDamage = 8000.0
 
 	[Spells."Void Vortex Spell"]
 		#Void Vortex Spell Cost, Default: 64

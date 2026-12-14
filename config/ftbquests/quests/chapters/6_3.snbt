@@ -9,53 +9,63 @@
 		{
 			alpha: 200
 			color: 10551890
-			height: 13.0d
+			height: 25.0d
 			image: "yuusha:textures/gui_researchbackeldritch.png"
 			rotation: 0.0d
-			width: 17.0d
-			x: -6.5d
-			y: -3.0d
+			width: 25.0d
+			x: -1.0d
+			y: 7.0d
 		}
 		{
 			alpha: 200
 			color: 10551890
-			height: 13.0d
+			height: 25.0d
 			image: "yuusha:textures/gui_researchbackeldritch.png"
 			rotation: 0.0d
-			width: 31.0d
-			x: 15.0d
-			y: -3.0d
+			width: 12.0d
+			x: 15.5d
+			y: 7.0d
 		}
 		{
 			alpha: 128
 			color: 0
-			height: 15.0d
+			height: 55.0d
 			image: ""
 			order: -2
 			rotation: 0.0d
-			width: 98.0d
-			x: 27.25d
-			y: -3.0d
+			width: 55.0d
+			x: -1.0d
+			y: 7.0d
 		}
 		{
 			alpha: 200
 			color: 10551890
-			height: 13.0d
+			height: 12.0d
 			image: "yuusha:textures/gui_researchbackeldritch.png"
 			rotation: 0.0d
-			width: 32.5d
-			x: 43.25d
-			y: -3.0d
+			width: 25.0d
+			x: -1.0d
+			y: -9.5d
 		}
 		{
 			alpha: 200
 			color: 10551890
-			height: 13.0d
+			height: 12.0d
 			image: "yuusha:textures/gui_researchbackeldritch.png"
 			rotation: 0.0d
-			width: 11.5d
-			x: 63.25d
-			y: -3.0d
+			width: 25.0d
+			x: -1.0d
+			y: 23.5d
+		}
+		{
+			alpha: 200
+			color: 10551890
+			height: 25.0d
+			image: "yuusha:textures/gui_researchbackeldritch.png"
+			rotation: 0.0d
+			width: 12.0d
+			x: -17.5d
+			y: 7.0d
 		}
 	]
 	order_index: 6
@@ -79,8 +89,8 @@
 				item: "touhou_little_maid:trumpet"
 				type: "item"
 			}]
-			x: -2.0d
-			y: 0.0d
+			x: 2.5d
+			y: 7.0d
 		}
 		{
 			dependencies: ["7BAFF963F479854D"]
@@ -93,6 +103,7 @@
 				""
 				"&6可以选择让女仆使用近战类、弓箭类、法术类（铁之咒语和诡厄巫法）或枪械类进行通关。一般来说只需要两个女仆并选择其中一种打法，就可以通关，女仆越多打起来越简单。其中近战女仆玩法较为艰难。"
 			]
+			hide_dependency_lines: true
 			icon: {
 				Count: 1
 				id: "goety:cursed_knight_helmet"
@@ -289,8 +300,8 @@
 				type: "item"
 			}]
 			title: "灵魂宝石污浊化"
-			x: -11.0d
-			y: -4.5d
+			x: -1.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["4EABF5BDEB72041C"]
@@ -305,6 +316,7 @@
 				""
 				"&c特性：谨慎给女仆灾变武器、简易刀剑等奇怪的模组武器进行攻击，有可能会导致游戏崩溃。"
 			]
+			hide_dependent_lines: true
 			id: "7BAFF963F479854D"
 			rewards: [{
 				id: "180DAA1C80E5F3CB"
@@ -317,11 +329,11 @@
 				item: "yuusha:focus_2_maid"
 				type: "item"
 			}]
-			x: -12.5d
-			y: -4.5d
+			x: -1.0d
+			y: 7.0d
 		}
 		{
-			dependencies: ["7BAFF963F479854D"]
+			dependencies: ["21B92E1A0A2685A4"]
 			description: [
 				"需携带污浊的灵魂宝石才能完成此任务。"
 				""
@@ -346,11 +358,11 @@
 				}
 				type: "item"
 			}]
-			x: -9.5d
-			y: -4.5d
+			x: -1.0d
+			y: 10.5d
 		}
 		{
-			dependencies: ["70AAF3B0D9456850"]
+			dependencies: ["7A5CB21B791B9E8F"]
 			description: [
 				"皮革套可升级为锁链套。适合女仆前期穿的盔甲。"
 				""
@@ -391,8 +403,8 @@
 					type: "item"
 				}
 			]
-			x: -0.5d
-			y: -3.0d
+			x: -9.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["48011BF55AA862F1"]
@@ -405,6 +417,7 @@
 				""
 				"&e请勿同时佩戴多个猎人腰带，只会按最低加成的算。"
 			]
+			hide_dependent_lines: true
 			icon: {
 				Count: 1
 				id: "relics:hunter_belt"
@@ -455,8 +468,8 @@
 				}
 				type: "item"
 			}]
-			x: -8.0d
-			y: -4.5d
+			x: -1.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["48011BF55AA862F1"]
@@ -491,6 +504,7 @@
 				""
 				"&6已知特性：心灵之墙附魔在打末影龙时会卡位消失。"
 			]
+			hide_dependent_lines: true
 			id: "4D6AF12763FA1AA2"
 			rewards: [{
 				id: "692B39190C96D4FE"
@@ -502,8 +516,8 @@
 				item: "domesticationinnovation:collar_tag"
 				type: "item"
 			}]
-			x: -3.5d
-			y: -4.5d
+			x: -1.0d
+			y: 16.5d
 		}
 		{
 			dependencies: ["0A35AD2C24330F4F"]
@@ -529,14 +543,11 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
-			y: 0.0d
+			x: -9.0d
+			y: 0.5d
 		}
 		{
-			dependencies: [
-				"48011BF55AA862F1"
-				"383E3CF739CE7C74"
-			]
+			dependencies: ["7ADEDC61DC2AF580"]
 			description: [
 				"可以欺负霜冻巨兽。"
 				""
@@ -545,6 +556,8 @@
 				"&e特性：女仆用弓击杀部分生物，可能会没有掉落物。"
 				""
 				"&6特性：女仆用枪械攻击太阳酋长，游戏可能会崩溃。"
+				""
+				"&3强能结晶可以制作各种简易刀剑模组的武器。"
 			]
 			hide_dependency_lines: true
 			id: "0A35AD2C24330F4F"
@@ -558,21 +571,19 @@
 				item: "avaritia:diamond_lattice"
 				type: "item"
 			}]
-			x: 3.0d
-			y: -4.5d
+			x: -9.0d
+			y: -1.0d
 		}
 		{
-			dependencies: [
-				"16FFD21575AD92EC"
-				"14F5AF9007D14311"
-			]
+			dependencies: ["080C8A7858457779"]
 			description: [
-				"可制作沙漠之鹰、榴弹炮等，也许需要用此击杀末影人突变体。"
+				"可制作沙漠之鹰、榴弹发射器等，也许需要用此击杀末影人突变体。"
 				""
 				"&c可制作额外生命5级附魔。"
 				""
-				"&e部分Boss能给予重伤3级以上效果，此时如果女仆死亡，在复活后女仆可能会无法回血，只需再次被有重伤效果的Boss攻击并不死即可解除。"
+				"&6部分Boss能给予重伤3级以上效果，此时如果女仆死亡，在复活后女仆可能会无法回血，只需再次被有重伤效果的Boss攻击并不死即可解除。"
 			]
+			hide_dependency_lines: true
 			id: "6A209992392C7DBA"
 			rewards: [{
 				id: "59142D4190EB02E2"
@@ -584,15 +595,15 @@
 				item: "yuusha:uncommon_material"
 				type: "item"
 			}]
-			x: 6.0d
-			y: -3.0d
+			x: -15.0d
+			y: 7.0d
 		}
 		{
-			dependencies: ["0A35AD2C24330F4F"]
+			dependencies: ["7459221FE26C9883"]
 			description: [
-				"生命祝福可以治疗其它生物。神圣守护可给予黄血。女仆不会放焰涌法术。"
+				"生命祝福可以治疗其它生物。神圣守护可给予黄血。女仆会放焰涌法术，但冷却时间较长。"
 				""
-				"&e急迫法术可给目标生物应用急迫效果，增加移动速度、攻击速度、挖掘速度。"
+				"&e急迫法术可给目标生物应用急迫效果，增加移动速度、攻击速度、挖掘速度。女仆会给敌对目标释放急迫。"
 				""
 				"&c利用卓越墨水等材料，可制作超限的猎人腰带（宠物加伤625%）。超限后负载能力下降，但能更大幅度提升宠物的伤害。"
 				""
@@ -600,6 +611,7 @@
 				""
 				"&3心灵之墙附魔可能在打末影龙时让其因卡位而消失。"
 			]
+			hide_dependency_lines: true
 			id: "36BD6E5C3B6ECC4C"
 			rewards: [
 				{
@@ -619,11 +631,11 @@
 				item: "irons_spellbooks:uncommon_ink"
 				type: "item"
 			}]
-			x: 7.5d
-			y: -4.5d
+			x: 13.0d
+			y: 7.0d
 		}
 		{
-			dependencies: ["459E2781D4F943E0"]
+			dependencies: ["7E491D9C1E4D8A7C"]
 			description: [
 				"不死图腾可以给女仆使用。女仆使用时无冷却时间。"
 				""
@@ -640,11 +652,11 @@
 				item: "minecraft:totem_of_undying"
 				type: "item"
 			}]
-			x: -6.5d
-			y: -3.0d
+			x: -1.0d
+			y: -1.0d
 		}
 		{
-			dependencies: ["4D6AF12763FA1AA2"]
+			dependencies: ["7A5CB21B791B9E8F"]
 			description: [
 				"用污浊的灵魂宝石和净化粉末，在工作台中与特定物品合成，可制作不可破坏的皮革套、钻石剑、木盾牌等。"
 				""
@@ -670,12 +682,13 @@
 					type: "item"
 				}
 			]
-			x: -3.5d
-			y: -1.5d
+			x: -4.5d
+			y: 7.0d
 		}
 		{
-			dependencies: ["14F5AF9007D14311"]
+			dependencies: ["24AFE1F64E2367CC"]
 			description: ["女仆专用，锻造台中可制作。"]
+			hide_dependency_lines: true
 			id: "468EAD9D8B5686E4"
 			rewards: [{
 				id: "3BD94B8A6E185ED6"
@@ -693,11 +706,11 @@
 				}
 				type: "item"
 			}]
-			x: 6.0d
-			y: -1.5d
+			x: 2.0d
+			y: 21.0d
 		}
 		{
-			dependencies: ["0A35AD2C24330F4F"]
+			dependencies: ["36BD6E5C3B6ECC4C"]
 			description: [
 				"需击杀炽焰术士等咒术模组的生物才能制作，并不好杀，需要堆足够的女仆枪械。"
 				""
@@ -726,11 +739,11 @@
 				item: "irons_spellbooks:rare_ink"
 				type: "item"
 			}]
-			x: 16.5d
-			y: -4.5d
+			x: 14.5d
+			y: 7.0d
 		}
 		{
-			dependencies: ["48011BF55AA862F1"]
+			dependencies: ["0A99FA150156296B"]
 			description: [
 				"部分物品可右击献给「女神雕像」，从而给最近的玩家赐予特定奖励。"
 				""
@@ -738,6 +751,7 @@
 				""
 				"&6相关献祭信息详见「死寂幻乡」章节女神雕像任务。"
 			]
+			hide_dependency_lines: true
 			id: "59134193DC3863BF"
 			rewards: [{
 				id: "3A1886E674BD2359"
@@ -760,14 +774,11 @@
 				}
 				type: "item"
 			}]
-			x: -2.0d
-			y: -4.5d
+			x: 1.0d
+			y: 7.0d
 		}
 		{
-			dependencies: [
-				"660654373269C8CA"
-				"0A35AD2C24330F4F"
-			]
+			dependencies: ["0A35AD2C24330F4F"]
 			description: [
 				"需注意部分具有瞬间伤害效果等魔法伤害的Boss，极为容易秒女仆。"
 				""
@@ -788,11 +799,13 @@
 				item: "minecraft:nether_star"
 				type: "item"
 			}]
-			x: 9.0d
-			y: -4.5d
+			x: -9.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["0A35AD2C24330F4F"]
+			dependencies: ["7ADEDC61DC2AF580"]
+			hide_dependency_lines: true
+			icon: "yuusha:eternal_luck_cake"
 			id: "639B5F440A8AA2E8"
 			rewards: [{
 				id: "634AEC7220156DC6"
@@ -805,41 +818,17 @@
 				item: "mowziesmobs:wrought_axe"
 				type: "item"
 			}]
-			x: 3.0d
-			y: -6.0d
+			x: 2.5d
+			y: 10.5d
 		}
 		{
-			dependencies: [
-				"51A8ABB7D9C4550B"
-				"0A35AD2C24330F4F"
-			]
-			id: "088CE1B34D5F6F1D"
-			rewards: [{
-				id: "54DD05E4C4430B61"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "5FA3D0F28B8E9792"
-				item: {
-					Count: 1
-					id: "endrem:guardian_eye"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: 12.0d
-			y: -4.5d
-		}
-		{
-			dependencies: ["088CE1B34D5F6F1D"]
+			dependencies: ["24AFE1F64E2367CC"]
 			description: [
 				"配合魔法类型抗性附魔也能降低瞬间伤害效果的伤害。"
 				""
 				"&6女仆可以上魔法保护10级+魔法类型抗性10级附魔，可以有效降低各种魔法伤害。"
 			]
+			hide_dependency_lines: true
 			id: "0D7ECB80B50DCC33"
 			rewards: [{
 				id: "2741EC2F5B8A5250"
@@ -857,11 +846,11 @@
 				}
 				type: "item"
 			}]
-			x: 12.0d
-			y: 0.0d
+			x: -2.5d
+			y: 21.0d
 		}
 		{
-			dependencies: ["2DB63C0246FE67DD"]
+			dependencies: ["468EAD9D8B5686E4"]
 			description: [
 				"最好用魂符收放女仆，把女仆控制在不同时攻击，否则会被无敌帧骗伤。"
 				""
@@ -878,11 +867,11 @@
 				item: "mokels_boss_mantyd:mantyd_scythe"
 				type: "item"
 			}]
-			x: 9.0d
-			y: -3.0d
+			x: 2.0d
+			y: 22.5d
 		}
 		{
-			dependencies: ["48011BF55AA862F1"]
+			dependencies: ["7E491D9C1E4D8A7C"]
 			description: [
 				"可制作隐身术法术卷轴。"
 				""
@@ -909,8 +898,8 @@
 				item: "irons_spellbooks:common_ink"
 				type: "item"
 			}]
-			x: -0.5d
-			y: -4.5d
+			x: -1.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["48011BF55AA862F1"]
@@ -923,6 +912,7 @@
 				""
 				"&e女仆打上命名牌后，死亡复活后命名会消失。"
 			]
+			hide_dependent_lines: true
 			icon: "touhou_little_maid:shrine"
 			id: "459E2781D4F943E0"
 			rewards: [{
@@ -935,11 +925,11 @@
 				item: "touhou_little_maid:shrine"
 				type: "item"
 			}]
-			x: -6.5d
-			y: -4.5d
+			x: -1.0d
+			y: 13.5d
 		}
 		{
-			dependencies: ["4D6AF12763FA1AA2"]
+			dependencies: ["7E491D9C1E4D8A7C"]
 			description: [
 				"手持奶桶时，可以Shift+右击清除女仆的药水效果。"
 				""
@@ -956,11 +946,11 @@
 				item: "minecraft:milk_bucket"
 				type: "item"
 			}]
-			x: -3.5d
-			y: 0.0d
+			x: -1.0d
+			y: 0.5d
 		}
 		{
-			dependencies: ["459E2781D4F943E0"]
+			dependencies: ["59134193DC3863BF"]
 			description: [
 				"击杀妖怪归家模组的任意Boss均可获得。"
 				""
@@ -972,6 +962,7 @@
 				"&6·5. 双心之链、火焰保护饰品、发簪、法术超限核心。"
 				"&6·6. 混沌之书、破愈咒锋、法术强化核心。"
 			]
+			hide_dependent_lines: true
 			id: "68A0E6C80B6B87B9"
 			rewards: [{
 				id: "3EFE5006B58790F4"
@@ -983,11 +974,11 @@
 				item: "yuusha:shard_1"
 				type: "item"
 			}]
-			x: -6.5d
-			y: -1.5d
+			x: 7.0d
+			y: 7.0d
 		}
 		{
-			dependencies: ["119C75FFF4BC985F"]
+			dependencies: ["41E73D1525D546CA"]
 			description: [
 				"可以远距离传送生物，甚至未加载的区块也行。"
 				""
@@ -1008,8 +999,8 @@
 				}
 				type: "item"
 			}]
-			x: 13.5d
-			y: -3.0d
+			x: -4.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["59134193DC3863BF"]
@@ -1046,15 +1037,13 @@
 				}
 			]
 			title: "好感度工具"
-			x: -2.0d
-			y: -3.0d
+			x: 5.5d
+			y: 7.0d
 		}
 		{
-			dependencies: ["0A35AD2C24330F4F"]
+			dependencies: ["2DB63C0246FE67DD"]
 			description: [
-				"可制作全类型无尽弹药盒。"
-				""
-				"&6深渊之卵还能制作保护10级的附魔书。"
+				"深渊之卵还能制作保护10级的附魔书。"
 				""
 				"&e深渊之卵还可制作野猎指南。"
 			]
@@ -1069,12 +1058,13 @@
 				item: "wizards_reborn:precision_crystal"
 				type: "item"
 			}]
-			x: 13.5d
-			y: -4.5d
+			x: -6.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["0A99FA150156296B"]
+			dependencies: ["459E2781D4F943E0"]
 			description: ["具有连携传送附魔的女仆如果在指路石附近，可以连同玩家一起传送。"]
+			hide_dependency_lines: true
 			id: "7A5CB21B791B9E8F"
 			rewards: [{
 				id: "06313F177D814284"
@@ -1086,11 +1076,11 @@
 				item: "waystones:waystone"
 				type: "item"
 			}]
-			x: -5.0d
-			y: -3.0d
+			x: -3.0d
+			y: 7.0d
 		}
 		{
-			dependencies: ["5BC28235BEC9271D"]
+			dependencies: ["0A35AD2C24330F4F"]
 			description: [
 				"玩家在使用各种造成非玩家伤害的聚晶时，不会触发生物仇恨，并且玩家不会因此破隐。"
 				""
@@ -1109,27 +1099,11 @@
 				item: "goety:leeching_focus"
 				type: "item"
 			}]
-			x: 4.5d
-			y: 0.0d
+			x: -7.5d
+			y: -1.0d
 		}
 		{
-			dependencies: ["5BC28235BEC9271D"]
-			id: "768FEA7F23714893"
-			rewards: [{
-				id: "6C017AF7A351F0FC"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "03D45BE5A941AD62"
-				item: "yuusha:mutant_cube"
-				type: "item"
-			}]
-			x: 4.5d
-			y: -3.0d
-		}
-		{
-			dependencies: ["088CE1B34D5F6F1D"]
+			dependencies: ["523D6EAEADA83C8E"]
 			description: [
 				"可升级为海皇套。适合女仆远程攻击穿的盔甲。该弹射物伤害仅加成弓箭、三叉戟等原版弹射物类型。"
 				""
@@ -1145,18 +1119,20 @@
 				id: "1835D7369B1C08D8"
 				item: {
 					Count: 1
-					id: "aether:neptune_chestplate"
+					id: "aether:neptune_helmet"
 					tag: {
 						Damage: 0
 					}
 				}
 				type: "item"
 			}]
-			x: 12.0d
-			y: -1.5d
+			x: -1.0d
+			y: -8.5d
 		}
 		{
-			dependencies: ["3A283919B17CBD30"]
+			dependencies: ["639B5F440A8AA2E8"]
+			hide_dependency_lines: false
+			icon: "yuusha:eternal_luck_cake"
 			id: "3AFEE3E2FFCF73D4"
 			rewards: [{
 				id: "7831CE5A8F0B2E68"
@@ -1169,14 +1145,11 @@
 				item: "confluence:demon_heart"
 				type: "item"
 			}]
-			x: 15.0d
-			y: -6.0d
+			x: 2.5d
+			y: 12.0d
 		}
 		{
-			dependencies: [
-				"3449CA7CC9FD4109"
-				"0A35AD2C24330F4F"
-			]
+			dependencies: ["2DB63C0246FE67DD"]
 			description: [
 				"需小心远古骑士伤害极高，女仆必须有盾牌格挡。"
 				""
@@ -1203,11 +1176,11 @@
 				}
 				type: "item"
 			}]
-			x: 15.0d
-			y: -4.5d
+			x: -7.5d
+			y: 2.0d
 		}
 		{
-			dependencies: ["3A283919B17CBD30"]
+			dependencies: ["468EAD9D8B5686E4"]
 			description: [
 				"为魔法类型的近战武器。可以打上各种属性附加附魔。"
 				""
@@ -1232,12 +1205,16 @@
 				}
 				type: "item"
 			}]
-			x: 15.0d
-			y: -3.0d
+			x: 2.0d
+			y: 27.0d
 		}
 		{
-			dependencies: ["1ECE3FACB00265F4"]
-			description: ["可附魔引雷变为雷属性。女仆的三叉戟攻击模式，不会把三叉戟直接投出去，而是相当于自带忠诚可以无限发射，但是消耗耐久。"]
+			dependencies: ["184047384400BE39"]
+			description: [
+				"可附魔引雷变为雷属性。女仆的三叉戟攻击模式，不会把三叉戟直接投出去，而是相当于自带忠诚可以无限发射，但是消耗耐久。"
+				""
+				"&6可用来针对利维坦。"
+			]
 			id: "1FBEC7980DEFE13C"
 			rewards: [{
 				id: "1A0E74961CBA2029"
@@ -1255,11 +1232,11 @@
 				}
 				type: "item"
 			}]
-			x: 10.5d
-			y: -1.5d
+			x: -2.5d
+			y: -10.0d
 		}
 		{
-			dependencies: ["1ECE3FACB00265F4"]
+			dependencies: ["6A209992392C7DBA"]
 			description: ["可根据Boss是否有适应属性，而选择射速低伤害高的枪械，或者纯粹选择输出高的枪械。"]
 			id: "04A1421B979DD46E"
 			rewards: [{
@@ -1272,11 +1249,11 @@
 				item: "yuusha:rare_material"
 				type: "item"
 			}]
-			x: 10.5d
-			y: -3.0d
+			x: -16.5d
+			y: 7.0d
 		}
 		{
-			dependencies: ["48011BF55AA862F1"]
+			dependencies: ["7A5CB21B791B9E8F"]
 			description: [
 				"御币可以附魔，可给女仆切换到弹幕攻击模式使用。"
 				""
@@ -1301,8 +1278,8 @@
 				}
 				type: "item"
 			}]
-			x: -9.5d
-			y: 0.0d
+			x: -6.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["48011BF55AA862F1"]
@@ -1313,6 +1290,7 @@
 				""
 				"&6配合：可以搭配隐身药水、隐身术等，让中立生物对玩家也没有仇恨。"
 			]
+			hide_dependent_lines: true
 			id: "0A99FA150156296B"
 			rewards: [{
 				id: "0B91DAE5BE34EA10"
@@ -1324,11 +1302,11 @@
 				item: "celestial_artifacts:hidden_bracelet"
 				type: "item"
 			}]
-			x: -5.0d
-			y: -4.5d
+			x: -1.0d
+			y: 15.0d
 		}
 		{
-			dependencies: ["62E29E1E521360F8"]
+			dependencies: ["6A209992392C7DBA"]
 			description: [
 				"可制作新的枪械。"
 				""
@@ -1345,11 +1323,11 @@
 				item: "yuusha:epic_material"
 				type: "item"
 			}]
-			x: 19.5d
-			y: -3.0d
+			x: -18.0d
+			y: 7.0d
 		}
 		{
-			dependencies: ["3A283919B17CBD30"]
+			dependencies: ["555FD97CE5538E94"]
 			description: ["持久附魔能延长控制时间。"]
 			id: "75D2AC4C2C42B6D3"
 			rewards: [{
@@ -1379,11 +1357,12 @@
 					type: "item"
 				}
 			]
-			x: 15.0d
-			y: 0.0d
+			x: 7.0d
+			y: 0.5d
 		}
 		{
-			dependencies: ["691801CC319ECD84"]
+			dependencies: ["3AFEE3E2FFCF73D4"]
+			icon: "yuusha:eternal_luck_cake"
 			id: "4B066987CB6E5E8F"
 			rewards: [{
 				id: "4BEA1942DACE8713"
@@ -1396,28 +1375,11 @@
 				item: "cataclysm:remnant_skull"
 				type: "item"
 			}]
-			x: 18.0d
-			y: -6.0d
+			x: 4.0d
+			y: 12.0d
 		}
 		{
-			dependencies: ["6EEFC14E677FC77D"]
-			description: ["开启诡厄巫法模组的宝藏袋有小几率获得。"]
-			id: "51B6B7E746401E2D"
-			rewards: [{
-				id: "2B170C3485CBEEE8"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "01D71ADF2D37F13C"
-				item: "goety:cursed_ingot"
-				type: "item"
-			}]
-			x: 16.5d
-			y: 0.0d
-		}
-		{
-			dependencies: ["6EEFC14E677FC77D"]
+			dependencies: ["080C8A7858457779"]
 			description: [
 				"灾厄皇家护卫盔甲适合女仆使用枪械穿的盔甲。"
 				""
@@ -1425,6 +1387,7 @@
 				""
 				"&c需注意，袭击内会有怪物可以直接把盾牌摧毁，尤其是女仆的盾牌要注意。"
 			]
+			hide_dependency_lines: true
 			id: "210085E51EEF76DF"
 			rewards: [{
 				id: "6375AA7F562E707A"
@@ -1442,14 +1405,11 @@
 				}
 				type: "item"
 			}]
-			x: 16.5d
-			y: -3.0d
+			x: -15.0d
+			y: 8.5d
 		}
 		{
-			dependencies: [
-				"218B5CD994C5A8EE"
-				"0A35AD2C24330F4F"
-			]
+			dependencies: ["2DB63C0246FE67DD"]
 			description: [
 				"可优先去打超级血月。"
 				""
@@ -1472,11 +1432,11 @@
 				}
 				type: "item"
 			}]
-			x: 18.0d
-			y: -4.5d
+			x: -4.5d
+			y: 2.0d
 		}
 		{
-			dependencies: ["0BD938A799D0B161"]
+			dependencies: ["479276C07D92D786"]
 			description: ["具有更高的近战伤害加成。"]
 			id: "45060E4D1AE3FED6"
 			rewards: [{
@@ -1495,11 +1455,11 @@
 				}
 				type: "item"
 			}]
-			x: 22.5d
-			y: -1.5d
+			x: -4.0d
+			y: 22.5d
 		}
 		{
-			dependencies: ["0B7581D91BAAF924"]
+			dependencies: ["08D9D4A959CE2471"]
 			id: "73E33C9F9140EAF4"
 			rewards: [{
 				id: "53439FA8C8CBBBD4"
@@ -1517,11 +1477,12 @@
 				}
 				type: "item"
 			}]
-			x: 21.0d
-			y: -3.0d
+			x: 0.5d
+			y: 22.5d
 		}
 		{
-			dependencies: ["0B7581D91BAAF924"]
+			dependencies: ["3AFEE3E2FFCF73D4"]
+			icon: "yuusha:eternal_luck_cake"
 			id: "49D0AFF93EA27261"
 			rewards: [{
 				id: "11EA583A22516F12"
@@ -1534,47 +1495,12 @@
 				item: "lost_aether_content:platinum_key"
 				type: "item"
 			}]
-			x: 21.0d
-			y: -6.0d
+			x: 5.5d
+			y: 12.0d
 		}
 		{
-			dependencies: [
-				"6D8D46A8D5F1DD25"
-				"0A35AD2C24330F4F"
-			]
-			id: "0B7581D91BAAF924"
-			rewards: [{
-				id: "641C8E51BE8EE43A"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "7CFAA65511A8DC6A"
-				item: "cataclysm:ancient_metal_ingot"
-				type: "item"
-			}]
-			x: 21.0d
-			y: -4.5d
-		}
-		{
-			dependencies: ["088CE1B34D5F6F1D"]
-			description: ["女仆自带紫水晶祝福效果，而玩家仍需进食才能获得。"]
-			id: "4411BFB777DCAD0C"
-			rewards: [{
-				id: "061CEE7815F47856"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "042747B37627386F"
-				item: "cataclysm:blessed_amethyst_crab_meat"
-				type: "item"
-			}]
-			x: 12.0d
-			y: -3.0d
-		}
-		{
-			dependencies: ["0BD938A799D0B161"]
+			dependencies: ["080C8A7858457779"]
+			hide_dependency_lines: true
 			id: "3B93358A00E027F3"
 			rewards: [{
 				id: "2008DD28D9FA0707"
@@ -1592,11 +1518,11 @@
 				}
 				type: "item"
 			}]
-			x: 22.5d
-			y: 0.0d
+			x: -15.0d
+			y: 5.5d
 		}
 		{
-			dependencies: ["0BD938A799D0B161"]
+			dependencies: ["6A209992392C7DBA"]
 			description: ["可用来制作新的枪械。"]
 			id: "580B820A23E6CF25"
 			rewards: [{
@@ -1609,14 +1535,11 @@
 				item: "yuusha:legendary_material"
 				type: "item"
 			}]
-			x: 22.5d
-			y: -3.0d
+			x: -19.5d
+			y: 7.0d
 		}
 		{
-			dependencies: [
-				"0806BC3D040EDDE8"
-				"0A35AD2C24330F4F"
-			]
+			dependencies: ["0F9CA151E8E18884"]
 			description: [
 				"用部分单次高伤害的攻击，可以击杀监守者。"
 				""
@@ -1639,12 +1562,16 @@
 				}
 				type: "item"
 			}]
-			x: 24.0d
-			y: -4.5d
+			x: -6.0d
+			y: 3.5d
 		}
 		{
-			dependencies: ["2585E63B8985DD46"]
-			description: ["击杀永恒苦痛之灵可制作。"]
+			dependencies: ["08D9D4A959CE2471"]
+			description: [
+				"击杀永恒苦痛之灵可制作。"
+				""
+				"&6合成时可继承原武器的NBT。"
+			]
 			id: "750C9B9874A57A8E"
 			rewards: [{
 				id: "75010A89FAFCC8E2"
@@ -1662,11 +1589,13 @@
 				}
 				type: "item"
 			}]
-			x: 24.0d
-			y: 0.0d
+			x: 0.5d
+			y: 25.5d
 		}
 		{
-			dependencies: ["2585E63B8985DD46"]
+			dependencies: ["639B5F440A8AA2E8"]
+			hide_dependency_lines: false
+			icon: "yuusha:eternal_luck_cake"
 			id: "1549DF43A3631C88"
 			rewards: [{
 				id: "13314B1A2BFA6BFC"
@@ -1685,11 +1614,11 @@
 				}
 				type: "item"
 			}]
-			x: 24.0d
-			y: -6.0d
+			x: 2.5d
+			y: 13.5d
 		}
 		{
-			dependencies: ["7ADEDC61DC2AF580"]
+			dependencies: ["7A5CB21B791B9E8F"]
 			description: [
 				"女仆专用的盾牌，副手时抗击退。具有多条升级路线。"
 				""
@@ -1716,11 +1645,11 @@
 				}
 				type: "item"
 			}]
-			x: -8.0d
-			y: 0.0d
+			x: -7.5d
+			y: 7.0d
 		}
 		{
-			dependencies: ["691801CC319ECD84"]
+			dependencies: ["0D7ECB80B50DCC33"]
 			description: ["具有近战伤害加成。"]
 			id: "3FCBB12D5EFDE4E5"
 			rewards: [{
@@ -1739,28 +1668,42 @@
 				}
 				type: "item"
 			}]
-			x: 18.0d
-			y: -1.5d
+			x: -2.5d
+			y: 22.5d
 		}
 		{
-			dependencies: ["0A35AD2C24330F4F"]
-			description: ["&e利用暗影精粹等材料，可制作比之前更强的超限猎人腰带（宠物加伤1125%）。"]
+			dependencies: ["7ADEDC61DC2AF580"]
+			description: [
+				"幽匿之心可直接制作获得。"
+				""
+				"&e利用暗影精粹等材料，可制作比之前更强的超限猎人腰带（宠物加伤1125%）。"
+			]
+			hide_dependency_lines: true
 			id: "3D44867596532338"
 			rewards: [{
 				id: "150BF4BCD51D09FF"
 				type: "xp"
 				xp: 100
 			}]
-			tasks: [{
-				id: "6C1F471A55792513"
-				item: "goety:shadow_essence"
-				type: "item"
-			}]
-			x: 25.5d
-			y: -4.5d
+			tasks: [
+				{
+					id: "6C1F471A55792513"
+					item: "callfromthedepth_:sculkhearth"
+					type: "item"
+				}
+				{
+					id: "29A14C5453A4F58E"
+					item: "goety:shadow_essence"
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -1.0d
 		}
 		{
-			dependencies: ["43609A81D4903CB6"]
+			dependencies: ["639B5F440A8AA2E8"]
+			hide_dependency_lines: false
+			icon: "yuusha:eternal_luck_cake"
 			id: "0CAC2689260B83BC"
 			rewards: [{
 				id: "2CC40E8757CDD73A"
@@ -1773,30 +1716,11 @@
 				item: "cataclysm:ignitium_ingot"
 				type: "item"
 			}]
-			x: 41.0d
-			y: -6.0d
+			x: 2.5d
+			y: 15.0d
 		}
 		{
-			dependencies: [
-				"394278F69FA905F5"
-				"0A35AD2C24330F4F"
-			]
-			id: "067B5889C673C5DD"
-			rewards: [{
-				id: "127E6F846F0D391D"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "1AB256A30E6AD9E8"
-				item: "born_in_chaos_v1:magical_holiday_candy"
-				type: "item"
-			}]
-			x: 27.0d
-			y: -4.5d
-		}
-		{
-			dependencies: ["067B5889C673C5DD"]
+			dependencies: ["3AFEE3E2FFCF73D4"]
 			description: [
 				"请勿在末影龙下降到龙池上方停滞飞行时使用黑洞法术等法术，会导致末影龙消失。"
 				""
@@ -1804,6 +1728,7 @@
 				""
 				"&c在女仆世界线，龙之鳞片可直接制作保护、魔法保护20级附魔书。"
 			]
+			icon: "yuusha:eternal_luck_cake"
 			id: "467F398158AA852E"
 			rewards: [{
 				id: "3AF773C21EC85AC3"
@@ -1816,11 +1741,11 @@
 				item: "yuusha:dragon_soul"
 				type: "item"
 			}]
-			x: 27.0d
-			y: -6.0d
+			x: 7.0d
+			y: 12.0d
 		}
 		{
-			dependencies: ["3F7FDE230FB1B1EE"]
+			dependencies: ["210085E51EEF76DF"]
 			description: ["具有更高的枪械伤害加成。"]
 			id: "3D8A183BEFC2A0D0"
 			rewards: [{
@@ -1839,11 +1764,11 @@
 				}
 				type: "item"
 			}]
-			x: 44.0d
-			y: -3.0d
+			x: -16.5d
+			y: 8.5d
 		}
 		{
-			dependencies: ["0A35AD2C24330F4F"]
+			dependencies: ["0F9CA151E8E18884"]
 			description: [
 				"女仆的背包内不要放入大量具有较多NBT的物品，会容易导致崩溃。"
 				""
@@ -1862,15 +1787,17 @@
 				item: "enigmaticaddons:sanguinary_handbook"
 				type: "item"
 			}]
-			x: 22.5d
-			y: -4.5d
+			x: -7.5d
+			y: 3.5d
 		}
 		{
-			dependencies: ["34B50EAF29D32259"]
+			dependencies: ["12AFBF5346A62404"]
 			description: [
 				"可能有一定用处。"
 				""
 				"&6女仆可以上护卫宝石，能获得不受重伤影响的黄血。"
+				""
+				"&e女仆的胸甲可上嗜血领主宝石，增加受到治疗。"
 			]
 			id: "3C88A99FAD4D6E38"
 			rewards: [{
@@ -1883,11 +1810,11 @@
 				item: "enigmaticaddons:bless_amplifier"
 				type: "item"
 			}]
-			x: 39.5d
-			y: -1.5d
+			x: 5.5d
+			y: 2.0d
 		}
 		{
-			dependencies: ["2975359DEAEC05AB"]
+			dependencies: ["3D44867596532338"]
 			description: [
 				"龙后大部分Boss都具有与其相应最低元素抗性的神属性、勇者攻击类型抗性。"
 				""
@@ -1910,11 +1837,13 @@
 				item: "enigmaticlegacy:cursed_scroll"
 				type: "item"
 			}]
-			x: 32.0d
-			y: -3.0d
+			x: 2.5d
+			y: 0.5d
 		}
 		{
-			dependencies: ["2975359DEAEC05AB"]
+			dependencies: ["1549DF43A3631C88"]
+			hide_dependent_lines: true
+			icon: "yuusha:eternal_luck_cake"
 			id: "149C6B97796E418A"
 			rewards: [{
 				id: "3F8A9092AF25EC0C"
@@ -1927,11 +1856,11 @@
 				item: "cataclysm:monstrous_eye"
 				type: "item"
 			}]
-			x: 32.0d
-			y: -6.0d
+			x: 4.0d
+			y: 13.5d
 		}
 		{
-			dependencies: ["13737946196FFBA7"]
+			dependencies: ["0D7ECB80B50DCC33"]
 			description: ["在锻造台中可制作获得。"]
 			id: "361C8F55A3A5B83D"
 			rewards: [{
@@ -1950,17 +1879,21 @@
 				}
 				type: "item"
 			}]
-			x: 38.0d
-			y: -3.0d
+			x: -2.5d
+			y: 25.5d
 		}
 		{
-			dependencies: ["3656EB66E79C220E"]
+			dependencies: ["36BD6E5C3B6ECC4C"]
 			description: [
 				"再生云域可让范围内所有生物都持续回血。"
 				""
 				"&6纠缠树根法术可短暂困住目标生物，尤其是飞行生物。"
 				""
 				"&c特性：不建议给女仆使用纠缠树根，可能会乱释放。"
+				""
+				"&e异教徒的心脏：可制作枯萎术法术卷轴，尤其是女仆法师线。"
+				""
+				"&3史诗墨水还可在工作台中直接制作月之斩击、枯萎术、冰霜打击、毒液飞溅、灼烧。"
 			]
 			id: "2975359DEAEC05AB"
 			rewards: [
@@ -1981,11 +1914,11 @@
 				item: "irons_spellbooks:epic_ink"
 				type: "item"
 			}]
-			x: 32.0d
-			y: -4.5d
+			x: 16.0d
+			y: 7.0d
 		}
 		{
-			dependencies: ["6A246EF747F15B40"]
+			dependencies: ["08D9D4A959CE2471"]
 			description: [
 				"击杀腐化英雄即可制作。"
 				""
@@ -2010,13 +1943,13 @@
 				}
 				type: "item"
 			}]
-			x: 33.5d
-			y: -3.0d
+			x: 0.5d
+			y: 27.0d
 		}
 		{
 			dependencies: [
 				"2737E9EE295A4D42"
-				"3656EB66E79C220E"
+				"555FD97CE5538E94"
 			]
 			description: ["女仆虽然能使用倒转之启，但是并没有额外的加伤。"]
 			id: "5592322E86757441"
@@ -2030,11 +1963,13 @@
 				item: "bosses_of_mass_destruction:obsidian_heart"
 				type: "item"
 			}]
-			x: 35.0d
-			y: -4.5d
+			x: 5.5d
+			y: 0.5d
 		}
 		{
-			dependencies: ["5592322E86757441"]
+			dependencies: ["1549DF43A3631C88"]
+			hide_dependency_lines: false
+			icon: "yuusha:eternal_luck_cake"
 			id: "35EF3D5F58859E9C"
 			rewards: [{
 				id: "42700D730BAC9EAA"
@@ -2047,11 +1982,11 @@
 				item: "graveyard:white_bone_staff"
 				type: "item"
 			}]
-			x: 35.0d
-			y: -6.0d
+			x: 5.5d
+			y: 13.5d
 		}
 		{
-			dependencies: ["5592322E86757441"]
+			dependencies: ["479276C07D92D786"]
 			description: ["女仆有会心一击、神化暴击率和神化暴击伤害属性，但没有原版/星月的暴击率和暴击伤害。"]
 			id: "15DFB91E349F4F2C"
 			rewards: [{
@@ -2070,45 +2005,12 @@
 				}
 				type: "item"
 			}]
-			x: 35.0d
-			y: -1.5d
+			x: -4.0d
+			y: 27.0d
 		}
 		{
-			dependencies: ["067B5889C673C5DD"]
-			description: ["重要制作材料。"]
-			hide_dependency_lines: true
-			id: "3656EB66E79C220E"
-			rewards: [{
-				id: "07493B215D607F9E"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "38CD998884D435D3"
-				item: "enigmaticlegacy:astral_dust"
-				type: "item"
-			}]
-			x: 30.5d
-			y: -4.5d
-		}
-		{
-			dependencies: ["36BD6E5C3B6ECC4C"]
-			id: "50EDDDA83B4658F0"
-			rewards: [{
-				id: "32C57F0B8F6C03C4"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "178EF2FA24E807C9"
-				item: "reliquary:pyromancer_staff"
-				type: "item"
-			}]
-			x: 7.5d
-			y: -1.5d
-		}
-		{
-			dependencies: ["13737946196FFBA7"]
+			dependencies: ["1549DF43A3631C88"]
+			icon: "yuusha:eternal_luck_cake"
 			id: "4F6D665FB8CDA731"
 			rewards: [{
 				id: "254EAF9FA9D1B3B5"
@@ -2121,13 +2023,13 @@
 				item: "cataclysm:mech_eye"
 				type: "item"
 			}]
-			x: 38.0d
-			y: -6.0d
+			x: 7.0d
+			y: 13.5d
 		}
 		{
 			dependencies: [
 				"3AC84AAE98D3EC16"
-				"3656EB66E79C220E"
+				"12AFBF5346A62404"
 			]
 			description: [
 				"可用于召唤神化Boss。"
@@ -2149,55 +2051,17 @@
 				item: "apotheosis:boss_summoner"
 				type: "item"
 			}]
-			x: 41.0d
-			y: -4.5d
+			x: 7.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["13737946196FFBA7"]
-			id: "0B674BC1C94CCDA7"
-			rewards: [{
-				id: "447726C890D330D9"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "1C8F21B51275C0E1"
-				item: "enigmaticaddons:pure_heart"
-				type: "item"
-			}]
-			x: 38.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["3656EB66E79C220E"]
-			id: "34B50EAF29D32259"
-			rewards: [{
-				id: "2C5EE87343D9DD2C"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [
-				{
-					id: "38DBAB564A3211EC"
-					item: "yuusha:hot_fire_bottle"
-					type: "item"
-				}
-				{
-					id: "163F1424D2111F36"
-					item: "yuusha:cold_fire_bottle"
-					type: "item"
-				}
-			]
-			x: 39.5d
-			y: -4.5d
-		}
-		{
-			dependencies: ["08AD91B44FB6E6F2"]
+			dependencies: ["24AFE1F64E2367CC"]
 			description: [
 				"属于魔法类型攻击，也许能用到。"
 				""
 				"&6女仆使用法术战斗模式，可以正确给自己使用超负荷法术，并能顺利进行近战攻击。"
 			]
+			hide_dependency_lines: true
 			id: "62276B194ACCA550"
 			rewards: [{
 				id: "637158BE1B198EB9"
@@ -2215,11 +2079,11 @@
 				}
 				type: "item"
 			}]
-			x: 45.5d
-			y: -3.0d
+			x: -1.0d
+			y: 21.0d
 		}
 		{
-			dependencies: ["3D44867596532338"]
+			dependencies: ["0F9CA151E8E18884"]
 			description: ["可酿造喷溅型坠落药水，详见咒法章节女巫坩埚任务。"]
 			id: "38AA9A8C0DDD7FF4"
 			rewards: [{
@@ -2232,11 +2096,11 @@
 				item: "goety:witch_cauldron"
 				type: "item"
 			}]
-			x: 25.5d
-			y: 0.0d
+			x: -4.5d
+			y: 3.5d
 		}
 		{
-			dependencies: ["3656EB66E79C220E"]
+			dependencies: ["3D44867596532338"]
 			description: ["可制作生命虹吸附魔书。"]
 			id: "09D6611FC7B096DD"
 			rewards: [{
@@ -2249,11 +2113,11 @@
 				item: "celestial_artifacts:life_etching"
 				type: "item"
 			}]
-			x: 30.5d
-			y: -3.0d
+			x: 5.5d
+			y: -1.0d
 		}
 		{
-			dependencies: ["0E96694DAA87F302"]
+			dependencies: ["0D7ECB80B50DCC33"]
 			id: "2B647B7045FEC3BE"
 			rewards: [{
 				id: "5DC033BA5717249E"
@@ -2271,31 +2135,12 @@
 				}
 				type: "item"
 			}]
-			x: 48.5d
-			y: -1.5d
+			x: -2.5d
+			y: 27.0d
 		}
 		{
-			dependencies: [
-				"299BCA572729581B"
-				"3656EB66E79C220E"
-			]
-			description: ["只要击杀爆烈下界合金巨兽或者焰魔任一个，即可优先往下发展。"]
-			id: "3F7FDE230FB1B1EE"
-			rewards: [{
-				id: "71B68EEB88173F99"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "17B07653E86534B4"
-				item: "yuusha:destructed_hope"
-				type: "item"
-			}]
-			x: 44.0d
-			y: -4.5d
-		}
-		{
-			dependencies: ["3F7FDE230FB1B1EE"]
+			dependencies: ["0CAC2689260B83BC"]
+			icon: "yuusha:eternal_luck_cake"
 			id: "39049D5DAE5763EC"
 			rewards: [{
 				id: "49987E58625036B4"
@@ -2308,14 +2153,11 @@
 				item: "faded_conquest_2:key_of_death"
 				type: "item"
 			}]
-			x: 44.0d
-			y: -6.0d
+			x: 4.0d
+			y: 15.0d
 		}
 		{
-			dependencies: [
-				"4E59C4B07D86318D"
-				"42209E9CB7030E82"
-			]
+			dependencies: ["36BD6E5C3B6ECC4C"]
 			description: [
 				"可制作治愈之环、球状闪电等法术。"
 				""
@@ -2342,11 +2184,11 @@
 				item: "irons_spellbooks:legendary_ink"
 				type: "item"
 			}]
-			x: 47.0d
-			y: -3.0d
+			x: 17.5d
+			y: 7.0d
 		}
 		{
-			dependencies: ["1F57C17272FD162B"]
+			dependencies: ["210085E51EEF76DF"]
 			id: "7C65CC487F8B0C08"
 			rewards: [{
 				id: "55DB34ABB9989D7F"
@@ -2364,16 +2206,17 @@
 				}
 				type: "item"
 			}]
-			x: 53.0d
-			y: -1.5d
+			x: -18.0d
+			y: 8.5d
 		}
 		{
-			dependencies: ["2DB63C0246FE67DD"]
+			dependencies: ["49AD7CBCAF7DA5BA"]
 			description: [
 				"配合魔法类型抗性附魔也能降低瞬间伤害效果的伤害。"
 				""
 				"&c如果女仆有保护5+魔法类型抗性10+锁链套，可以有95%的魔法类型抗性，才能勉强扛住瞬间伤害3级效果（需玩家治疗）。在当前阶段如果受到瞬间伤害4级及以上，女仆就可能会暴毙。"
 			]
+			hide_dependency_lines: true
 			id: "302A236DDDE511CE"
 			rewards: [{
 				id: "7B19657CC9F7709A"
@@ -2391,11 +2234,11 @@
 				}
 				type: "item"
 			}]
-			x: 9.0d
-			y: -1.5d
+			x: 0.5d
+			y: -7.0d
 		}
 		{
-			dependencies: ["6A246EF747F15B40"]
+			dependencies: ["302A236DDDE511CE"]
 			description: [
 				"在锻造台中可制作获得。"
 				""
@@ -2418,11 +2261,11 @@
 				}
 				type: "item"
 			}]
-			x: 33.5d
-			y: -1.5d
+			x: 0.5d
+			y: -10.0d
 		}
 		{
-			dependencies: ["0A99FA150156296B"]
+			dependencies: ["7E491D9C1E4D8A7C"]
 			description: [
 				"女仆可能会对某些生物没有仇恨。用「实体ID复制器」右击生物会把实体ID复制，然后空手右击女仆打开界面，在任务设置按Ctrl+V键可粘贴实体ID，女仆就能攻击该实体。"
 				""
@@ -2451,27 +2294,13 @@
 				item: "touhou_little_maid:entity_id_copy"
 				type: "item"
 			}]
-			x: -5.0d
-			y: 0.0d
+			x: -1.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["33CC518E16045DD8"]
-			id: "21BD1B35153D517E"
-			rewards: [{
-				id: "0ACBB9F827490845"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "4C4C5FD629AEFF15"
-				item: "cataclysm:cursium_ingot"
-				type: "item"
-			}]
-			x: 51.5d
-			y: -3.0d
-		}
-		{
-			dependencies: ["42209E9CB7030E82"]
+			dependencies: ["0CAC2689260B83BC"]
+			hide_dependent_lines: true
+			icon: "yuusha:eternal_luck_cake"
 			id: "2FCC01CF3C4171A6"
 			rewards: [{
 				id: "1FE6C23FF9929352"
@@ -2484,14 +2313,11 @@
 				item: "faded_conquest_2:key_of_war"
 				type: "item"
 			}]
-			x: 47.0d
-			y: -6.0d
+			x: 5.5d
+			y: 15.0d
 		}
 		{
-			dependencies: [
-				"633C6DA8C759C3F8"
-				"3656EB66E79C220E"
-			]
+			dependencies: ["0E96694DAA87F302"]
 			description: ["可制作更强大的超限猎人腰带（宠物加伤2375%）。"]
 			id: "78717573E2B60A08"
 			rewards: [{
@@ -2504,11 +2330,13 @@
 				item: "yuusha:twist_ingot"
 				type: "item"
 			}]
-			x: 50.0d
-			y: -4.5d
+			x: -7.5d
+			y: 10.5d
 		}
 		{
-			dependencies: ["78717573E2B60A08"]
+			dependencies: ["0CAC2689260B83BC"]
+			hide_dependency_lines: false
+			icon: "yuusha:eternal_luck_cake"
 			id: "48CC769D673D16E4"
 			rewards: [{
 				id: "15073EA27CD112D6"
@@ -2521,28 +2349,11 @@
 				item: "yuusha:ice_star"
 				type: "item"
 			}]
-			x: 50.0d
-			y: -6.0d
+			x: 7.0d
+			y: 15.0d
 		}
 		{
-			dependencies: ["78717573E2B60A08"]
-			description: ["可制作直死魔眼反器材步枪、魔光弹，也许有用。"]
-			id: "309F9D61CE30DE0E"
-			rewards: [{
-				id: "4DF5A55775B446D4"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "3DBA26C910D78C1B"
-				item: "enigmaticlegacy:soul_dust"
-				type: "item"
-			}]
-			x: 50.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["0E96694DAA87F302"]
+			dependencies: ["3B93358A00E027F3"]
 			id: "52C27ADE0BDEC69D"
 			rewards: [{
 				id: "5443FA6A3E2C74D4"
@@ -2560,30 +2371,11 @@
 				}
 				type: "item"
 			}]
-			x: 48.5d
-			y: -3.0d
+			x: -16.5d
+			y: 5.5d
 		}
 		{
-			dependencies: [
-				"0D12B530D6BD51FB"
-				"3656EB66E79C220E"
-			]
-			id: "1F57C17272FD162B"
-			rewards: [{
-				id: "70F07F6264EDB4E9"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "0D4E261616FD3403"
-				item: "cataclysm:cursed_eye"
-				type: "item"
-			}]
-			x: 53.0d
-			y: -4.5d
-		}
-		{
-			dependencies: ["3656EB66E79C220E"]
+			dependencies: ["0E96694DAA87F302"]
 			description: ["可以先到来无回之都获得星裂2级效果。"]
 			id: "33CC518E16045DD8"
 			rewards: [{
@@ -2596,32 +2388,17 @@
 				item: "apotheosis:mythic_material"
 				type: "item"
 			}]
-			x: 51.5d
-			y: -4.5d
+			x: -6.0d
+			y: 10.5d
 		}
 		{
-			dependencies: ["1F57C17272FD162B"]
-			id: "7C575CBF57679BD1"
-			rewards: [{
-				id: "50F03C4CC2A80918"
-				item: "yuusha:eternal_luck_cake"
-				team_reward: true
-				type: "item"
-			}]
-			tasks: [{
-				id: "29FC236E8D6ABDE1"
-				item: "depthcrawler:stafflower"
-				type: "item"
-			}]
-			x: 53.0d
-			y: -6.0d
-		}
-		{
-			dependencies: ["1F57C17272FD162B"]
+			dependencies: ["36BD6E5C3B6ECC4C"]
 			description: [
-				"可能某些远古巫术法术有用。"
+				"可能某些远古巫术法术有用，例如音爆。"
 				""
 				"&6法师克星宝石镶嵌在胸甲时可增加远古巫术强度。"
+				""
+				"&e女仆法杖可兼容星裂相位附魔。"
 			]
 			id: "696D2B0AF9526DCD"
 			rewards: [{
@@ -2636,30 +2413,11 @@
 				type: "item"
 				weak_nbt_match: true
 			}]
-			x: 53.0d
-			y: -3.0d
+			x: 19.0d
+			y: 7.0d
 		}
 		{
-			dependencies: [
-				"2743D00B69EB23F2"
-				"3656EB66E79C220E"
-			]
-			id: "3A6A75C511EBB4F0"
-			rewards: [{
-				id: "322C0330DA18C3F4"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "4D8547E3F0108E3A"
-				item: "depthcrawler:soullessgem"
-				type: "item"
-			}]
-			x: 54.5d
-			y: -4.5d
-		}
-		{
-			dependencies: ["3656EB66E79C220E"]
+			dependencies: ["0E96694DAA87F302"]
 			description: ["利用远古珍宝材料等材料，可制作更强大的超限猎人腰带（宠物加伤4250%）。"]
 			id: "7FAF966943028E9B"
 			rewards: [{
@@ -2672,34 +2430,11 @@
 				item: "apotheosis:ancient_material"
 				type: "item"
 			}]
-			x: 56.0d
-			y: -4.5d
+			x: -9.0d
+			y: 12.0d
 		}
 		{
-			dependencies: ["7FAF966943028E9B"]
-			id: "04D20F2CDB3553DB"
-			rewards: [{
-				id: "4C9535C8E4158770"
-				item: "yuusha:eternal_luck_cake"
-				team_reward: true
-				type: "item"
-			}]
-			tasks: [{
-				id: "670597BE8B29B27D"
-				item: {
-					Count: 1
-					id: "entity_303:entity_303_hood_helmet"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: 56.0d
-			y: -6.0d
-		}
-		{
-			dependencies: ["3A6A75C511EBB4F0"]
+			dependencies: ["302A236DDDE511CE"]
 			id: "5503C82381C44F35"
 			rewards: [{
 				id: "6A2DDE85FB2C11FC"
@@ -2711,12 +2446,12 @@
 				item: "cataclysm:bulwark_of_the_flame"
 				type: "item"
 			}]
-			x: 54.5d
-			y: -3.0d
+			x: 0.5d
+			y: -11.5d
 		}
 		{
-			dependencies: ["78717573E2B60A08"]
-			description: ["虽然基础数值不高，但是随目标护甲越高造成伤害越高。"]
+			dependencies: ["62276B194ACCA550"]
+			description: ["虽基础数值不高，但随目标护甲越高造成伤害越高。"]
 			id: "4A4C7C1FA2AB4060"
 			rewards: [{
 				id: "1FE529C75B6D1162"
@@ -2734,13 +2469,13 @@
 				}
 				type: "item"
 			}]
-			x: 50.0d
-			y: -3.0d
+			x: -1.0d
+			y: 22.5d
 		}
 		{
-			dependencies: ["3A6A75C511EBB4F0"]
-			description: ["利用异想体之心等材料，可制作更强大的超限猎人腰带（宠物加伤9625%）。"]
-			hide_dependency_lines: true
+			dependencies: ["7FAF966943028E9B"]
+			description: ["利用异想体之心等材料，可制作更强大的超限猎人腰带（宠物加伤10000%）。"]
+			hide_dependency_lines: false
 			id: "195E5FB546DFF1B5"
 			rewards: [{
 				id: "5B17D2BF8EE10AE9"
@@ -2752,18 +2487,12 @@
 				item: "yuusha:dragon_heart"
 				type: "item"
 			}]
-			x: 59.5d
-			y: -4.5d
+			x: -6.0d
+			y: 12.0d
 		}
 		{
-			dependencies: ["195E5FB546DFF1B5"]
-			description: [
-				"配合血腥狩猎手册，在玩家当前血量低时，宠物会获得额外的加伤。"
-				""
-				"&6用魔眼内爆弹（没有爆炸），可不销毁掉落物。"
-				""
-				"&c虚空庇晶可对着女神雕像右击转化为巧匠经验。"
-			]
+			dependencies: ["7FAF966943028E9B"]
+			description: ["配合血腥狩猎手册，在玩家当前血量低时，宠物会获得额外的加伤。"]
 			id: "165600F7EB214E16"
 			rewards: [{
 				id: "194C7950A95909A6"
@@ -2775,30 +2504,12 @@
 				item: "enigmaticlegacy:berserk_charm"
 				type: "item"
 			}]
-			x: 59.5d
-			y: -3.0d
+			x: -4.5d
+			y: 12.0d
 		}
 		{
 			dependencies: ["4F31039A6D1B1DBA"]
-			description: ["&c需注意，色欲也能脱女仆的装备。"]
-			id: "5FC13003178B3962"
-			rewards: [{
-				id: "3244B0A9F0D0F751"
-				item: "yuusha:eternal_luck_cake"
-				team_reward: true
-				type: "item"
-			}]
-			tasks: [{
-				id: "6FDFBF82A03D04E7"
-				item: "yuusha:blood_star"
-				type: "item"
-			}]
-			x: 61.0d
-			y: -6.0d
-		}
-		{
-			dependencies: ["195E5FB546DFF1B5"]
-			description: ["可制作更强大的超限猎人腰带（宠物加伤15875%）。"]
+			description: ["可制作更强大的超限猎人腰带（宠物加伤19000%）。"]
 			id: "028A3B77F8BACFB6"
 			rewards: [{
 				id: "7E876685C88562B0"
@@ -2810,8 +2521,8 @@
 				item: "celestial_artifacts:war_dead_badge"
 				type: "item"
 			}]
-			x: 62.5d
-			y: -4.5d
+			x: -6.0d
+			y: 13.5d
 		}
 		{
 			dependencies: ["4F31039A6D1B1DBA"]
@@ -2833,15 +2544,15 @@
 				}
 				type: "item"
 			}]
-			x: 61.0d
-			y: -3.0d
+			x: -7.5d
+			y: 13.5d
 		}
 		{
-			dependencies: ["028A3B77F8BACFB6"]
+			dependencies: ["4F31039A6D1B1DBA"]
 			description: [
 				"加上永恒之石，放在女仆的饰品栏，女仆可无限复活。"
 				""
-				"&6现在女仆也可直接使用无尽图腾。"
+				"&e现在女仆也可直接使用无尽图腾。"
 			]
 			id: "2CD33EAD96470D21"
 			rewards: [{
@@ -2860,15 +2571,19 @@
 				}
 				type: "item"
 			}]
-			x: 62.5d
-			y: -3.0d
+			x: -4.5d
+			y: 13.5d
 		}
 		{
 			dependencies: [
 				"7BADC977E39D9437"
-				"195E5FB546DFF1B5"
+				"0E96694DAA87F302"
 			]
-			description: ["可以把色欲和贪婪化身分开单独打，击杀其它七宗罪化身也能制作血肉下界之星。"]
+			description: [
+				"可以把色欲和贪婪化身分开单独打，击杀其它七宗罪化身也能制作血肉下界之星。"
+				""
+				"&c需注意，色欲也能脱女仆的装备。"
+			]
 			id: "4D1FB6A949F56A17"
 			rewards: [{
 				id: "3E5A80F9FEAE634F"
@@ -2880,11 +2595,11 @@
 				item: "sons_of_sins:bloody_bone"
 				type: "item"
 			}]
-			x: 64.0d
-			y: -4.5d
+			x: -9.0d
+			y: 15.0d
 		}
 		{
-			dependencies: ["195E5FB546DFF1B5"]
+			dependencies: ["4D1FB6A949F56A17"]
 			description: ["无尽挑战传送门的部分Boss要提前用实体ID复制器标记，女仆才会有仇恨去攻击。相关内容详见此章节实体ID复制器任务。"]
 			id: "4EFD21AF260B5FF0"
 			rewards: [{
@@ -2897,11 +2612,10 @@
 				item: "yuusha:sirenhead_pearl"
 				type: "item"
 			}]
-			x: 65.5d
-			y: -4.5d
+			x: -6.0d
+			y: 15.0d
 		}
 		{
-			dependencies: ["48011BF55AA862F1"]
 			description: [
 				"余烬之心可制作横扫之刃等有用的附魔。女仆持有横扫之刃武器可以进行范围攻击。"
 				""
@@ -2923,12 +2637,12 @@
 				type: "item"
 			}]
 			title: "&e近战模式"
-			x: -9.5d
-			y: -3.0d
+			x: -1.0d
+			y: 19.5d
 		}
 		{
 			dependencies: ["4D1FB6A949F56A17"]
-			description: ["做出重生病毒后，不用激活，可直接制作更强大的超限猎人腰带（宠物加伤500000%）。"]
+			description: ["做出重生病毒后，不用激活，可直接制作更强大的超限猎人腰带（宠物加伤1000000%）。"]
 			id: "3978B2AADD44CDCB"
 			rewards: [{
 				id: "1E700B7D2E4B8D8F"
@@ -2944,11 +2658,11 @@
 				}
 				type: "item"
 			}]
-			x: 64.0d
-			y: -3.0d
+			x: -7.5d
+			y: 15.0d
 		}
 		{
-			dependencies: ["4EFD21AF260B5FF0"]
+			dependencies: ["3978B2AADD44CDCB"]
 			icon: "yuusha:soul_gem"
 			id: "0FA936CB75082E47"
 			rewards: [{
@@ -2963,12 +2677,16 @@
 				type: "checkmark"
 			}]
 			title: "灵魂宝石"
-			x: 67.0d
-			y: -4.5d
+			x: -4.5d
+			y: 15.0d
 		}
 		{
-			dependencies: ["4EFD21AF260B5FF0"]
-			description: ["此武器也许并没有什么必要。"]
+			dependencies: ["62276B194ACCA550"]
+			description: [
+				"此武器也许并没有什么必要。"
+				""
+				"&6需解锁邪术学才能看到合成表。"
+			]
 			id: "56B035D5E58FE511"
 			rewards: [{
 				id: "103F944B820145C3"
@@ -2986,12 +2704,16 @@
 				}
 				type: "item"
 			}]
-			x: 65.5d
-			y: -3.0d
+			x: -1.0d
+			y: 24.0d
 		}
 		{
-			dependencies: ["36BD6E5C3B6ECC4C"]
-			description: ["可以破适应。"]
+			dependencies: ["184047384400BE39"]
+			description: [
+				"可以破适应。只要有无限等附魔即可。"
+				""
+				"&6女仆使用不会继承箭矢的破空之势，但可继承其特效。"
+			]
 			id: "7CC4469DFD3EE10E"
 			rewards: [{
 				id: "1C27736009A5F8FD"
@@ -3003,39 +2725,11 @@
 				item: "xtraarrows:flint_life_steal_arrow"
 				type: "item"
 			}]
-			x: 7.5d
-			y: 0.0d
+			x: -2.5d
+			y: -8.5d
 		}
 		{
-			dependencies: ["5BC28235BEC9271D"]
-			id: "650DFCE9BD14629D"
-			rewards: [{
-				id: "0DC09F201A480B9A"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [
-				{
-					id: "11B3B0E563A87916"
-					item: "locusazzurro_icaruswings:zephir_essence"
-					type: "item"
-				}
-				{
-					id: "6EE1C13E5FEAC6B5"
-					item: "locusazzurro_icaruswings:nether_essence"
-					type: "item"
-				}
-				{
-					id: "60FAE21C970BFF1D"
-					item: "locusazzurro_icaruswings:void_essence"
-					type: "item"
-				}
-			]
-			x: 4.5d
-			y: -1.5d
-		}
-		{
-			dependencies: ["36BD6E5C3B6ECC4C"]
+			dependencies: ["41E73D1525D546CA"]
 			description: [
 				"利用皮革腰带可根据不同材料，制作各种超限的猎人腰带。"
 				""
@@ -3057,17 +2751,17 @@
 				item: "wizards_reborn:leather_belt"
 				type: "item"
 			}]
-			x: 7.5d
-			y: -3.0d
+			x: -7.5d
+			y: 0.5d
 		}
 		{
-			dependencies: ["3656EB66E79C220E"]
+			dependencies: ["555FD97CE5538E94"]
 			description: [
 				"可以酿造末影禁锢药水，从而给女仆或者Boss上末影禁锢，从而阻止其瞬移。相关内容详见咒法章节的女巫坩埚任务。"
 				""
 				"&c灾变Boss只会受到锚定效果，而不会受到末影禁锢效果。"
 				""
-				"&6腐化英雄只有活力属性能够回血，较为容易击杀，击杀后可制作终极枪械材料。"
+				"&6腐化英雄只有活力属性能够回血，较为容易击杀\\。"
 			]
 			id: "6A246EF747F15B40"
 			rewards: [{
@@ -3080,11 +2774,11 @@
 				item: "majruszsdifficulty:enderium_upgrade_smithing_template"
 				type: "item"
 			}]
-			x: 33.5d
-			y: -4.5d
+			x: 4.0d
+			y: 0.5d
 		}
 		{
-			dependencies: ["459E2781D4F943E0"]
+			dependencies: ["59134193DC3863BF"]
 			description: [
 				"白狐狸卷轴：用来寻找女仆墓碑。"
 				""
@@ -3109,8 +2803,8 @@
 				}
 			]
 			title: "狐狸卷轴"
-			x: -6.5d
-			y: 0.0d
+			x: 8.5d
+			y: 7.0d
 		}
 		{
 			dependencies: ["59134193DC3863BF"]
@@ -3130,11 +2824,10 @@
 				item: "touhou_little_maid:smart_slab_empty"
 				type: "item"
 			}]
-			x: -2.0d
-			y: -1.5d
+			x: 4.0d
+			y: 7.0d
 		}
 		{
-			dependencies: ["7ADEDC61DC2AF580"]
 			description: [
 				"&e女仆施放铁之咒语法术&r：女仆背包内有任意含有法术卷轴的法术书。手持法杖、穿着法师套装可增加对应法术的伤害。不消耗法力值，但是有冷却时间。"
 				""
@@ -3144,72 +2837,41 @@
 				""
 				"&c特性：请勿给女仆使用幽冥锤、召唤末影箱、深渊庇佑、瞬移法术，可能会导致游戏崩溃、女仆失踪等。"
 				""
-				"&3特性：女仆使用有附魔的聚晶时，效果和没附魔时一样。而且不能识别诡厄巫法魔杖的聚晶效果强化。"
+				"&3特性：部分有附魔的聚晶效果和没附魔时一样。而且不能识别诡厄巫法魔杖的聚晶效果强化。女仆坐下后无法释放法术。"
 				""
-				"&2注意：女仆使用不死图腾复活后，自带的暴食药水效果会清除，需重新用魂符放置才会有。"
+				"&2注意：女仆使用不死图腾复活后，自带的暴食饕餮效果会被清除，需重新用魂符放置才会有。"
 				""
-				"&e使用：女仆可同时施放铁之咒语和诡厄巫法的法术。如果使用单一模组的法术很可能通关不了。"
+				"&e使用：女仆可同时施放铁之咒语和诡厄巫法的法术。也可选择只走其中一条路线（较为困难）。"
 			]
+			hide_dependent_lines: true
 			id: "7459221FE26C9883"
 			rewards: [{
 				id: "0A8742D20B554A4E"
 				type: "xp"
 				xp: 100
 			}]
-			tasks: [
-				{
-					id: "23F186E66FE04FA8"
-					item: {
-						Count: 1
-						id: "irons_spellbooks:copper_spell_book"
-						tag: {
-							ISB_Spells: {
-								data: [ ]
-								maxSpells: 5
-								mustEquip: 1b
-								spellWheel: 1b
-							}
+			tasks: [{
+				id: "23F186E66FE04FA8"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:copper_spell_book"
+					tag: {
+						ISB_Spells: {
+							data: [ ]
+							maxSpells: 5
+							mustEquip: 1b
+							spellWheel: 1b
 						}
 					}
-					type: "item"
 				}
-				{
-					id: "32C07CE466A167A0"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							Parent: {
-								Items: [ ]
-								Size: 1
-								slot: 0
-							}
-						}
-						id: "goety:dark_wand"
-					}
-					type: "item"
-				}
-				{
-					id: "1436A23EE2325329"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							Parent: {
-								Items: [ ]
-								Size: 11
-								slot: 0
-							}
-						}
-						id: "goety:focus_bag"
-					}
-					type: "item"
-				}
-			]
+				type: "item"
+			}]
 			title: "&e法术模式"
-			x: -8.0d
-			y: -3.0d
+			x: 11.5d
+			y: 7.0d
 		}
 		{
-			dependencies: ["4D6AF12763FA1AA2"]
+			dependencies: ["7E491D9C1E4D8A7C"]
 			description: [
 				"女仆击杀2星以上的怪物也能获得悲叹之种。"
 				""
@@ -3228,11 +2890,11 @@
 				item: "yuusha:grief_seed"
 				type: "item"
 			}]
-			x: -3.5d
-			y: -3.0d
+			x: -1.0d
+			y: 3.5d
 		}
 		{
-			dependencies: ["3F7FDE230FB1B1EE"]
+			dependencies: ["523D6EAEADA83C8E"]
 			id: "7D23DA09C76E763E"
 			rewards: [{
 				id: "5F4E8E13F7DB3A7A"
@@ -3243,18 +2905,18 @@
 				id: "45ED254600696494"
 				item: {
 					Count: 1
-					id: "majruszsdifficulty:enderium_chestplate"
+					id: "majruszsdifficulty:enderium_helmet"
 					tag: {
 						Damage: 0
 					}
 				}
 				type: "item"
 			}]
-			x: 44.0d
-			y: -1.5d
+			x: -1.0d
+			y: -11.5d
 		}
 		{
-			dependencies: ["5C518D4BED73E184"]
+			dependencies: ["3D44867596532338"]
 			description: ["女仆世界线可直接制作获得。"]
 			id: "12AFBF5346A62404"
 			rewards: [{
@@ -3267,8 +2929,8 @@
 				item: "yuusha:chaos_fly"
 				type: "item"
 			}]
-			x: 36.5d
-			y: -3.0d
+			x: 2.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["0A35AD2C24330F4F"]
@@ -3288,11 +2950,11 @@
 				item: "majruszsdifficulty:soul_jar"
 				type: "item"
 			}]
-			x: 4.5d
-			y: -4.5d
+			x: -4.5d
+			y: -1.0d
 		}
 		{
-			dependencies: ["067B5889C673C5DD"]
+			dependencies: ["3D44867596532338"]
 			description: [
 				"部分路线也许会用到，尤其是女仆法师线。"
 				""
@@ -3309,8 +2971,8 @@
 				item: "goety:weakening_focus"
 				type: "item"
 			}]
-			x: 27.0d
-			y: 0.0d
+			x: 4.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["0A35AD2C24330F4F"]
@@ -3364,28 +3026,10 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: -1.5d
+			x: -6.0d
+			y: -1.0d
 		}
 		{
-			dependencies: ["0A35AD2C24330F4F"]
-			description: ["强能结晶可以制作各种简易刀剑模组的武器。"]
-			id: "0523D7B9423F1FB9"
-			rewards: [{
-				id: "0E23C3EEFD419858"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "75B868D650C29285"
-				item: "simplyswords:empowered_remnant"
-				type: "item"
-			}]
-			x: 3.0d
-			y: -3.0d
-		}
-		{
-			dependencies: ["7ADEDC61DC2AF580"]
 			description: [
 				"女仆射击时的散布是以腰射精度为计算，给枪械加上该配件，能有效提高女仆的枪械准度。"
 				""
@@ -3395,10 +3039,9 @@
 			]
 			id: "080C8A7858457779"
 			rewards: [{
-				exclude_from_claim_all: true
-				id: "0A118578E27D48F2"
-				table_id: 2805430797220875844L
-				type: "random"
+				id: "76A62E0F7D48C61C"
+				type: "xp"
+				xp: 100
 			}]
 			tasks: [{
 				id: "0C61B851B9ECF0FD"
@@ -3414,12 +3057,13 @@
 				weak_nbt_match: true
 			}]
 			title: "&e枪械模式"
-			x: -8.0d
-			y: -1.5d
+			x: -13.5d
+			y: 7.0d
 		}
 		{
-			dependencies: ["0A99FA150156296B"]
+			dependencies: ["4D6AF12763FA1AA2"]
 			description: ["手持鞍右击女仆，即可抱起来。"]
+			hide_dependency_lines: true
 			id: "7E491D9C1E4D8A7C"
 			rewards: [{
 				id: "2FE9200B80C0911D"
@@ -3431,12 +3075,13 @@
 				item: "minecraft:saddle"
 				type: "item"
 			}]
-			x: -5.0d
-			y: -1.5d
+			x: -1.0d
+			y: 5.0d
 		}
 		{
-			dependencies: ["2DB63C0246FE67DD"]
+			dependencies: ["639B5F440A8AA2E8"]
 			description: ["在当前阶段可能并不好打。"]
+			icon: "yuusha:eternal_luck_cake"
 			id: "7FAE49F2C55D71E9"
 			rewards: [{
 				id: "23354C8F8F112326"
@@ -3449,11 +3094,12 @@
 				item: "meetyourfight:mossy_tooth"
 				type: "item"
 			}]
-			x: 9.0d
-			y: -6.0d
+			x: 5.5d
+			y: 10.5d
 		}
 		{
-			dependencies: ["088CE1B34D5F6F1D"]
+			dependencies: ["639B5F440A8AA2E8"]
+			icon: "yuusha:eternal_luck_cake"
 			id: "03B46A9B8BB3EDCC"
 			rewards: [{
 				id: "0F666BCC3108B30F"
@@ -3466,28 +3112,12 @@
 				item: "meetyourfight:phantoplasm"
 				type: "item"
 			}]
-			x: 12.0d
-			y: -6.0d
+			x: 7.0d
+			y: 10.5d
 		}
 		{
-			dependencies: ["4D1FB6A949F56A17"]
-			id: "09666540A7171D41"
-			rewards: [{
-				id: "7CAA1F8232C3D593"
-				item: "yuusha:eternal_luck_cake"
-				team_reward: true
-				type: "item"
-			}]
-			tasks: [{
-				id: "1B59ADEA555940E2"
-				item: "goety_revelation:doom_medal"
-				type: "item"
-			}]
-			x: 64.0d
-			y: -6.0d
-		}
-		{
-			dependencies: ["14F5AF9007D14311"]
+			dependencies: ["639B5F440A8AA2E8"]
+			icon: "yuusha:eternal_luck_cake"
 			id: "30AEC58267864FA0"
 			rewards: [{
 				id: "79C65E0182E81926"
@@ -3500,19 +3130,20 @@
 				item: "cataclysm:essence_of_the_storm"
 				type: "item"
 			}]
-			x: 6.0d
-			y: -6.0d
+			x: 4.0d
+			y: 10.5d
 		}
 		{
-			dependencies: ["48011BF55AA862F1"]
 			description: [
-				"女仆没有「破空之势」等琳琅满弓模组的属性，使用具有破空之势的弓箭没有增伤，但是会有其附加效果，比如吸血箭破适应。"
+				"女仆只享受妖弓的破空之势属性。箭矢的破空之势对女仆无效，但会有其附加效果，比如吸血箭破适应。"
 				""
-				"&c女仆也没有「投射物伤害」加成属性，但是有「弹射物伤害」加成属性，可使用力量附魔。女仆无法使用无尽箭袋附魔，但是女仆使用有无限附魔的任意弓（包括封弓、妖弓、印弓）都可以无限使用特殊箭类。"
+				"&c女仆没有「投射物伤害」加成属性，但是有「弹射物伤害」加成属性。"
 				""
-				"&e谨慎选择使用「封弓」、「妖弓」和「印弓」，后两类弓可能无特殊效果。"
+				"&e只建议使用「妖弓」，其余类型弓可能无加伤效果。"
 				""
 				"&6女仆使用上述弓类时，所需附魔和特性可参考疾矢章节的任务介绍。"
+				""
+				"&3女仆只能通过弓的属性来改变箭的属性。女仆坐下后也能使用弓箭，以免女仆乱走。"
 			]
 			id: "49AD7CBCAF7DA5BA"
 			rewards: [{
@@ -3540,11 +3171,11 @@
 				type: "item"
 			}]
 			title: "&e弓箭模式"
-			x: -9.5d
-			y: -1.5d
+			x: -1.0d
+			y: -5.5d
 		}
 		{
-			dependencies: ["691801CC319ECD84"]
+			dependencies: ["0A35AD2C24330F4F"]
 			description: [
 				"女仆佩戴后无视来自主人的伤害，玩家佩戴后无法对自己的女仆造成伤害。"
 				""
@@ -3563,28 +3194,14 @@
 				item: "chapter_of_yuusha_3_core:forever_love"
 				type: "item"
 			}]
-			x: 18.0d
-			y: -3.0d
+			title: "真爱永恒"
+			x: -9.0d
+			y: 3.5d
 		}
 		{
-			dependencies: ["70AAF3B0D9456850"]
-			description: ["女仆专用饰品。女仆佩戴后能看到隐身生物。"]
-			id: "5ECA211EC2DA027C"
-			rewards: [{
-				id: "0349181F0BE1819A"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "5849019A1184D57D"
-				item: "chapter_of_yuusha_3_core:true_sight_gem"
-				type: "item"
-			}]
-			x: -0.5d
-			y: -1.5d
-		}
-		{
-			dependencies: ["14F5AF9007D14311"]
+			dependencies: ["49AD7CBCAF7DA5BA"]
+			description: ["也可选择骷髅突变体胸甲配合其他部位的套装盔甲。"]
+			hide_dependency_lines: true
 			id: "523D6EAEADA83C8E"
 			rewards: [{
 				id: "09B5F41F85B8C97D"
@@ -3595,19 +3212,20 @@
 				id: "55A0C9A6BC858ADC"
 				item: {
 					Count: 1
-					id: "aether:zanite_chestplate"
+					id: "aether:zanite_helmet"
 					tag: {
 						Damage: 0
 					}
 				}
 				type: "item"
 			}]
-			x: 6.0d
-			y: 0.0d
+			x: -1.0d
+			y: -7.0d
 		}
 		{
-			dependencies: ["2DB63C0246FE67DD"]
+			dependencies: ["7459221FE26C9883"]
 			description: ["该套盔甲无法附魔，但是可以继承之前盔甲的附魔。"]
+			hide_dependency_lines: true
 			id: "1C7683436885B5DE"
 			rewards: [{
 				id: "79F909BEF65BB2D8"
@@ -3625,11 +3243,16 @@
 				}
 				type: "item"
 			}]
-			x: 9.0d
-			y: 0.0d
+			x: 13.0d
+			y: 5.5d
 		}
 		{
-			dependencies: ["70AAF3B0D9456850"]
+			dependencies: ["7A5CB21B791B9E8F"]
+			description: [
+				"女仆专用饰品。"
+				""
+				"&6真视宝石&r：女仆佩戴后能看到隐身生物（包括三阶段的消失的天使）。"
+			]
 			id: "78607053B79F24EC"
 			rewards: [{
 				id: "1B5ADA8F4F42BD23"
@@ -3652,12 +3275,17 @@
 					item: "chapter_of_yuusha_3_core:maid_accidental_harm_amulet"
 					type: "item"
 				}
+				{
+					id: "4393C41DB9EC4196"
+					item: "chapter_of_yuusha_3_core:true_sight_gem"
+					type: "item"
+				}
 			]
-			x: -0.5d
-			y: 0.0d
+			x: -10.5d
+			y: 7.0d
 		}
 		{
-			dependencies: ["1ECE3FACB00265F4"]
+			dependencies: ["468EAD9D8B5686E4"]
 			description: [
 				"可附魔引雷变为雷属性。此武器有不俗的近战伤害。"
 				""
@@ -3682,11 +3310,11 @@
 				}
 				type: "item"
 			}]
-			x: 10.5d
-			y: 0.0d
+			x: 2.0d
+			y: 24.0d
 		}
 		{
-			dependencies: ["119C75FFF4BC985F"]
+			dependencies: ["468EAD9D8B5686E4"]
 			description: ["该武器为魔法类型伤害，可以方便击杀某些魔法类型易伤生物。"]
 			id: "3BBF3B4F9573BF2B"
 			rewards: [{
@@ -3705,62 +3333,43 @@
 				}
 				type: "item"
 			}]
-			x: 13.5d
-			y: -1.5d
+			x: 2.0d
+			y: 25.5d
 		}
 		{
-			dependencies: ["119C75FFF4BC985F"]
+			dependencies: ["6AAD621409CC868E"]
 			description: [
-				"需注意，女仆佩戴后，会拥有法力值限制，无法施展需要高法力值的铁魔法法术。但仍是瞬间恢复满法力值。"
+				"魔术炉心：女仆佩戴后，会拥有法力值限制（在状态信息栏会显示），无法施展需要高于女仆法力值上限的铁魔法法术。但仍是瞬间恢复满法力值。"
 				""
 				"&6女仆穿戴女仆法师盔甲后能有效提升女仆的法力值。"
+				""
+				"&e时痕之戒：对聚晶和铁魔法均能缩短冷却时间。"
 			]
+			hide_dependency_lines: false
 			id: "0F141F808F8754C6"
 			rewards: [{
 				id: "3DEA2AB5F1FC9C54"
 				type: "xp"
 				xp: 100
 			}]
-			tasks: [{
-				id: "4C481779C236AD63"
-				item: "chapter_of_yuusha_3_core:maid_irons_spell"
-				type: "item"
-			}]
-			x: 13.5d
-			y: 0.0d
-		}
-		{
-			dependencies: ["3A283919B17CBD30"]
-			description: [
-				"击杀暗夜巫妖可获得古代灵魂。"
-				""
-				"&c暗夜巫妖在无玩家仇恨时会快速回血，玩家不能隐身。"
-			]
-			id: "4024B9C880F4D939"
-			rewards: [{
-				id: "32CD615092E4DD39"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "37823BBC625E8D9F"
-				item: {
-					Count: 1
-					id: "tacz:modern_kinetic_gun"
-					tag: {
-						GunCurrentAmmoCount: 720
-						GunFireMode: "AUTO"
-						GunId: "emxarms:emx_sf7b"
-						HasBulletInBarrel: 1b
-					}
+			tasks: [
+				{
+					id: "4C481779C236AD63"
+					item: "chapter_of_yuusha_3_core:maid_irons_spell"
+					type: "item"
 				}
-				type: "item"
-			}]
-			x: 15.0d
-			y: -1.5d
+				{
+					id: "74B82616D9FB141D"
+					item: "touhou_little_maid_spell:quick_chant_ring"
+					type: "item"
+				}
+			]
+			x: 14.5d
+			y: 8.5d
 		}
 		{
-			dependencies: ["6EEFC14E677FC77D"]
+			dependencies: ["24AFE1F64E2367CC"]
+			hide_dependency_lines: true
 			id: "479276C07D92D786"
 			rewards: [{
 				id: "27929D2F691A6C76"
@@ -3778,12 +3387,13 @@
 				}
 				type: "item"
 			}]
-			x: 16.5d
-			y: -1.5d
+			x: -4.0d
+			y: 21.0d
 		}
 		{
-			dependencies: ["691801CC319ECD84"]
+			dependencies: ["24AFE1F64E2367CC"]
 			description: ["该武器为爆炸类型攻击（不是爆炸伤害）。"]
+			hide_dependency_lines: true
 			id: "08D9D4A959CE2471"
 			rewards: [{
 				id: "2CE843D420D56EA1"
@@ -3801,47 +3411,28 @@
 				}
 				type: "item"
 			}]
-			x: 18.0d
-			y: 0.0d
+			x: 0.5d
+			y: 21.0d
 		}
 		{
-			dependencies: ["62E29E1E521360F8"]
-			description: [
-				"穿透属性女仆可以顺利使用。"
-				""
-				"&6解锁：需开启邪术学研究才能看到此武器合成表，相关内容详见咒法章节奥秘全典任务。"
-				""
-				"{ \"text\": \"点击跳转至奥秘全典任务\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5010C285E798814A\" } ,\"color\":\"dark_purple\",\"italic\":\"true\",\"bold\":\"true\"}"
-			]
+			dependencies: ["7459221FE26C9883"]
+			hide_dependency_lines: true
 			id: "2F77DB95C66638FE"
 			rewards: [{
 				id: "132F989746CE0887"
 				type: "xp"
 				xp: 100
 			}]
-			tasks: [
-				{
-					id: "0A3C58CCB434C482"
-					item: {
-						Count: 1
-						id: "malum:mnemonic_hex_staff"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "3A46E3B8FE6555E8"
-					item: "touhou_little_maid_spell:quick_chant_ring"
-					type: "item"
-				}
-			]
-			x: 19.5d
-			y: -1.5d
+			tasks: [{
+				id: "22FF067F8691CDF5"
+				item: "irons_spellbooks:lightning_rod"
+				type: "item"
+			}]
+			x: 13.0d
+			y: 4.0d
 		}
 		{
-			dependencies: ["62E29E1E521360F8"]
+			dependencies: ["41E73D1525D546CA"]
 			description: [
 				"虽然没有伤害，但是可以给近战女仆突进用。"
 				""
@@ -3865,11 +3456,12 @@
 					type: "item"
 				}
 			]
-			x: 19.5d
-			y: 0.0d
+			x: -6.0d
+			y: 0.5d
 		}
 		{
-			dependencies: ["2585E63B8985DD46"]
+			dependencies: ["08D9D4A959CE2471"]
+			hide_dependency_lines: false
 			id: "035235CF0CCEFA64"
 			rewards: [{
 				id: "0F79E87032445FF1"
@@ -3887,47 +3479,39 @@
 				}
 				type: "item"
 			}]
-			x: 24.0d
-			y: -1.5d
+			x: 0.5d
+			y: 24.0d
 		}
 		{
-			dependencies: ["0B7581D91BAAF924"]
-			description: ["女仆只能通过弓的属性来改变箭的属性。"]
+			dependencies: ["302A236DDDE511CE"]
+			description: ["远古遗魂等部分首领，可以将女仆盾牌击破，需在战斗中重新手动装上。"]
 			id: "37A12CD1025B1D54"
 			rewards: [{
 				id: "67C17059610360D8"
 				type: "xp"
 				xp: 100
 			}]
-			tasks: [
-				{
-					id: "62BBECD9A5D1B0EA"
-					item: {
-						Count: 1
-						id: "lost_aether_content:gravitite_shield"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "62BBECD9A5D1B0EA"
+				item: {
+					Count: 1
+					id: "lost_aether_content:gravitite_shield"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-				{
-					id: "1AA5305197597A69"
-					item: {
-						Count: 1
-						id: "too_many_bows:twin_shadows"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-			]
-			x: 21.0d
-			y: -1.5d
+				type: "item"
+			}]
+			x: 0.5d
+			y: -8.5d
 		}
 		{
-			dependencies: ["3D44867596532338"]
+			dependencies: ["523D6EAEADA83C8E"]
+			description: [
+				"&c请勿给女仆的弓安装上嗜血领主宝石，极其容易导致游戏崩溃。"
+				""
+				"&e女仆的基础神化暴击率较低，弓类宝石可以选择神化暴击率+嗜血领主。"
+			]
 			id: "6912C4A35832905C"
 			rewards: [{
 				id: "5CCB258296E375EB"
@@ -3938,18 +3522,18 @@
 				id: "1E82DFB3A9D6D3C7"
 				item: {
 					Count: 1
-					id: "distant_worlds:helyst_chestplate"
+					id: "distant_worlds:helyst_helmet"
 					tag: {
 						Damage: 0
 					}
 				}
 				type: "item"
 			}]
-			x: 25.5d
-			y: -3.0d
+			x: -1.0d
+			y: -10.0d
 		}
 		{
-			dependencies: ["067B5889C673C5DD"]
+			dependencies: ["479276C07D92D786"]
 			description: ["近战女仆可能需要用到。"]
 			id: "382ACBA9110494B8"
 			rewards: [{
@@ -3962,11 +3546,11 @@
 				item: "celestial_enchantments:celestial_enchanting_table"
 				type: "item"
 			}]
-			x: 27.0d
-			y: -1.5d
+			x: -4.0d
+			y: 24.0d
 		}
 		{
-			dependencies: ["3D44867596532338"]
+			dependencies: ["1C7683436885B5DE"]
 			description: [
 				"女仆专用，所有盾牌都必须放在副手才有加成。"
 				""
@@ -3989,11 +3573,11 @@
 				}
 				type: "item"
 			}]
-			x: 25.5d
-			y: -1.5d
+			x: 16.0d
+			y: 5.5d
 		}
 		{
-			dependencies: ["067B5889C673C5DD"]
+			dependencies: ["0D7ECB80B50DCC33"]
 			description: [
 				"可用来制作魔法刀刃附魔书。"
 				""
@@ -4001,6 +3585,7 @@
 				""
 				"&c需注意不能用来打有动态减伤的Boss，会导致只有附加的魔法伤害。"
 			]
+			hide_dependency_lines: false
 			id: "7FBFFB55C003EC83"
 			rewards: [{
 				id: "12EA19F2F4805542"
@@ -4012,11 +3597,11 @@
 				item: "yuusha:chaos_ingot"
 				type: "item"
 			}]
-			x: 27.0d
-			y: -3.0d
+			x: -2.5d
+			y: 24.0d
 		}
 		{
-			dependencies: ["3656EB66E79C220E"]
+			dependencies: ["3D44867596532338"]
 			description: ["在女仆世界线可以直接制作获得。"]
 			id: "3882EC0AAD0A55E1"
 			rewards: [{
@@ -4036,166 +3621,35 @@
 					type: "item"
 				}
 			]
-			x: 30.5d
-			y: -1.5d
+			x: 7.0d
+			y: -1.0d
 		}
 		{
-			dependencies: ["2585E63B8985DD46"]
-			id: "59EADB58423E094B"
-			rewards: [{
-				id: "327ECD057DDBAFAE"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "3E2E4156BCA0D61E"
-				item: "callfromthedepth_:immemorialupgradesmithingtemplate"
-				type: "item"
-			}]
-			x: 24.0d
-			y: -3.0d
-		}
-		{
-			dependencies: ["3656EB66E79C220E"]
-			id: "5C518D4BED73E184"
-			rewards: [{
-				id: "3FF69D014AF80381"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "00213740503E12BF"
-				item: "enigmaticlegacy:etherium_ingot"
-				type: "item"
-			}]
-			x: 36.5d
-			y: -4.5d
-		}
-		{
-			dependencies: ["3656EB66E79C220E"]
-			id: "13737946196FFBA7"
-			rewards: [{
-				id: "796797EC247A0351"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "422D8553CC13C43E"
-				item: "cataclysm:witherite_block"
-				type: "item"
-			}]
-			x: 38.0d
-			y: -4.5d
-		}
-		{
-			dependencies: ["5592322E86757441"]
+			dependencies: ["7459221FE26C9883"]
 			description: [
-				"高级魔引：近战女仆也许需要用到。"
+				"有用的聚晶包括但不限于：烬息、上升气流、冰暴、沧淩、闪电、雷槊、绽放、腐化、雷霆、释放、冲击波、季风、霜冻新星、雷动、冰刺、撕咬、牙之、音爆、电刑、弱化、虚空符文、起泡、风暴戟、燃光弹、绝对零度。"
 				""
-				"&6需注意女仆没有星月附魔的暴击伤害属性。"
+				"&c不能使用的聚晶包括但不限于：地震、流星雨、雷霆之怒、风暴巨蛇。"
 				""
-				"&c异教徒的心脏：可制作枯萎术法术卷轴，尤其是女仆法师线。"
+				"&6女仆可使用有附魔的弱化聚晶。"
 			]
+			hide_dependency_lines: true
 			id: "51632EAA86975A69"
 			rewards: [{
 				id: "16D78675255772B5"
 				type: "xp"
 				xp: 100
 			}]
-			tasks: [
-				{
-					id: "5218FF5B66DF56D3"
-					item: "celestial_enchantments:advanced_celestial_catalyst"
-					type: "item"
-				}
-				{
-					id: "48D1988186BFA321"
-					item: "eeeabsmobs:heart_of_pagan"
-					type: "item"
-				}
-			]
-			x: 35.0d
-			y: -3.0d
-		}
-		{
-			dependencies: ["0A35AD2C24330F4F"]
-			id: "14F5AF9007D14311"
-			rewards: [{
-				id: "415753DEB975A823"
-				type: "xp"
-				xp: 100
-			}]
 			tasks: [{
-				id: "5875A218CAC40F0D"
-				item: "bosses_of_mass_destruction:soul_star"
+				id: "48D1988186BFA321"
+				item: "goety:empty_focus"
 				type: "item"
 			}]
-			x: 6.0d
-			y: -4.5d
+			x: 13.0d
+			y: 10.0d
 		}
 		{
-			dependencies: ["0A35AD2C24330F4F"]
-			id: "1ECE3FACB00265F4"
-			rewards: [{
-				id: "71EE406E4614BFEA"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "7B6CD21FFA8D090E"
-				item: "yuusha:ice_shard"
-				type: "item"
-			}]
-			x: 10.5d
-			y: -4.5d
-		}
-		{
-			dependencies: ["0A35AD2C24330F4F"]
-			id: "62E29E1E521360F8"
-			rewards: [{
-				id: "0BF677CE60E56DD4"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "31F462C962AC2A32"
-				item: "yuusha:blood_bone_heart"
-				type: "item"
-			}]
-			x: 19.5d
-			y: -4.5d
-		}
-		{
-			dependencies: ["2975359DEAEC05AB"]
-			description: [
-				"会心一击对女仆有效果。"
-				""
-				"&c请勿给女仆的弓安装上嗜血领主宝石，极其容易导致游戏崩溃。"
-				""
-				"&e女仆的基础神化暴击率较低，弓类宝石可以选择神化暴击率+嗜血领主。"
-			]
-			id: "5F788F586B0DBFCA"
-			rewards: [{
-				id: "6C0FEB4492124776"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "4FC1A3D0A4D0EC7C"
-				item: {
-					Count: 1
-					id: "too_many_bows:crimson_nexus"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: 32.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["3656EB66E79C220E"]
+			dependencies: ["3823F15E2C9136DE"]
 			description: [
 				"星裂相位附魔可制作获得。"
 				""
@@ -4216,38 +3670,11 @@
 				item: "apotheosis:epic_material"
 				type: "item"
 			}]
-			x: 42.5d
-			y: -4.5d
+			x: 4.0d
+			y: 3.5d
 		}
 		{
-			dependencies: ["34B50EAF29D32259"]
-			description: [
-				"女仆只要有无限附魔即可使用。女仆使用时仅有属性加成，而无特殊箭矢。"
-				""
-				"&6大蛇后，待改，请勿使用。"
-			]
-			id: "64334589785066A2"
-			rewards: [{
-				id: "67B8A1F37403B507"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "0318576CCE867EDF"
-				item: {
-					Count: 1
-					id: "too_many_bows:dusk_reaper"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: 39.5d
-			y: -3.0d
-		}
-		{
-			dependencies: ["5C518D4BED73E184"]
+			dependencies: ["12AFBF5346A62404"]
 			description: ["也许有用。"]
 			id: "22809FABDC2A6863"
 			rewards: [{
@@ -4260,16 +3687,12 @@
 				item: "enigmaticlegacy:fabulous_scroll"
 				type: "item"
 			}]
-			x: 36.5d
-			y: -1.5d
+			x: 4.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["43609A81D4903CB6"]
-			description: [
-				"女仆世界线可直接制作获得。"
-				""
-				"&6可制作Z761军用粒子束发射器“子午线”。"
-			]
+			dependencies: ["3D44867596532338"]
+			description: ["女仆世界线可直接制作获得。"]
 			id: "3823F15E2C9136DE"
 			rewards: [{
 				id: "254621153161403D"
@@ -4281,37 +3704,11 @@
 				item: "yuusha:chaos_star"
 				type: "item"
 			}]
-			x: 41.0d
-			y: -3.0d
+			x: 2.5d
+			y: 3.5d
 		}
 		{
-			dependencies: ["43609A81D4903CB6"]
-			description: ["可以切换射击模式，需要内核弹匣。"]
-			id: "4CE95162499F04BD"
-			rewards: [{
-				id: "2E5725FE298F1829"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "4E14BDF637732139"
-				item: {
-					Count: 1
-					id: "tacz:modern_kinetic_gun"
-					tag: {
-						GunCurrentAmmoCount: 16
-						GunFireMode: "SEMI"
-						GunId: "pgp:z761"
-						HasBulletInBarrel: 1b
-					}
-				}
-				type: "item"
-			}]
-			x: 41.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["0B7581D91BAAF924"]
+			dependencies: ["1C7683436885B5DE"]
 			id: "5E9ECDE8DC2F1221"
 			rewards: [{
 				id: "6A3CEB93C6FEB142"
@@ -4329,12 +3726,11 @@
 				}
 				type: "item"
 			}]
-			x: 21.0d
-			y: 0.0d
+			x: 14.5d
+			y: 5.5d
 		}
 		{
-			dependencies: ["4465C4FB80F11BA4"]
-			description: ["需注意灾变Boss具有动态减伤效果，女仆不能过快施法，否则反而可能打不过。"]
+			dependencies: ["1C7683436885B5DE"]
 			id: "50565DD3997E8CFD"
 			rewards: [{
 				id: "6850F8B96EF21335"
@@ -4352,27 +3748,11 @@
 				}
 				type: "item"
 			}]
-			x: 42.5d
-			y: -1.5d
+			x: 17.5d
+			y: 5.5d
 		}
 		{
-			dependencies: ["3656EB66E79C220E"]
-			id: "08AD91B44FB6E6F2"
-			rewards: [{
-				id: "0A95B04BE61AEEE6"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "34928EBA3D6E276D"
-				item: "cataclysm:ignitium_ingot"
-				type: "item"
-			}]
-			x: 45.5d
-			y: -4.5d
-		}
-		{
-			dependencies: ["4465C4FB80F11BA4"]
+			dependencies: ["3823F15E2C9136DE"]
 			id: "32EEC20C828E8652"
 			rewards: [{
 				id: "1F6D9D2A96EA1246"
@@ -4384,11 +3764,11 @@
 				item: "apotheosis:reforging_table"
 				type: "item"
 			}]
-			x: 42.5d
-			y: -3.0d
+			x: 5.5d
+			y: 3.5d
 		}
 		{
-			dependencies: ["3656EB66E79C220E"]
+			dependencies: ["3823F15E2C9136DE"]
 			description: ["可制作更强大的超限猎人腰带（宠物加伤1725%）。"]
 			id: "42209E9CB7030E82"
 			rewards: [{
@@ -4401,12 +3781,13 @@
 				item: "yuusha:burn_core"
 				type: "item"
 			}]
-			x: 47.0d
-			y: -4.5d
+			x: 7.0d
+			y: 3.5d
 		}
 		{
-			dependencies: ["3656EB66E79C220E"]
+			dependencies: ["7ADEDC61DC2AF580"]
 			description: ["&c千咒卷轴可能需要+600%伤害，才好击杀此列之后的Boss。"]
+			hide_dependency_lines: true
 			id: "0E96694DAA87F302"
 			rewards: [{
 				id: "5877398C63EA89FE"
@@ -4418,27 +3799,11 @@
 				item: "yuusha:ignitium_star"
 				type: "item"
 			}]
-			x: 48.5d
-			y: -4.5d
+			x: -9.0d
+			y: 10.5d
 		}
 		{
-			dependencies: ["08AD91B44FB6E6F2"]
-			id: "2FF4D26969B5E5D3"
-			rewards: [{
-				id: "08B208294F7E4D95"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "018D461F7D4740D1"
-				item: "wizards_reborn:petals_of_innocence"
-				type: "item"
-			}]
-			x: 45.5d
-			y: -1.5d
-		}
-		{
-			dependencies: ["42209E9CB7030E82"]
+			dependencies: ["6AAD621409CC868E"]
 			id: "6A2A782A190D3D27"
 			rewards: [{
 				id: "13C772D3818264E6"
@@ -4450,11 +3815,11 @@
 				item: "touhou_little_maid_spell:spell_overlimit_core"
 				type: "item"
 			}]
-			x: 47.0d
-			y: -1.5d
+			x: 16.0d
+			y: 8.5d
 		}
 		{
-			dependencies: ["33CC518E16045DD8"]
+			dependencies: ["0E96694DAA87F302"]
 			description: [
 				"可以让女仆免疫负面效果，也许有用。"
 				""
@@ -4471,8 +3836,8 @@
 				item: "touhou_little_maid_spell:hairpin"
 				type: "item"
 			}]
-			x: 51.5d
-			y: -1.5d
+			x: -4.5d
+			y: 10.5d
 		}
 		{
 			dependencies: ["7FAF966943028E9B"]
@@ -4487,11 +3852,11 @@
 				item: "ancientreforging:ancient_reforging_table"
 				type: "item"
 			}]
-			x: 56.0d
-			y: -3.0d
+			x: -7.5d
+			y: 12.0d
 		}
 		{
-			dependencies: ["3A6A75C511EBB4F0"]
+			dependencies: ["6AAD621409CC868E"]
 			description: ["玩家可以穿戴有法术强度的饰品，从而提供给女仆法术强度。可自行JEI搜索“法术强度 栏位”查找。"]
 			id: "12DE84E942344484"
 			rewards: [{
@@ -4504,38 +3869,12 @@
 				item: "touhou_little_maid_spell:spell_enhancement_core"
 				type: "item"
 			}]
-			x: 54.5d
-			y: -1.5d
+			x: 17.5d
+			y: 8.5d
 		}
 		{
-			dependencies: ["7FAF966943028E9B"]
-			description: [
-				"女仆只要有无限附魔即可使用。女仆使用时仅有属性加成，而无特殊箭矢。"
-				""
-				"&6灾厄魂灵后，待定，请勿使用。"
-			]
-			id: "5D084D3B31A6EAE1"
-			rewards: [{
-				id: "2C7CFFBCB3AFD4D1"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "19CF0D38AD71478F"
-				item: {
-					Count: 1
-					id: "too_many_bows:necro_flame_bow"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: 56.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["195E5FB546DFF1B5"]
+			dependencies: ["0E96694DAA87F302"]
+			description: ["&c虚空庇晶可对着女神雕像右击转化为巧匠经验。"]
 			id: "4F31039A6D1B1DBA"
 			rewards: [{
 				id: "152142B844D9D44F"
@@ -4547,8 +3886,251 @@
 				item: "stalwart_dungeons:void_crystal"
 				type: "item"
 			}]
-			x: 61.0d
-			y: -4.5d
+			x: -9.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["479276C07D92D786"]
+			description: [
+				"高级魔引：近战女仆也许需要用到。"
+				""
+				"&6需注意女仆没有星月附魔的暴击伤害属性。"
+			]
+			id: "26C25A928692A426"
+			rewards: [{
+				id: "554E33F8698F564C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "54AB0B2AA3D70BDA"
+				item: "celestial_enchantments:advanced_celestial_catalyst"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["51632EAA86975A69"]
+			description: ["女仆主手可用镐类来放聚晶、铁魔法法术，从而打滑行魔石。"]
+			id: "34D3FED70135EA34"
+			rewards: [{
+				id: "0817C5136C49BF48"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6924A49DC90304D9"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							Items: [ ]
+							Size: 1
+							slot: 0
+						}
+					}
+					id: "goety:dark_wand"
+				}
+				type: "item"
+			}]
+			x: 14.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["49AD7CBCAF7DA5BA"]
+			description: [
+				"女仆可享受妖弓的破空之势属性。"
+				""
+				"&6女仆不享受抑制穿透、流体穿透、魔化箭矢等附魔。但享受力量、无限、猎人附魔。"
+				""
+				"&c请勿给女仆的弓上嗜血领主宝石，会导致游戏崩溃。"
+				""
+				"{ \"text\": \"妖弓详见链接\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"4171303FD88BB95C\" } ,\"color\":\"yellow\",\"italic\":\"false\",\"bold\":\"false\"}"
+			]
+			hide_dependency_lines: true
+			id: "184047384400BE39"
+			rewards: [{
+				id: "59D97CF5F7D0BAF8"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4B0E7F96F29968EA"
+				item: {
+					Count: 1
+					id: "morebows:copper_bow"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+				weak_nbt_match: true
+			}]
+			x: -2.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["184047384400BE39"]
+			id: "59B91C0C0525D519"
+			rewards: [{
+				id: "6C8C9B53FF7317FB"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "62FDF50A9284CE7E"
+				item: {
+					Count: 1
+					id: "morebows:gilded_enderite_bow"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -2.5d
+			y: -11.5d
+		}
+		{
+			dependencies: ["3B93358A00E027F3"]
+			id: "22B77EA184913DCB"
+			rewards: [{
+				id: "380FDC92A88D30CB"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "2E31520A4A0453C5"
+				item: "avaritia:eternal_singularity"
+				type: "item"
+			}]
+			x: -18.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["523D6EAEADA83C8E"]
+			description: ["星陨胸甲具有极高的弹射物加成。"]
+			id: "4E47E24A22DFA22C"
+			rewards: [{
+				id: "489519E27C194AEF"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "117484DCD4707290"
+				item: {
+					Count: 1
+					id: "infinite_abyss:astarium_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -1.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["7459221FE26C9883"]
+			description: [
+				"女仆穿戴女仆法师盔甲后能有效提升女仆的法力值。"
+				""
+				"&6女仆可上最多两个亲和之戒。"
+			]
+			hide_dependency_lines: true
+			id: "6AAD621409CC868E"
+			rewards: [{
+				id: "07FB14378A3AD7A9"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "铁之咒语"
+			tasks: [{
+				id: "6B0A0FC7FA698648"
+				item: "irons_spellbooks:affinity_ring"
+				type: "item"
+				weak_nbt_match: true
+			}]
+			x: 13.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["2F77DB95C66638FE"]
+			description: [
+				"穿透属性女仆可以顺利使用。"
+				""
+				"&6解锁：需开启邪术学研究才能看到此武器合成表，相关内容详见咒法章节奥秘全典任务。"
+				""
+				"{ \"text\": \"点击跳转至奥秘全典任务\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5010C285E798814A\" } ,\"color\":\"dark_purple\",\"italic\":\"true\",\"bold\":\"true\"}"
+			]
+			id: "4D196B568547CC8B"
+			rewards: [{
+				id: "5D1CA074E7448F2C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "5E6DA9CCD48BB215"
+				item: {
+					Count: 1
+					id: "malum:mnemonic_hex_staff"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 14.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2F77DB95C66638FE"]
+			id: "492F66F0E0343DAF"
+			rewards: [{
+				id: "1103CBC4CB045AAE"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "73EAF009BAF738C4"
+				item: "forbidden_arcanus:draco_arcanus_scepter"
+				type: "item"
+			}]
+			x: 16.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["51632EAA86975A69"]
+			description: [
+				"聚晶女仆在龙后可能需要月华和阳炎宝石。"
+				""
+				"&6聚晶女仆可配合使用回响打击法术。"
+			]
+			id: "1B7AE6D29C20F5F7"
+			rewards: [{
+				id: "09182E91AB54D224"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "3FA2ACE1CBA87F8C"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							Items: [ ]
+							Size: 11
+							slot: 0
+						}
+					}
+					id: "goety:focus_bag"
+				}
+				type: "item"
+			}]
+			x: 16.0d
+			y: 10.0d
 		}
 	]
 	subtitle: [

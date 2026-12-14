@@ -1,15 +1,31 @@
 {
-  "type": "minecraft:smithing_transform",
-  "template": {
-    "item": "callfromthedepth_:immemorialupgradesmithingtemplate"
-  },
-  "base": {
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
     "item": "callfromthedepth_:immemorialsword"
   },
-  "addition": {
-    "item": "callfromthedepth_:soulingot"
-  },
+  "craftType": "master_forge",
+  "soulCost": 1000,
+  "duration": 5,
+  "ingredients": [
+    {
+      "item": "callfromthedepth_:soulingot"
+    },
+    {
+      "item": "callfromthedepth_:soulingot"
+    },
+    {
+      "item": "callfromthedepth_:soulingot"
+    },
+    {
+      "item": "callfromthedepth_:soulingot"
+    },
+    {
+      "item": "callfromthedepth_:immemorialupgradesmithingtemplate"
+    }
+  ],
   "result": {
-    "item": "callfromthedepth_:soul_blade"
+    "item": "callfromthedepth_:soul_blade",
+    "keepingNBT" : true
   }
 }

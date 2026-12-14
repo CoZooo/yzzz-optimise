@@ -4,6 +4,40 @@
 		{
 			"type": "apotheosis:attribute",
 			"gem_class": {
+				"key": "light_weapon",
+				"types": [
+					"sword",
+					"trident"
+				]
+			},
+			"attribute": "attributeslib:cold_damage",
+			"operation": "ADDITION",
+			"values": {
+				"epic": 1000,
+				"mythic": 1500,
+				"ancient": 2000
+			}
+		},
+		{
+			"type": "apotheosis:attribute",
+			"gem_class": {
+				"key": "ranged_weapon",
+				"types": [
+					"bow",
+					"crossbow"
+				]
+			},
+			"attribute": "attributeslib:cold_damage",
+			"operation": "ADDITION",
+			"values": {
+				"epic": 1000,
+				"mythic": 1500,
+				"ancient": 2000
+			}
+		},
+		{
+			"type": "apotheosis:attribute",
+			"gem_class": {
 				"key": "apotheosis_modern_ragnarok.all_gun",
 				"types": [
 					"apotheosis_modern_ragnarok:shotgun",

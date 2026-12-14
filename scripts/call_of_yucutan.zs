@@ -61,7 +61,7 @@ craftingTable.remove(<item:call_of_yucutan:wand_of_radiance>);
 
 //
 craftingTable.remove(<item:call_of_yucutan:macuahuitl>);
-craftingTable.addShaped("call_of_yucutan.macuahuitl", <item:call_of_yucutan:macuahuitl>, [[<item:minecraft:crying_obsidian>, <item:cataclysm:ancient_metal_ingot>, <item:minecraft:crying_obsidian>], [<item:minecraft:crying_obsidian>, <item:cataclysm:ancient_metal_ingot>, <item:minecraft:crying_obsidian>], [<item:minecraft:air>, <item:born_in_chaos_v1:bone_handle>, <item:minecraft:air>]]);
+//craftingTable.addShaped("call_of_yucutan.macuahuitl", <item:call_of_yucutan:macuahuitl>, [[<item:minecraft:crying_obsidian>, <item:cataclysm:ancient_metal_ingot>, <item:minecraft:crying_obsidian>], [<item:minecraft:crying_obsidian>, <item:cataclysm:ancient_metal_ingot>, <item:minecraft:crying_obsidian>], [<item:minecraft:air>, <item:born_in_chaos_v1:bone_handle>, <item:minecraft:air>]]);
 
 //
 //stoneCutter.addRecipe("call_of_yucutan.enchanted_book.double_edged", <item:minecraft:enchanted_book>.withTag({StoredEnchantments: [{lvl: 5, id: "call_of_yucutan:double_edged"}]}), <item:avaritia:diamond_lattice>);

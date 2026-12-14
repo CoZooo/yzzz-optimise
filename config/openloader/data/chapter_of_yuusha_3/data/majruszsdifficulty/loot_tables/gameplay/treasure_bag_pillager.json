@@ -8,7 +8,7 @@
           "type": "minecraft:item",
           "name": "majruszsdifficulty:recall_potion",
           "weight": 3,
-          "quality": 2,
+          "quality": 0,
           "functions": [
             {
               "function": "set_count",
@@ -28,7 +28,7 @@
           "type": "minecraft:item",
           "name": "majruszsdifficulty:evoker_fang_scroll",
           "weight": 1,
-          "quality": 3,
+          "quality": 0,
           "functions": [
             {
               "function": "set_count",
@@ -90,20 +90,20 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:emerald",
-          "weight": 90,
+          "weight": 3,
           "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:saddle",
-          "weight": 6,
+          "weight": 3,
           "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:totem_of_undying",
           "weight": 4,
-          "quality": 1
+          "quality": 0
         }
       ]
     },
@@ -117,92 +117,92 @@
         {
           "type": "minecraft:item",
           "name": "goety:ignite_focus",
-          "quality": 4
+          "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "goety:soul_light_focus",
-          "quality": 4
+          "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "goety:glow_light_focus",
-          "quality": 4
+          "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "goety:crafting_focus",
-          "quality": 4
+          "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "goety:iron_hide_focus",
-          "quality": 4
+          "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "goety:soul_heal_focus",
-          "quality": 4
+          "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "goety:telekinesis_focus",
-          "quality": 4
+          "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "goety:rotation_focus",
-          "quality": 4
+          "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "goety:trembling_focus",
-          "quality": 4
+          "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "goety:chilling_focus",
-          "quality": 4
+          "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "goety:grapple_focus",
-          "quality": 4
+          "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "goety:sensing_focus",
-          "quality": 4
+          "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "goety:launch_focus",
-          "quality": 4
+          "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "goety:flying_focus",
-          "quality": 4
+          "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "goety:cushion_focus",
-          "quality": 4
+          "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "goety:whirlwind_focus",
-          "quality": 4
+          "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "goety:cyclone_focus",
-          "quality": 4
+          "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "goety:wind_blast_focus",
-          "quality": 4
+          "quality": 0
         }
       ]
     }

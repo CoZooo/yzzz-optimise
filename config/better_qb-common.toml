@@ -1,0 +1,5 @@
+#Modifier IDs shown in the selection panel.
+#Default: the 11 standard celestial_forge modifiers.
+#Set to empty list [] to show ALL modifiers.
+modifier_whitelist = ["celestial_forge:lucky", "celestial_forge:mystery", "celestial_forge:eagle", "celestial_forge:quick", "celestial_forge:spring", "celestial_forge:healthy", "celestial_forge:menacing", "celestial_forge:intrepid", "celestial_forge:magic_sad", "celestial_forge:magic_breath", "celestial_forge:warding"]
+

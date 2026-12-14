@@ -103,13 +103,21 @@ craftingTable.remove(<item:prinegorerouse:fatestar>);
 <item:eeeabsmobs:ghost_warrior_boots>.anyDamage().addGlobalAttributeModifier(<attribute:rough_blade:max_slash_power>,  "attribute.ghost_warrior_boots.3", 700, crafttweaker.api.entity.attribute.AttributeOperation.ADDITION, [<constant:minecraft:equipmentslot:feet>]);
 
 //
-//<item:slashblade:slashblade>.withTag({bladeState: {ModelName: "slashblade_addon:model/kirisaya/kirisaya.obj"}}).addGlobalAttributeModifier(<attribute:eidolon:magic_power> , "attribute.kirisaya", 1.5, crafttweaker.api.entity.attribute.AttributeOperation.MULTIPLY_BASE, [<constant:minecraft:equipmentslot:mainhand>]);
-
-//
 <tag:items:nethersdelight:tools/hunting_tools>.add(<item:slashblade:slashblade_white>);
 
 //
 //<item:goety_revelation:apocalyptium_chestplate>.anyDamage().addGlobalAttributeModifier(<attribute:slashblade:slashblade_damage> , "attribute.apocalyptium_chestplate.1", 100, crafttweaker.api.entity.attribute.AttributeOperation.MULTIPLY_BASE, [<constant:minecraft:equipmentslot:chest>]);
+
+//
+craftingTable.addShaped("slashblade.proudsoul_crystal.burst_drive", <item:slashblade:proudsoul_crystal>.withTag({SpecialEffectType: "slashblade_addon:burst_drive"}), [[<item:locusazzurro_icaruswings:magic_membrane>, <item:cataclysm:essence_of_the_storm>, <item:locusazzurro_icaruswings:magic_membrane>], [<item:cataclysm:essence_of_the_storm>, <item:slashblade:proudsoul_crystal>, <item:cataclysm:essence_of_the_storm>], [<item:locusazzurro_icaruswings:magic_membrane>, <item:cataclysm:essence_of_the_storm>, <item:locusazzurro_icaruswings:magic_membrane>]]);
+
+
+
+
+
+
+
+
 
 
 

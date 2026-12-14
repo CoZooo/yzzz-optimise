@@ -11,7 +11,7 @@
 ["Advancements Tracker: Widget"]
 	#Enable/Disable the advancements tracker widget.
 	widgetEnabled = false
-	#Shows the widget automatically. If this is set to false the widget will be only visible after pressing the defined hot-keys.
+	#Shows the widget automatically. Toggling the widget with the hot-key also updates this value, so the last state is restored after a restart.
 	widgetVisible = false
 	#Defines the base position of the widget, default is MIDDLE_RIGHT
 	#Allowed Values: BOTTOM_LEFT, BOTTOM_RIGHT, MIDDLE_LEFT, MIDDLE_RIGHT, TOP_LEFT, TOP_RIGHT
@@ -28,6 +28,8 @@
 	#Defines the left position relative to the widget position.
 	#Range: -400 ~ 400
 	widgetLeft = 0
+	#Shows the route arrow of the Adventuring Time tracking. Toggle it in game with the hot-key.
+	routeArrowVisible = true
 
 [Debug]
 	#Changed the default log level to get more output.

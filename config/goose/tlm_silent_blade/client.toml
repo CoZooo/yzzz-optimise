@@ -1,0 +1,21 @@
+
+[combat_hud]
+	#Display minimal combat HUD (Rank + Archetype Gauge) above active Silent Blade maids.
+	show_maid_hud = true
+	#Scale of the maid's minimal combat HUD.
+	#Range: 0.005 ~ 0.08
+	maid_hud_size = 0.017
+	#Horizontal offset of the maid's combat HUD.
+	#Range: -256 ~ 256
+	maid_hud_x = 8
+	#Vertical offset of the maid's combat HUD.
+	#Range: -256 ~ 256
+	maid_hud_y = -28
+	#Maximum render distance in blocks for the maid's combat HUD.
+	#Range: 4.0 ~ 128.0
+	maid_hud_max_distance = 28.0
+	#Render maid's combat HUD without depth clipping.
+	maid_hud_through_walls = false
+	#Show compact archetype gauge beneath Rank.
+	show_archetype_gauge = true
+

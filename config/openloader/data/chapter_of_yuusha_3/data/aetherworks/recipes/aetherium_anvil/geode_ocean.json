@@ -48,7 +48,7 @@
       "item": "minecraft:sniffer_egg"
     },
     {
-      "chance": 5.0,
+      "chance": 1.0,
       "count": 1,
       "item": "yuusha:sea_core"
     },

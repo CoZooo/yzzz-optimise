@@ -1,0 +1,46 @@
+{
+  "type": "wizards_reborn:crystal_infusion",
+  "output": {
+    "item": "forbidden_arcanus:draco_arcanus_scepter",
+    "count": 1
+  },
+  "light": 2000,
+  "ingredients": [
+    {
+      "item": "depthcrawler:soullessgem"
+    },
+    {
+      "item": "depthcrawler:corruptingot"
+    },
+    {
+      "item": "yuusha:moon_core"
+    },
+    {
+      "item": "goety:withered_manuscript"
+    },
+    {
+      "item": "yuusha:moon_core"
+    },
+    {
+      "item": "depthcrawler:corruptingot"
+    },
+    {
+      "item": "depthcrawler:soullessgem"
+    },
+    {
+      "item": "depthcrawler:corruptingot"
+    },
+    {
+      "item": "yuusha:moon_core"
+    },
+    {
+      "item": "goety:withered_manuscript"
+    },
+    {
+      "item": "yuusha:moon_core"
+    },
+    {
+      "item": "depthcrawler:corruptingot"
+    }
+  ]
+}

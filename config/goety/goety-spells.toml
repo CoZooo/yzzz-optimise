@@ -562,7 +562,7 @@
 		corruptionTime = 100
 		#How much base damage Corrupted Beam Spell deals per tick, Default: 10.0
 		#Range: 0.0 ~ 1.7976931348623157E308
-		corruptedBeamDamage = 55.0
+		corruptedBeamDamage = 40.0
 		#Whether casting Corruption spell immobilizes the caster, Default: true
 		corruptionImmobile = true
 
@@ -611,7 +611,7 @@
 		tridentStormCoolDown = 0
 		#How much base damage Trident Storm from the spell deals, Default: 16.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		tridentStormDamage = 35000.0
+		tridentStormDamage = 50000.0
 		#Trident Storm Spell Cost, Default: 48
 		#Range: > 0
 		tridentStormCost = 100
@@ -981,7 +981,7 @@
 		arrowRainCoolDown = 40
 		#How much extra damage the arrows deals, Default: 0.0
 		#Range: 0.0 ~ 1.7976931348623157E308
-		arrowRainDamage = 15.0
+		arrowRainDamage = 10.0
 		#How many ticks the Arrow Rain Spell much charge before casting, Default: 20
 		#Range: > 0
 		arrowRainChargeUp = 40
@@ -1195,13 +1195,13 @@
 	[Spells."Rupture Spell"]
 		#Rupture Spell Cooldown, Default: 6000
 		#Range: > 0
-		ruptureCoolDown = 960
+		ruptureCoolDown = 1720
 		#How much base damage the Void Rift deals, Default: 2.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		ruptureDamage = 20500.0
+		ruptureDamage = 25000.0
 		#Time to cast Rupture Spell, Default: 120
 		#Range: 0 ~ 72000
-		ruptureTime = 960
+		ruptureTime = 200
 		#Rupture Spell Cost, Default: 250
 		#Range: > 0
 		ruptureCost = 100
@@ -1495,7 +1495,7 @@
 	[Spells."Ice Spike Spell"]
 		#How much base damage Ice Spike deals, Default: 3.0
 		#Range: 1.0 ~ 1.7976931348623157E308
-		iceSpikeDamage = 525.0
+		iceSpikeDamage = 750.0
 		#Ice Spike Spell Cooldown, Default: 20
 		#Range: > 0
 		iceSpikeCoolDown = 120

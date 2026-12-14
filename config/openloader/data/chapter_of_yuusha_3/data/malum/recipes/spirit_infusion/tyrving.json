@@ -36,7 +36,11 @@
     },
     {
       "type": "eldritch",
-      "count": 8
+      "count": 16
+    },
+    {
+      "type": "umbral",
+      "count": 16
     }
   ]
 }

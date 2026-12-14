@@ -18,6 +18,7 @@
 <item:malum:rune_of_twinned_duration>.anyDamage().addTooltip("\u00A7c佩戴后可能会导致神圣守护无法续上");
 <item:malum:runewood_obelisk>.addTooltip("\u00A76有几率出现在秘法悬赏内");
 <item:malum:spirit_catalyzer>.addTooltip("\u00A76有几率出现在秘法悬赏内");
+<item:malum:block_of_living_flesh>.addTooltip("\u00A76仅空岛路线可获得此物品");
 
 <item:malum:spirit_crucible>.addTooltip("\u00A7e进行精魂聚焦时处于合成表中心的物品不消耗");
 <item:malum:spirit_crucible>.addTooltip("\u00A7c精魂聚焦时只会消耗各种精魂");
